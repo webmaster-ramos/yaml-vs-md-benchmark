@@ -1,0 +1,201 @@
+Organization Structure:
+
+Engineering:
+  Core Team:
+    1. Alex (Team Lead) - skills: Technical Writing, Project Management
+    2. Sam (Coordinator) - skills: Data Analysis, PHP
+    3. Jordan (Analyst) - skills: AWS, Product Management
+    4. Taylor (Architect) - skills: JavaScript, Rust, Technical Writing, PHP, Docker
+    5. Casey (Designer) - skills: Rust, Docker, Java, TypeScript, Data Analysis
+  Growth Team:
+    6. Morgan (Team Lead) - skills: Docker, JavaScript, Python
+    7. Jamie (Senior Engineer) - skills: React, PHP, Java, UI/UX Design, Data Analysis
+    8. Quinn (Architect) - skills: Project Management, GCP, Technical Writing
+    9. Avery (Designer) - skills: Data Analysis, AWS, Python, JavaScript, PHP
+    10. Riley (Manager) - skills: Docker, Product Management
+  Platform Team:
+    11. Skyler (Team Lead) - skills: Python, SQL
+    12. Dakota (Senior Engineer) - skills: Kubernetes, Vue, Rust
+    13. Reese (Engineer) - skills: Product Management, Technical Writing, Vue, Java, TypeScript
+    14. Hayden (Designer) - skills: Vue, Machine Learning, Product Management, UI/UX Design
+    15. Cameron (Team Lead) - skills: Rust, Docker, Data Analysis, Kubernetes, PHP
+
+Marketing:
+  Mobile Team:
+    16. Drew (Team Lead) - skills: Python, SQL, Technical Writing, Rust, PHP
+    17. Finley (Team Lead) - skills: Technical Writing, Product Management
+    18. Rowan (Architect) - skills: Kubernetes, JavaScript
+    19. Sage (Engineer) - skills: UI/UX Design, JavaScript, Technical Writing, Go
+    20. Emerson (Specialist) - skills: Go, GCP
+  API Team:
+    21. Blake (Team Lead) - skills: Go, UI/UX Design, React, Data Analysis, Rust
+    22. Charlie (Senior Engineer) - skills: Python, Vue, GCP
+    23. Frankie (Coordinator) - skills: Project Management, Rust, GCP, Go
+    24. Harley (Senior Engineer) - skills: Vue, Go
+    25. Jules (Designer) - skills: PHP, Project Management, React, Product Management, Technical Writing
+  Frontend Team:
+    26. Kai (Team Lead) - skills: Vue, Java, JavaScript, Data Analysis, PHP
+    27. Lane (Senior Engineer) - skills: Docker, SQL, Python, UI/UX Design, TypeScript
+    28. Noel (Analyst) - skills: Rust, TypeScript, Product Management, Technical Writing, Go
+    29. Parker (Specialist) - skills: Machine Learning, Vue, React
+    30. Robin (Engineer) - skills: Go, Java
+
+Sales:
+  Backend Team:
+    31. Shay (Team Lead) - skills: Kubernetes, Docker, GCP, Go
+    32. Terry (Team Lead) - skills: JavaScript, Python
+    33. Val (Analyst) - skills: Docker, Kubernetes, Machine Learning
+    34. Alex (Team Lead) - skills: Kubernetes, Docker
+    35. Sam (Specialist) - skills: AWS, Project Management
+  Infrastructure Team:
+    36. Jordan (Team Lead) - skills: AWS, Data Analysis, GCP, Java
+    37. Taylor (Team Lead) - skills: Rust, JavaScript
+    38. Casey (Specialist) - skills: GCP, Technical Writing
+    39. Morgan (Specialist) - skills: Java, AWS, Kubernetes, Python, Rust
+    40. Jamie (Analyst) - skills: Go, GCP, Machine Learning, JavaScript, TypeScript
+  Analytics Team:
+    41. Quinn (Team Lead) - skills: Python, Product Management, SQL, Docker
+    42. Avery (Specialist) - skills: GCP, SQL
+    43. Riley (Engineer) - skills: AWS, Rust, UI/UX Design, JavaScript
+    44. Skyler (Team Lead) - skills: Product Management, Data Analysis, Technical Writing
+    45. Dakota (Manager) - skills: Data Analysis, Docker
+
+Operations:
+  ML Team:
+    46. Reese (Team Lead) - skills: React, JavaScript, Product Management, SQL
+    47. Hayden (Specialist) - skills: AWS, SQL, TypeScript, Machine Learning, Product Management
+    48. Cameron (Designer) - skills: Data Analysis, Machine Learning
+    49. Drew (Senior Engineer) - skills: Data Analysis, Python
+    50. Finley (Analyst) - skills: GCP, JavaScript, UI/UX Design, Python, TypeScript
+  QA Team:
+    51. Rowan (Team Lead) - skills: Machine Learning, Docker, Kubernetes
+    52. Sage (Designer) - skills: SQL, Machine Learning
+    53. Emerson (Engineer) - skills: Kubernetes, Machine Learning, Go, UI/UX Design, SQL
+    54. Blake (Designer) - skills: Kubernetes, Vue, UI/UX Design, Product Management
+    55. Charlie (Specialist) - skills: JavaScript, Java
+  DevOps Team:
+    56. Frankie (Team Lead) - skills: GCP, Go, React
+    57. Harley (Manager) - skills: PHP, Go, AWS
+    58. Jules (Senior Engineer) - skills: PHP, Docker, Go, GCP, JavaScript
+    59. Kai (Engineer) - skills: Machine Learning, Technical Writing, Product Management, Rust, Data Analysis
+    60. Lane (Specialist) - skills: UI/UX Design, GCP
+
+Finance:
+  Content Team:
+    61. Noel (Team Lead) - skills: Technical Writing, Java, Rust
+    62. Parker (Coordinator) - skills: AWS, Docker
+    63. Robin (Analyst) - skills: GCP, SQL, React, AWS, Docker
+    64. Shay (Coordinator) - skills: Rust, Project Management, GCP, Product Management, Vue
+    65. Terry (Analyst) - skills: UI/UX Design, PHP, Technical Writing, Project Management
+  SEO Team:
+    66. Val (Team Lead) - skills: Rust, Java, Product Management, Docker
+    67. Alex (Specialist) - skills: Kubernetes, UI/UX Design
+    68. Sam (Engineer) - skills: UI/UX Design, Vue, GCP, Python, Go
+    69. Jordan (Team Lead) - skills: Rust, JavaScript, Technical Writing, PHP, React
+    70. Taylor (Manager) - skills: React, Rust, JavaScript, Vue
+  Partnerships Team:
+    71. Casey (Team Lead) - skills: Kubernetes, Machine Learning
+    72. Morgan (Manager) - skills: Project Management, UI/UX Design
+    73. Jamie (Architect) - skills: SQL, Product Management, Vue, JavaScript, AWS
+    74. Quinn (Manager) - skills: Docker, UI/UX Design, JavaScript, Python, React
+    75. Avery (Analyst) - skills: SQL, Kubernetes, UI/UX Design, PHP, Product Management
+
+Product:
+  Enterprise Team:
+    76. Riley (Team Lead) - skills: Java, TypeScript, Project Management, UI/UX Design, Go
+    77. Skyler (Team Lead) - skills: JavaScript, GCP, React, UI/UX Design, Rust
+    78. Dakota (Engineer) - skills: Python, Docker, Machine Learning, Rust
+    79. Reese (Specialist) - skills: Docker, JavaScript, Vue
+    80. Hayden (Team Lead) - skills: TypeScript, Docker, Product Management, SQL
+  SMB Team:
+    81. Cameron (Team Lead) - skills: Product Management, Java
+    82. Drew (Manager) - skills: UI/UX Design, Project Management, AWS, TypeScript, Kubernetes
+    83. Finley (Analyst) - skills: Docker, Project Management, Kubernetes
+    84. Rowan (Coordinator) - skills: Project Management, Product Management, Data Analysis
+    85. Sage (Specialist) - skills: Go, Kubernetes
+  Support Team:
+    86. Emerson (Team Lead) - skills: Project Management, SQL, JavaScript
+    87. Blake (Coordinator) - skills: AWS, Go, Project Management, React
+    88. Charlie (Coordinator) - skills: Python, Product Management, Kubernetes, Technical Writing
+    89. Frankie (Coordinator) - skills: Data Analysis, JavaScript, Vue, PHP, Docker
+    90. Harley (Coordinator) - skills: Go, Java
+
+Design:
+  Enablement Team:
+    91. Jules (Team Lead) - skills: TypeScript, PHP
+    92. Kai (Coordinator) - skills: GCP, Go, PHP
+    93. Lane (Engineer) - skills: TypeScript, Rust, Python, Machine Learning, Docker
+    94. Noel (Team Lead) - skills: TypeScript, JavaScript
+    95. Parker (Architect) - skills: UI/UX Design, TypeScript, SQL, React
+  Strategy Team:
+    96. Robin (Team Lead) - skills: Machine Learning, AWS, GCP, Docker, Python
+    97. Shay (Senior Engineer) - skills: Go, UI/UX Design, Python, TypeScript, JavaScript
+    98. Terry (Senior Engineer) - skills: Product Management, Go, Vue, UI/UX Design
+    99. Val (Specialist) - skills: Machine Learning, AWS, Technical Writing, Python
+    100. Alex (Architect) - skills: UI/UX Design, SQL, Rust
+  Core Team:
+    101. Sam (Team Lead) - skills: Rust, Vue, Kubernetes, Python
+    102. Jordan (Architect) - skills: Go, JavaScript, Python
+    103. Taylor (Designer) - skills: Vue, PHP
+    104. Casey (Team Lead) - skills: GCP, Product Management, Rust
+    105. Morgan (Senior Engineer) - skills: SQL, React, PHP
+
+Data Science:
+  Growth Team:
+    106. Jamie (Team Lead) - skills: Technical Writing, JavaScript, UI/UX Design
+    107. Quinn (Senior Engineer) - skills: UI/UX Design, TypeScript, Vue, Technical Writing, React
+    108. Avery (Designer) - skills: Technical Writing, Data Analysis, Docker
+    109. Riley (Senior Engineer) - skills: SQL, Go, Vue
+    110. Skyler (Designer) - skills: Docker, Data Analysis, Machine Learning
+  Platform Team:
+    111. Dakota (Team Lead) - skills: Technical Writing, Rust, Kubernetes, Docker
+    112. Reese (Architect) - skills: Java, Python, Docker, SQL, Product Management
+    113. Hayden (Specialist) - skills: Kubernetes, Rust, Docker, Data Analysis
+    114. Cameron (Senior Engineer) - skills: Kubernetes, Vue, Data Analysis, Go, Java
+    115. Drew (Senior Engineer) - skills: Rust, UI/UX Design, PHP, React
+  Mobile Team:
+    116. Finley (Team Lead) - skills: Python, Product Management
+    117. Rowan (Architect) - skills: Technical Writing, Project Management
+    118. Sage (Coordinator) - skills: JavaScript, UI/UX Design, React
+    119. Emerson (Team Lead) - skills: Rust, Kubernetes, AWS, SQL, Vue
+    120. Blake (Coordinator) - skills: Product Management, Project Management, TypeScript, AWS, Kubernetes
+
+Security:
+  API Team:
+    121. Charlie (Team Lead) - skills: SQL, Java
+    122. Frankie (Team Lead) - skills: Machine Learning, Java, Technical Writing
+    123. Harley (Senior Engineer) - skills: Kubernetes, JavaScript, SQL, Data Analysis, UI/UX Design
+    124. Jules (Coordinator) - skills: Kubernetes, SQL, JavaScript, PHP
+    125. Kai (Engineer) - skills: AWS, Data Analysis, Machine Learning, JavaScript
+  Frontend Team:
+    126. Lane (Team Lead) - skills: Go, Product Management, React, UI/UX Design
+    127. Noel (Senior Engineer) - skills: AWS, Project Management, Kubernetes
+    128. Parker (Designer) - skills: AWS, SQL, Product Management, Project Management
+    129. Robin (Team Lead) - skills: Data Analysis, Project Management, Python, Product Management
+    130. Shay (Manager) - skills: Java, SQL, TypeScript, Product Management, React
+  Backend Team:
+    131. Terry (Team Lead) - skills: Java, Project Management, Kubernetes
+    132. Val (Designer) - skills: SQL, GCP
+    133. Alex (Specialist) - skills: Data Analysis, Project Management
+    134. Sam (Engineer) - skills: Technical Writing, Java, GCP
+    135. Jordan (Team Lead) - skills: JavaScript, Rust, Java
+
+Platform:
+  Infrastructure Team:
+    136. Taylor (Team Lead) - skills: Technical Writing, Rust
+    137. Casey (Team Lead) - skills: Java, React
+    138. Morgan (Manager) - skills: Project Management, Technical Writing, Python, Vue, TypeScript
+    139. Jamie (Architect) - skills: Project Management, Data Analysis, Technical Writing, Java, SQL
+    140. Quinn (Analyst) - skills: Technical Writing, Java, Product Management
+  Analytics Team:
+    141. Avery (Team Lead) - skills: Docker, Machine Learning, TypeScript
+    142. Riley (Senior Engineer) - skills: AWS, Project Management, Rust
+    143. Skyler (Coordinator) - skills: PHP, Product Management
+    144. Dakota (Coordinator) - skills: Rust, Go, Java, Data Analysis, JavaScript
+    145. Reese (Team Lead) - skills: TypeScript, Data Analysis
+  ML Team:
+    146. Hayden (Team Lead) - skills: GCP, Product Management
+    147. Cameron (Specialist) - skills: Kubernetes, JavaScript, Product Management, GCP, SQL
+    148. Drew (Analyst) - skills: Kubernetes, Technical Writing, Go, GCP, Rust
+    149. Finley (Manager) - skills: SQL, TypeScript, Vue, GCP, React
+    150. Rowan (Coordinator) - skills: Python, Technical Writing

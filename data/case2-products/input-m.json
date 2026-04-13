@@ -1,0 +1,904 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mouse Pro",
+      "price": 138.86,
+      "category": "peripherals",
+      "rating": 4.3,
+      "in_stock": true,
+      "description": "Ergonomic mouse with adjustable DPI and programmable buttons"
+    },
+    {
+      "id": 2,
+      "name": "Keyboard Ultra",
+      "price": 199.3,
+      "category": "peripherals",
+      "rating": 4.3,
+      "in_stock": true,
+      "description": "Mechanical keyboard with customizable backlighting"
+    },
+    {
+      "id": 3,
+      "name": "USB-C Hub Slim",
+      "price": 354.12,
+      "category": "accessories",
+      "rating": 4.4,
+      "in_stock": true,
+      "description": "Multi-port hub with HDMI and PD charging"
+    },
+    {
+      "id": 4,
+      "name": "Monitor Stand Max",
+      "price": 194.45,
+      "category": "accessories",
+      "rating": 4.1,
+      "in_stock": false,
+      "description": "Height adjustable stand for monitors"
+    },
+    {
+      "id": 5,
+      "name": "Webcam Mini",
+      "price": 266.99,
+      "category": "peripherals",
+      "rating": 4.0,
+      "in_stock": true,
+      "description": "HD webcam with auto-focus for video calls"
+    },
+    {
+      "id": 6,
+      "name": "Laptop Sleeve Lite",
+      "price": 346.89,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Protective sleeve with water-resistant coating"
+    },
+    {
+      "id": 7,
+      "name": "Headphones Plus",
+      "price": 262.0,
+      "category": "audio",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Over-ear headphones with noise cancellation"
+    },
+    {
+      "id": 8,
+      "name": "Microphone Elite",
+      "price": 322.22,
+      "category": "audio",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Condenser microphone with cardioid pattern"
+    },
+    {
+      "id": 9,
+      "name": "Cable Kit Advanced",
+      "price": 219.14,
+      "category": "accessories",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Cable management set with velcro straps"
+    },
+    {
+      "id": 10,
+      "name": "SSD External Basic",
+      "price": 190.41,
+      "category": "storage",
+      "rating": 4.8,
+      "in_stock": false,
+      "description": "Portable SSD with USB-C interface"
+    },
+    {
+      "id": 11,
+      "name": "Charger Pad Premium",
+      "price": 325.12,
+      "category": "accessories",
+      "rating": 4.8,
+      "in_stock": false,
+      "description": "Fast wireless charging pad"
+    },
+    {
+      "id": 12,
+      "name": "Office Chair Essential",
+      "price": 264.33,
+      "category": "furniture",
+      "rating": 4.3,
+      "in_stock": false,
+      "description": "Ergonomic chair with lumbar support"
+    },
+    {
+      "id": 13,
+      "name": "Desk Lamp Compact",
+      "price": 46.36,
+      "category": "accessories",
+      "rating": 4.6,
+      "in_stock": true,
+      "description": "LED lamp with adjustable color temperature"
+    },
+    {
+      "id": 14,
+      "name": "Speaker Portable",
+      "price": 168.49,
+      "category": "audio",
+      "rating": 4.2,
+      "in_stock": true,
+      "description": "Portable bluetooth speaker waterproof"
+    },
+    {
+      "id": 15,
+      "name": "Graphics Tablet Wireless",
+      "price": 361.94,
+      "category": "peripherals",
+      "rating": 3.7,
+      "in_stock": false,
+      "description": "Drawing tablet with pressure sensitivity"
+    },
+    {
+      "id": 16,
+      "name": "NVMe SSD Smart",
+      "price": 162.25,
+      "category": "storage",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "Internal NVMe drive PCIe Gen4"
+    },
+    {
+      "id": 17,
+      "name": "Docking Station Digital",
+      "price": 121.24,
+      "category": "accessories",
+      "rating": 4.5,
+      "in_stock": true,
+      "description": "USB-C dock with multiple display outputs"
+    },
+    {
+      "id": 18,
+      "name": "Mousepad Quick",
+      "price": 315.5,
+      "category": "peripherals",
+      "rating": 4.5,
+      "in_stock": true,
+      "description": "Extended desk pad with stitched edges"
+    },
+    {
+      "id": 19,
+      "name": "Ring Light Silent",
+      "price": 84.05,
+      "category": "accessories",
+      "rating": 3.8,
+      "in_stock": false,
+      "description": "Clip-on light with brightness control"
+    },
+    {
+      "id": 20,
+      "name": "Cable Dual",
+      "price": 296.93,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "High-speed data and charging cable"
+    },
+    {
+      "id": 21,
+      "name": "Keyboard Wrist Rest Pro",
+      "price": 29.55,
+      "category": "peripherals",
+      "rating": 4.2,
+      "in_stock": true,
+      "description": "Memory foam wrist support"
+    },
+    {
+      "id": 22,
+      "name": "Laptop Stand Ultra",
+      "price": 217.13,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Aluminum laptop riser adjustable angle"
+    },
+    {
+      "id": 23,
+      "name": "Webcam Cover Slim",
+      "price": 342.01,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": false,
+      "description": "Privacy slider for laptop camera"
+    },
+    {
+      "id": 24,
+      "name": "Screen Protector Max",
+      "price": 346.1,
+      "category": "accessories",
+      "rating": 4.1,
+      "in_stock": true,
+      "description": "Anti-glare matte screen film"
+    },
+    {
+      "id": 25,
+      "name": "USB Flash Drive Mini",
+      "price": 232.16,
+      "category": "storage",
+      "rating": 4.4,
+      "in_stock": false,
+      "description": "Compact metal USB 3.2 flash drive"
+    },
+    {
+      "id": 26,
+      "name": "Power Strip Lite",
+      "price": 41.96,
+      "category": "accessories",
+      "rating": 4.5,
+      "in_stock": true,
+      "description": "Smart power strip with USB ports and surge protection"
+    },
+    {
+      "id": 27,
+      "name": "Monitor Light Bar Plus",
+      "price": 133.37,
+      "category": "accessories",
+      "rating": 3.9,
+      "in_stock": true,
+      "description": "Screen-mounted LED bar for eye comfort"
+    },
+    {
+      "id": 28,
+      "name": "Trackball Mouse Elite",
+      "price": 132.52,
+      "category": "peripherals",
+      "rating": 3.9,
+      "in_stock": false,
+      "description": "Ergonomic trackball with thumb control"
+    },
+    {
+      "id": 29,
+      "name": "Audio Interface Advanced",
+      "price": 261.74,
+      "category": "audio",
+      "rating": 4.2,
+      "in_stock": true,
+      "description": "USB audio interface for recording"
+    },
+    {
+      "id": 30,
+      "name": "Desk Organizer Basic",
+      "price": 374.93,
+      "category": "accessories",
+      "rating": 3.5,
+      "in_stock": true,
+      "description": "Multi-slot desktop storage with phone stand"
+    },
+    {
+      "id": 31,
+      "name": "Mouse Premium Gen2",
+      "price": 398.47,
+      "category": "peripherals",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Ergonomic mouse with adjustable DPI and programmable buttons"
+    },
+    {
+      "id": 32,
+      "name": "Keyboard Essential X",
+      "price": 61.65,
+      "category": "peripherals",
+      "rating": 4.0,
+      "in_stock": false,
+      "description": "Mechanical keyboard with customizable backlighting"
+    },
+    {
+      "id": 33,
+      "name": "USB-C Hub Compact V3",
+      "price": 154.11,
+      "category": "accessories",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Multi-port hub with HDMI and PD charging"
+    },
+    {
+      "id": 34,
+      "name": "Monitor Stand Portable 2026",
+      "price": 127.97,
+      "category": "accessories",
+      "rating": 5.0,
+      "in_stock": true,
+      "description": "Height adjustable stand for monitors"
+    },
+    {
+      "id": 35,
+      "name": "Webcam Wireless Gen2",
+      "price": 13.04,
+      "category": "peripherals",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "HD webcam with auto-focus for video calls"
+    },
+    {
+      "id": 36,
+      "name": "Laptop Sleeve Smart 2026",
+      "price": 50.39,
+      "category": "accessories",
+      "rating": 4.8,
+      "in_stock": true,
+      "description": "Protective sleeve with water-resistant coating"
+    },
+    {
+      "id": 37,
+      "name": "Headphones Digital V2",
+      "price": 299.53,
+      "category": "audio",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Over-ear headphones with noise cancellation"
+    },
+    {
+      "id": 38,
+      "name": "Microphone Quick V3",
+      "price": 289.86,
+      "category": "audio",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Condenser microphone with cardioid pattern"
+    },
+    {
+      "id": 39,
+      "name": "Cable Kit Silent X",
+      "price": 207.1,
+      "category": "accessories",
+      "rating": 3.9,
+      "in_stock": true,
+      "description": "Cable management set with velcro straps"
+    },
+    {
+      "id": 40,
+      "name": "SSD External Dual V2",
+      "price": 45.99,
+      "category": "storage",
+      "rating": 4.1,
+      "in_stock": true,
+      "description": "Portable SSD with USB-C interface"
+    },
+    {
+      "id": 41,
+      "name": "Charger Pad Pro V2",
+      "price": 140.08,
+      "category": "accessories",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Fast wireless charging pad"
+    },
+    {
+      "id": 42,
+      "name": "Office Chair Ultra V3",
+      "price": 299.07,
+      "category": "furniture",
+      "rating": 4.3,
+      "in_stock": true,
+      "description": "Ergonomic chair with lumbar support"
+    },
+    {
+      "id": 43,
+      "name": "Desk Lamp Slim V2",
+      "price": 53.62,
+      "category": "accessories",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "LED lamp with adjustable color temperature"
+    },
+    {
+      "id": 44,
+      "name": "Speaker Max V3",
+      "price": 222.77,
+      "category": "audio",
+      "rating": 4.8,
+      "in_stock": true,
+      "description": "Portable bluetooth speaker waterproof"
+    },
+    {
+      "id": 45,
+      "name": "Graphics Tablet Mini V3",
+      "price": 177.61,
+      "category": "peripherals",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Drawing tablet with pressure sensitivity"
+    },
+    {
+      "id": 46,
+      "name": "NVMe SSD Lite V2",
+      "price": 360.57,
+      "category": "storage",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Internal NVMe drive PCIe Gen4"
+    },
+    {
+      "id": 47,
+      "name": "Docking Station Plus V2",
+      "price": 147.92,
+      "category": "accessories",
+      "rating": 4.3,
+      "in_stock": true,
+      "description": "USB-C dock with multiple display outputs"
+    },
+    {
+      "id": 48,
+      "name": "Mousepad Elite Gen2",
+      "price": 302.29,
+      "category": "peripherals",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "Extended desk pad with stitched edges"
+    },
+    {
+      "id": 49,
+      "name": "Ring Light Advanced V3",
+      "price": 390.71,
+      "category": "accessories",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Clip-on light with brightness control"
+    },
+    {
+      "id": 50,
+      "name": "Cable Basic V2",
+      "price": 79.94,
+      "category": "accessories",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "High-speed data and charging cable"
+    },
+    {
+      "id": 51,
+      "name": "Keyboard Wrist Rest Premium SE",
+      "price": 322.86,
+      "category": "peripherals",
+      "rating": 4.8,
+      "in_stock": true,
+      "description": "Memory foam wrist support"
+    },
+    {
+      "id": 52,
+      "name": "Laptop Stand Essential X",
+      "price": 72.08,
+      "category": "accessories",
+      "rating": 4.6,
+      "in_stock": true,
+      "description": "Aluminum laptop riser adjustable angle"
+    },
+    {
+      "id": 53,
+      "name": "Webcam Cover Compact V2",
+      "price": 344.84,
+      "category": "accessories",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Privacy slider for laptop camera"
+    },
+    {
+      "id": 54,
+      "name": "Screen Protector Portable SE",
+      "price": 146.36,
+      "category": "accessories",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Anti-glare matte screen film"
+    },
+    {
+      "id": 55,
+      "name": "USB Flash Drive Wireless V3",
+      "price": 19.22,
+      "category": "storage",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Compact metal USB 3.2 flash drive"
+    },
+    {
+      "id": 56,
+      "name": "Power Strip Smart V2",
+      "price": 387.08,
+      "category": "accessories",
+      "rating": 3.9,
+      "in_stock": true,
+      "description": "Smart power strip with USB ports and surge protection"
+    },
+    {
+      "id": 57,
+      "name": "Monitor Light Bar Digital SE",
+      "price": 275.0,
+      "category": "accessories",
+      "rating": 4.8,
+      "in_stock": true,
+      "description": "Screen-mounted LED bar for eye comfort"
+    },
+    {
+      "id": 58,
+      "name": "Trackball Mouse Quick V2",
+      "price": 54.97,
+      "category": "peripherals",
+      "rating": 5.0,
+      "in_stock": true,
+      "description": "Ergonomic trackball with thumb control"
+    },
+    {
+      "id": 59,
+      "name": "Audio Interface Silent X",
+      "price": 24.91,
+      "category": "audio",
+      "rating": 4.4,
+      "in_stock": true,
+      "description": "USB audio interface for recording"
+    },
+    {
+      "id": 60,
+      "name": "Desk Organizer Dual X",
+      "price": 180.18,
+      "category": "accessories",
+      "rating": 5.0,
+      "in_stock": false,
+      "description": "Multi-slot desktop storage with phone stand"
+    },
+    {
+      "id": 61,
+      "name": "Mouse Pro Gen2",
+      "price": 84.12,
+      "category": "peripherals",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Ergonomic mouse with adjustable DPI and programmable buttons"
+    },
+    {
+      "id": 62,
+      "name": "Keyboard Ultra Gen2",
+      "price": 370.96,
+      "category": "peripherals",
+      "rating": 4.3,
+      "in_stock": true,
+      "description": "Mechanical keyboard with customizable backlighting"
+    },
+    {
+      "id": 63,
+      "name": "USB-C Hub Slim 2026",
+      "price": 297.43,
+      "category": "accessories",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Multi-port hub with HDMI and PD charging"
+    },
+    {
+      "id": 64,
+      "name": "Monitor Stand Max 2026",
+      "price": 369.09,
+      "category": "accessories",
+      "rating": 4.4,
+      "in_stock": true,
+      "description": "Height adjustable stand for monitors"
+    },
+    {
+      "id": 65,
+      "name": "Webcam Mini V2",
+      "price": 290.69,
+      "category": "peripherals",
+      "rating": 4.0,
+      "in_stock": true,
+      "description": "HD webcam with auto-focus for video calls"
+    },
+    {
+      "id": 66,
+      "name": "Laptop Sleeve Lite SE",
+      "price": 137.2,
+      "category": "accessories",
+      "rating": 4.5,
+      "in_stock": true,
+      "description": "Protective sleeve with water-resistant coating"
+    },
+    {
+      "id": 67,
+      "name": "Headphones Plus V3",
+      "price": 173.96,
+      "category": "audio",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "Over-ear headphones with noise cancellation"
+    },
+    {
+      "id": 68,
+      "name": "Microphone Elite V3",
+      "price": 250.04,
+      "category": "audio",
+      "rating": 4.0,
+      "in_stock": true,
+      "description": "Condenser microphone with cardioid pattern"
+    },
+    {
+      "id": 69,
+      "name": "Cable Kit Advanced V2",
+      "price": 128.5,
+      "category": "accessories",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Cable management set with velcro straps"
+    },
+    {
+      "id": 70,
+      "name": "SSD External Basic Gen2",
+      "price": 265.33,
+      "category": "storage",
+      "rating": 4.2,
+      "in_stock": true,
+      "description": "Portable SSD with USB-C interface"
+    },
+    {
+      "id": 71,
+      "name": "Charger Pad Premium V3",
+      "price": 209.35,
+      "category": "accessories",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Fast wireless charging pad"
+    },
+    {
+      "id": 72,
+      "name": "Office Chair Essential 2026",
+      "price": 76.17,
+      "category": "furniture",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Ergonomic chair with lumbar support"
+    },
+    {
+      "id": 73,
+      "name": "Desk Lamp Compact 2026",
+      "price": 251.5,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "LED lamp with adjustable color temperature"
+    },
+    {
+      "id": 74,
+      "name": "Speaker Portable V3",
+      "price": 272.38,
+      "category": "audio",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Portable bluetooth speaker waterproof"
+    },
+    {
+      "id": 75,
+      "name": "Graphics Tablet Wireless V2",
+      "price": 28.01,
+      "category": "peripherals",
+      "rating": 5.0,
+      "in_stock": true,
+      "description": "Drawing tablet with pressure sensitivity"
+    },
+    {
+      "id": 76,
+      "name": "NVMe SSD Smart V2",
+      "price": 187.6,
+      "category": "storage",
+      "rating": 4.8,
+      "in_stock": true,
+      "description": "Internal NVMe drive PCIe Gen4"
+    },
+    {
+      "id": 77,
+      "name": "Docking Station Digital 2026",
+      "price": 281.57,
+      "category": "accessories",
+      "rating": 4.2,
+      "in_stock": true,
+      "description": "USB-C dock with multiple display outputs"
+    },
+    {
+      "id": 78,
+      "name": "Mousepad Quick 2026",
+      "price": 278.16,
+      "category": "peripherals",
+      "rating": 4.8,
+      "in_stock": true,
+      "description": "Extended desk pad with stitched edges"
+    },
+    {
+      "id": 79,
+      "name": "Ring Light Silent V2",
+      "price": 313.57,
+      "category": "accessories",
+      "rating": 3.8,
+      "in_stock": true,
+      "description": "Clip-on light with brightness control"
+    },
+    {
+      "id": 80,
+      "name": "Cable Dual 2026",
+      "price": 211.99,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "High-speed data and charging cable"
+    },
+    {
+      "id": 81,
+      "name": "Keyboard Wrist Rest Pro V2",
+      "price": 188.01,
+      "category": "peripherals",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Memory foam wrist support"
+    },
+    {
+      "id": 82,
+      "name": "Laptop Stand Ultra Gen2",
+      "price": 242.22,
+      "category": "accessories",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "Aluminum laptop riser adjustable angle"
+    },
+    {
+      "id": 83,
+      "name": "Webcam Cover Slim Gen2",
+      "price": 327.84,
+      "category": "accessories",
+      "rating": 4.8,
+      "in_stock": true,
+      "description": "Privacy slider for laptop camera"
+    },
+    {
+      "id": 84,
+      "name": "Screen Protector Max Gen2",
+      "price": 183.9,
+      "category": "accessories",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Anti-glare matte screen film"
+    },
+    {
+      "id": 85,
+      "name": "USB Flash Drive Mini SE",
+      "price": 111.07,
+      "category": "storage",
+      "rating": 3.9,
+      "in_stock": true,
+      "description": "Compact metal USB 3.2 flash drive"
+    },
+    {
+      "id": 86,
+      "name": "Power Strip Lite Gen2",
+      "price": 198.98,
+      "category": "accessories",
+      "rating": 3.9,
+      "in_stock": true,
+      "description": "Smart power strip with USB ports and surge protection"
+    },
+    {
+      "id": 87,
+      "name": "Monitor Light Bar Plus 2026",
+      "price": 121.42,
+      "category": "accessories",
+      "rating": 3.9,
+      "in_stock": true,
+      "description": "Screen-mounted LED bar for eye comfort"
+    },
+    {
+      "id": 88,
+      "name": "Trackball Mouse Elite Gen2",
+      "price": 41.42,
+      "category": "peripherals",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Ergonomic trackball with thumb control"
+    },
+    {
+      "id": 89,
+      "name": "Audio Interface Advanced V3",
+      "price": 285.49,
+      "category": "audio",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "USB audio interface for recording"
+    },
+    {
+      "id": 90,
+      "name": "Desk Organizer Basic Gen2",
+      "price": 191.7,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": true,
+      "description": "Multi-slot desktop storage with phone stand"
+    },
+    {
+      "id": 91,
+      "name": "Mouse Premium SE",
+      "price": 362.88,
+      "category": "peripherals",
+      "rating": 4.4,
+      "in_stock": true,
+      "description": "Ergonomic mouse with adjustable DPI and programmable buttons"
+    },
+    {
+      "id": 92,
+      "name": "Keyboard Essential Gen2",
+      "price": 158.34,
+      "category": "peripherals",
+      "rating": 3.5,
+      "in_stock": true,
+      "description": "Mechanical keyboard with customizable backlighting"
+    },
+    {
+      "id": 93,
+      "name": "USB-C Hub Compact SE",
+      "price": 342.83,
+      "category": "accessories",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "Multi-port hub with HDMI and PD charging"
+    },
+    {
+      "id": 94,
+      "name": "Monitor Stand Portable 2026",
+      "price": 296.5,
+      "category": "accessories",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Height adjustable stand for monitors"
+    },
+    {
+      "id": 95,
+      "name": "Webcam Wireless SE",
+      "price": 95.56,
+      "category": "peripherals",
+      "rating": 4.2,
+      "in_stock": false,
+      "description": "HD webcam with auto-focus for video calls"
+    },
+    {
+      "id": 96,
+      "name": "Laptop Sleeve Smart X",
+      "price": 270.85,
+      "category": "accessories",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Protective sleeve with water-resistant coating"
+    },
+    {
+      "id": 97,
+      "name": "Headphones Digital SE",
+      "price": 368.61,
+      "category": "audio",
+      "rating": 5.0,
+      "in_stock": true,
+      "description": "Over-ear headphones with noise cancellation"
+    },
+    {
+      "id": 98,
+      "name": "Microphone Quick SE",
+      "price": 240.83,
+      "category": "audio",
+      "rating": 4.5,
+      "in_stock": false,
+      "description": "Condenser microphone with cardioid pattern"
+    },
+    {
+      "id": 99,
+      "name": "Cable Kit Silent SE",
+      "price": 62.91,
+      "category": "accessories",
+      "rating": 4.2,
+      "in_stock": false,
+      "description": "Cable management set with velcro straps"
+    },
+    {
+      "id": 100,
+      "name": "SSD External Dual SE",
+      "price": 137.66,
+      "category": "storage",
+      "rating": 4.2,
+      "in_stock": true,
+      "description": "Portable SSD with USB-C interface"
+    }
+  ]
+}

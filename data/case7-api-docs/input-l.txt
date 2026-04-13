@@ -1,0 +1,288 @@
+API Documentation
+
+GET /api/v2/products
+  List all products with pagination
+  Parameters:
+    - page (integer, optional, default: 1): Page number
+    - per_page (integer, optional, default: 20): Items per page (max 100)
+    - category (string, optional): Filter by category slug
+    - sort (string, optional, default: created_at): Sort field: price, rating, created_at
+  Responses:
+    200: List of products
+    400: Invalid parameters
+    401: Unauthorized
+
+GET /api/v2/products/{id}
+  Get single product by ID
+  Parameters:
+    - id (integer, required): Product ID
+  Responses:
+    200: Product object
+    404: Product not found
+
+POST /api/v2/orders
+  Create a new order
+  Parameters:
+    - items (array, required): Array of {product_id, quantity}
+    - shipping_address (object, required): Address with street, city, country, postal_code
+    - payment_method (string, required): Payment method: credit_card, paypal, bank_transfer
+    - coupon_code (string, optional): Optional coupon code
+    - notes (string, optional): Order notes
+  Responses:
+    201: Order created
+    400: Validation error
+    422: Unprocessable: out of stock or invalid coupon
+
+GET /api/v2/orders/{id}
+  Get order details
+  Parameters:
+    - id (integer, required): Order ID
+  Responses:
+    200: Order with items and status
+    403: Not your order
+    404: Order not found
+
+PATCH /api/v2/orders/{id}
+  Update order (before shipping)
+  Parameters:
+    - id (integer, required): Order ID
+    - shipping_address (object, optional): Updated address
+    - notes (string, optional): Updated notes
+  Responses:
+    200: Updated order
+    400: Order already shipped
+    404: Order not found
+
+DELETE /api/v2/orders/{id}
+  Cancel order (before shipping)
+  Parameters:
+    - id (integer, required): Order ID
+    - reason (string, required): Cancellation reason
+  Responses:
+    200: Order cancelled
+    400: Cannot cancel shipped order
+    404: Order not found
+
+GET /api/v2/customers/me
+  Get current customer profile
+  Responses:
+    200: Customer profile
+    401: Unauthorized
+
+PATCH /api/v2/customers/me
+  Update customer profile
+  Parameters:
+    - name (string, optional): Full name
+    - email (string, optional): Email address
+    - phone (string, optional): Phone number
+    - language (string, optional): Preferred language (en, es, de)
+  Responses:
+    200: Updated profile
+    400: Validation error
+    409: Email already exists
+
+POST /api/v2/auth/login
+  Authenticate and get access token
+  Parameters:
+    - email (string, required): Account email
+    - password (string, required): Account password
+  Responses:
+    200: Access token + refresh token
+    401: Invalid credentials
+    429: Too many attempts
+
+POST /api/v2/auth/refresh
+  Refresh access token
+  Parameters:
+    - refresh_token (string, required): Valid refresh token
+  Responses:
+    200: New access token
+    401: Invalid or expired refresh token
+
+GET /api/v2/categories
+  List all product categories
+  Parameters:
+    - include_empty (boolean, optional, default: False): Include categories with 0 products
+  Responses:
+    200: List of categories with product counts
+
+POST /api/v2/reviews
+  Submit a product review
+  Parameters:
+    - product_id (integer, required): Product to review
+    - rating (integer, required): Rating 1-5
+    - title (string, required): Review title
+    - body (string, required): Review text
+  Responses:
+    201: Review created (pending moderation)
+    400: Validation error
+    409: Already reviewed this product
+
+GET /api/v2/reviews
+  List reviews for a product
+  Parameters:
+    - product_id (integer, required): Product ID
+    - sort (string, optional, default: newest): Sort: newest, highest, lowest, helpful
+    - page (integer, optional, default: 1): Page number
+  Responses:
+    200: List of approved reviews
+    404: Product not found
+
+POST /api/v2/cart/items
+  Add item to cart
+  Parameters:
+    - product_id (integer, required): Product ID
+    - quantity (integer, optional, default: 1): Quantity to add
+  Responses:
+    200: Updated cart
+    400: Out of stock
+    404: Product not found
+
+GET /api/v2/cart
+  Get current cart contents
+  Responses:
+    200: Cart with items, totals, and applicable discounts
+
+DELETE /api/v2/cart/items/{product_id}
+  Remove item from cart
+  Parameters:
+    - product_id (integer, required): Product ID to remove
+  Responses:
+    200: Updated cart
+    404: Item not in cart
+
+POST /api/v2/subscriptions
+  Create a recurring subscription
+  Parameters:
+    - plan_id (string, required): Subscription plan ID
+    - payment_method (string, required): Payment method token
+    - billing_cycle (string, optional, default: monthly): Billing cycle: monthly, quarterly, annual
+  Responses:
+    201: Subscription created
+    400: Invalid plan or payment
+    402: Payment failed
+
+GET /api/v2/shipping/rates
+  Calculate shipping rates
+  Parameters:
+    - country (string, required): ISO 3166-1 alpha-2 country code
+    - weight_kg (number, required): Total weight in kg
+    - postal_code (string, optional): Destination postal code
+  Responses:
+    200: Available shipping methods with rates
+    400: Invalid country or weight
+
+POST /api/v2/webhooks
+  Register a webhook endpoint
+  Parameters:
+    - url (string, required): HTTPS callback URL
+    - events (array, required): Events to subscribe: order.created, order.shipped, payment.received
+    - secret (string, optional): Signing secret for payload verification
+  Responses:
+    201: Webhook registered
+    400: Invalid URL or events
+    409: URL already registered
+
+GET /api/v2/analytics/sales
+  Get sales analytics summary
+  Parameters:
+    - period (string, required): Period: today, week, month, quarter, year
+    - group_by (string, optional, default: day): Group by: day, week, month
+    - category (string, optional): Filter by category slug
+  Responses:
+    200: Sales data with revenue, orders count, average order value
+    400: Invalid period
+    403: Admin access required
+
+POST /api/v2/coupons
+  Create a coupon code
+  Parameters:
+    - code (string, required): Unique coupon code
+    - discount_type (string, required): Type: percentage, fixed_amount, free_shipping
+    - discount_value (number, required): Discount value (% or EUR amount)
+    - min_order (number, optional, default: 0): Minimum order amount
+    - max_uses (integer, optional): Maximum total uses (null = unlimited)
+    - expires_at (string, optional): Expiration date (ISO 8601)
+  Responses:
+    201: Coupon created
+    400: Validation error
+    409: Coupon code already exists
+
+GET /api/v2/inventory
+  Get inventory levels
+  Parameters:
+    - product_ids (array, optional): Filter by product IDs (comma-separated)
+    - low_stock (boolean, optional, default: False): Only show items with stock < threshold
+    - threshold (integer, optional, default: 10): Low stock threshold
+  Responses:
+    200: Inventory levels per product with warehouse breakdown
+    403: Admin access required
+
+POST /api/v2/exports
+  Request data export
+  Parameters:
+    - type (string, required): Export type: orders, customers, products, reviews
+    - format (string, optional, default: csv): Format: csv, json, xlsx
+    - date_from (string, optional): Start date filter (ISO 8601)
+    - date_to (string, optional): End date filter (ISO 8601)
+  Responses:
+    202: Export queued, download URL sent via email
+    400: Invalid parameters
+    403: Admin access required
+
+GET /api/v2/search
+  Full-text product search with filters
+  Parameters:
+    - q (string, required): Search query
+    - category (string, optional): Category filter
+    - price_min (number, optional): Minimum price
+    - price_max (number, optional): Maximum price
+    - in_stock (boolean, optional): Only in-stock items
+    - sort (string, optional, default: relevance): Sort: relevance, price_asc, price_desc, rating
+  Responses:
+    200: Search results with facets and total count
+    400: Query too short (min 2 chars)
+
+PUT /api/v2/products/{id}/inventory
+  Update product inventory
+  Parameters:
+    - id (integer, required): Product ID
+    - quantity (integer, required): New stock quantity
+    - warehouse (string, optional, default: default): Warehouse identifier
+    - reason (string, optional): Reason for adjustment
+  Responses:
+    200: Updated inventory
+    400: Invalid quantity
+    404: Product not found
+
+POST /api/v2/notifications/send
+  Send notification to customer
+  Parameters:
+    - customer_id (integer, required): Target customer ID
+    - channel (string, required): Channel: email, sms, push
+    - template (string, required): Template name
+    - variables (object, optional): Template variables
+  Responses:
+    200: Notification sent
+    400: Invalid template or channel
+    404: Customer not found
+
+GET /api/v2/returns
+  List return requests
+  Parameters:
+    - status (string, optional): Filter: pending, approved, rejected, completed
+    - page (integer, optional, default: 1): Page number
+  Responses:
+    200: List of return requests with items and status
+    403: Admin access required
+
+POST /api/v2/returns
+  Create a return request
+  Parameters:
+    - order_id (integer, required): Original order ID
+    - items (array, required): Items to return: [{product_id, quantity, reason}]
+    - preferred_refund (string, optional, default: original_method): Refund method: original_method, store_credit
+  Responses:
+    201: Return request created
+    400: Return window expired (30 days)
+    404: Order not found

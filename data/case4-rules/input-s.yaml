@@ -1,0 +1,89 @@
+rules:
+- id: R1
+  condition: order.total > 100
+  action: apply 10% discount
+  priority: 1
+- id: R2
+  condition: order.category == 'electronics' AND order.total > 500
+  action: free shipping
+  priority: 2
+- id: R3
+  condition: customer.is_vip == true
+  action: apply additional 5% discount
+  priority: 3
+- id: R4
+  condition: order.shipping_country NOT IN ['ES', 'PT', 'FR', 'DE', 'IT']
+  action: add 15 EUR surcharge
+  priority: 1
+- id: R5
+  condition: coupon_code == 'LAUNCH2026'
+  action: free shipping AND 20% discount (max 50 EUR)
+  priority: 0
+- id: R6
+  condition: order.items_count > 5
+  action: apply 5% bulk discount
+  priority: 4
+- id: R7
+  condition: order.payment_method == 'bank_transfer'
+  action: apply 2% payment discount
+  priority: 5
+- id: R8
+  condition: order.total < 25
+  action: add 4.99 EUR handling fee
+  priority: 1
+orders:
+- order_id: ORD-1001
+  customer:
+    is_vip: true
+    orders_count: 1
+    account_age_days: 269
+  items_count: 1
+  total: 672.86
+  category: electronics
+  shipping_country: 'NO'
+  payment_method: credit_card
+  coupon_code: null
+- order_id: ORD-1002
+  customer:
+    is_vip: false
+    orders_count: 20
+    account_age_days: 119
+  items_count: 2
+  total: 568.66
+  category: electronics
+  shipping_country: DE
+  payment_method: klarna
+  coupon_code: null
+- order_id: ORD-1003
+  customer:
+    is_vip: false
+    orders_count: 20
+    account_age_days: 342
+  items_count: 15
+  total: 497.05
+  category: furniture
+  shipping_country: 'NO'
+  payment_method: klarna
+  coupon_code: null
+- order_id: ORD-1004
+  customer:
+    is_vip: false
+    orders_count: 17
+    account_age_days: 211
+  items_count: 1
+  total: 23.21
+  category: accessories
+  shipping_country: IT
+  payment_method: paypal
+  coupon_code: null
+- order_id: ORD-1005
+  customer:
+    is_vip: false
+    orders_count: 13
+    account_age_days: 92
+  items_count: 2
+  total: 735.26
+  category: storage
+  shipping_country: FR
+  payment_method: bank_transfer
+  coupon_code: null

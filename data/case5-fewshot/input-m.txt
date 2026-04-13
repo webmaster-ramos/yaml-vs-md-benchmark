@@ -1,0 +1,61 @@
+Support Ticket Classification
+
+Examples:
+
+  Text: I was charged twice for my last order #7116. Please refund the duplicate payment.
+  Category: billing
+
+  Text: I get a 500 error when trying to checkout. This has been happening for 21 days.
+  Category: technical
+
+  Text: Please add support for Apple Pay at checkout.
+  Category: feature_request
+
+  Text: Product reviews appear under the wrong product after using the search filter.
+  Category: bug_report
+
+  Text: Can I visit your showroom? Where is it located?
+  Category: general
+
+  Text: My subscription was renewed but I cancelled it 10 days ago.
+  Category: billing
+
+  Text: Two-factor authentication code is not being sent to my phone.
+  Category: technical
+
+  Text: Can you add integration with ShipStation for shipping rate comparison?
+  Category: feature_request
+
+  Text: The stock counter shows negative numbers (-8) for some products.
+  Category: bug_report
+
+  Text: Do you have a physical catalog I can request?
+  Category: general
+
+  Text: I was promised free shipping but got charged $450 for delivery.
+  Category: billing
+
+  Text: The real-time inventory shows items as available but checkout says out of stock.
+  Category: technical
+
+  Text: It would be nice to have order status webhooks in real-time.
+  Category: feature_request
+
+  Text: User profile update saves the name but silently drops the phone number.
+  Category: bug_report
+
+  Text: What's the difference between Standard and Premium membership?
+  Category: general
+
+Classify these tickets:
+
+  1. I received a collections notice but I already paid invoice #5402.
+  2. SSL certificate warning appears intermittently on the admin panel.
+  3. Please add support for recurring/subscription orders.
+  4. The 'Track Order' link in email leads to a 404 page for orders older than 30 days.
+  5. How do I contact your data protection officer regarding GDPR?
+  6. I was charged twice for my last order #2631. Please refund the duplicate payment.
+  7. I get a 500 error when trying to checkout. This has been happening for 23 days.
+  8. Please add support for Apple Pay at checkout.
+  9. Product reviews appear under the wrong product after using the search filter.
+  10. Can I visit your showroom? Where is it located?

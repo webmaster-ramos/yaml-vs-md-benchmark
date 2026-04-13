@@ -1,0 +1,602 @@
+endpoints:
+- method: GET
+  path: /api/v2/products
+  desc: List all products with pagination
+  params:
+  - name: page
+    type: integer
+    required: false
+    default: 1
+    desc: Page number
+  - name: per_page
+    type: integer
+    required: false
+    default: 20
+    desc: Items per page (max 100)
+  - name: category
+    type: string
+    required: false
+    default: null
+    desc: Filter by category slug
+  - name: sort
+    type: string
+    required: false
+    default: created_at
+    desc: 'Sort field: price, rating, created_at'
+  responses:
+    '200': List of products
+    '400': Invalid parameters
+    '401': Unauthorized
+- method: GET
+  path: /api/v2/products/{id}
+  desc: Get single product by ID
+  params:
+  - name: id
+    type: integer
+    required: true
+    default: null
+    desc: Product ID
+  responses:
+    '200': Product object
+    '404': Product not found
+- method: POST
+  path: /api/v2/orders
+  desc: Create a new order
+  params:
+  - name: items
+    type: array
+    required: true
+    default: null
+    desc: Array of {product_id, quantity}
+  - name: shipping_address
+    type: object
+    required: true
+    default: null
+    desc: Address with street, city, country, postal_code
+  - name: payment_method
+    type: string
+    required: true
+    default: null
+    desc: 'Payment method: credit_card, paypal, bank_transfer'
+  - name: coupon_code
+    type: string
+    required: false
+    default: null
+    desc: Optional coupon code
+  - name: notes
+    type: string
+    required: false
+    default: null
+    desc: Order notes
+  responses:
+    '201': Order created
+    '400': Validation error
+    '422': 'Unprocessable: out of stock or invalid coupon'
+- method: GET
+  path: /api/v2/orders/{id}
+  desc: Get order details
+  params:
+  - name: id
+    type: integer
+    required: true
+    default: null
+    desc: Order ID
+  responses:
+    '200': Order with items and status
+    '403': Not your order
+    '404': Order not found
+- method: PATCH
+  path: /api/v2/orders/{id}
+  desc: Update order (before shipping)
+  params:
+  - name: id
+    type: integer
+    required: true
+    default: null
+    desc: Order ID
+  - name: shipping_address
+    type: object
+    required: false
+    default: null
+    desc: Updated address
+  - name: notes
+    type: string
+    required: false
+    default: null
+    desc: Updated notes
+  responses:
+    '200': Updated order
+    '400': Order already shipped
+    '404': Order not found
+- method: DELETE
+  path: /api/v2/orders/{id}
+  desc: Cancel order (before shipping)
+  params:
+  - name: id
+    type: integer
+    required: true
+    default: null
+    desc: Order ID
+  - name: reason
+    type: string
+    required: true
+    default: null
+    desc: Cancellation reason
+  responses:
+    '200': Order cancelled
+    '400': Cannot cancel shipped order
+    '404': Order not found
+- method: GET
+  path: /api/v2/customers/me
+  desc: Get current customer profile
+  params: []
+  responses:
+    '200': Customer profile
+    '401': Unauthorized
+- method: PATCH
+  path: /api/v2/customers/me
+  desc: Update customer profile
+  params:
+  - name: name
+    type: string
+    required: false
+    default: null
+    desc: Full name
+  - name: email
+    type: string
+    required: false
+    default: null
+    desc: Email address
+  - name: phone
+    type: string
+    required: false
+    default: null
+    desc: Phone number
+  - name: language
+    type: string
+    required: false
+    default: null
+    desc: Preferred language (en, es, de)
+  responses:
+    '200': Updated profile
+    '400': Validation error
+    '409': Email already exists
+- method: POST
+  path: /api/v2/auth/login
+  desc: Authenticate and get access token
+  params:
+  - name: email
+    type: string
+    required: true
+    default: null
+    desc: Account email
+  - name: password
+    type: string
+    required: true
+    default: null
+    desc: Account password
+  responses:
+    '200': Access token + refresh token
+    '401': Invalid credentials
+    '429': Too many attempts
+- method: POST
+  path: /api/v2/auth/refresh
+  desc: Refresh access token
+  params:
+  - name: refresh_token
+    type: string
+    required: true
+    default: null
+    desc: Valid refresh token
+  responses:
+    '200': New access token
+    '401': Invalid or expired refresh token
+- method: GET
+  path: /api/v2/categories
+  desc: List all product categories
+  params:
+  - name: include_empty
+    type: boolean
+    required: false
+    default: false
+    desc: Include categories with 0 products
+  responses:
+    '200': List of categories with product counts
+- method: POST
+  path: /api/v2/reviews
+  desc: Submit a product review
+  params:
+  - name: product_id
+    type: integer
+    required: true
+    default: null
+    desc: Product to review
+  - name: rating
+    type: integer
+    required: true
+    default: null
+    desc: Rating 1-5
+  - name: title
+    type: string
+    required: true
+    default: null
+    desc: Review title
+  - name: body
+    type: string
+    required: true
+    default: null
+    desc: Review text
+  responses:
+    '201': Review created (pending moderation)
+    '400': Validation error
+    '409': Already reviewed this product
+- method: GET
+  path: /api/v2/reviews
+  desc: List reviews for a product
+  params:
+  - name: product_id
+    type: integer
+    required: true
+    default: null
+    desc: Product ID
+  - name: sort
+    type: string
+    required: false
+    default: newest
+    desc: 'Sort: newest, highest, lowest, helpful'
+  - name: page
+    type: integer
+    required: false
+    default: 1
+    desc: Page number
+  responses:
+    '200': List of approved reviews
+    '404': Product not found
+- method: POST
+  path: /api/v2/cart/items
+  desc: Add item to cart
+  params:
+  - name: product_id
+    type: integer
+    required: true
+    default: null
+    desc: Product ID
+  - name: quantity
+    type: integer
+    required: false
+    default: 1
+    desc: Quantity to add
+  responses:
+    '200': Updated cart
+    '400': Out of stock
+    '404': Product not found
+- method: GET
+  path: /api/v2/cart
+  desc: Get current cart contents
+  params: []
+  responses:
+    '200': Cart with items, totals, and applicable discounts
+- method: DELETE
+  path: /api/v2/cart/items/{product_id}
+  desc: Remove item from cart
+  params:
+  - name: product_id
+    type: integer
+    required: true
+    default: null
+    desc: Product ID to remove
+  responses:
+    '200': Updated cart
+    '404': Item not in cart
+- method: POST
+  path: /api/v2/subscriptions
+  desc: Create a recurring subscription
+  params:
+  - name: plan_id
+    type: string
+    required: true
+    default: null
+    desc: Subscription plan ID
+  - name: payment_method
+    type: string
+    required: true
+    default: null
+    desc: Payment method token
+  - name: billing_cycle
+    type: string
+    required: false
+    default: monthly
+    desc: 'Billing cycle: monthly, quarterly, annual'
+  responses:
+    '201': Subscription created
+    '400': Invalid plan or payment
+    '402': Payment failed
+- method: GET
+  path: /api/v2/shipping/rates
+  desc: Calculate shipping rates
+  params:
+  - name: country
+    type: string
+    required: true
+    default: null
+    desc: ISO 3166-1 alpha-2 country code
+  - name: weight_kg
+    type: number
+    required: true
+    default: null
+    desc: Total weight in kg
+  - name: postal_code
+    type: string
+    required: false
+    default: null
+    desc: Destination postal code
+  responses:
+    '200': Available shipping methods with rates
+    '400': Invalid country or weight
+- method: POST
+  path: /api/v2/webhooks
+  desc: Register a webhook endpoint
+  params:
+  - name: url
+    type: string
+    required: true
+    default: null
+    desc: HTTPS callback URL
+  - name: events
+    type: array
+    required: true
+    default: null
+    desc: 'Events to subscribe: order.created, order.shipped, payment.received'
+  - name: secret
+    type: string
+    required: false
+    default: null
+    desc: Signing secret for payload verification
+  responses:
+    '201': Webhook registered
+    '400': Invalid URL or events
+    '409': URL already registered
+- method: GET
+  path: /api/v2/analytics/sales
+  desc: Get sales analytics summary
+  params:
+  - name: period
+    type: string
+    required: true
+    default: null
+    desc: 'Period: today, week, month, quarter, year'
+  - name: group_by
+    type: string
+    required: false
+    default: day
+    desc: 'Group by: day, week, month'
+  - name: category
+    type: string
+    required: false
+    default: null
+    desc: Filter by category slug
+  responses:
+    '200': Sales data with revenue, orders count, average order value
+    '400': Invalid period
+    '403': Admin access required
+- method: POST
+  path: /api/v2/coupons
+  desc: Create a coupon code
+  params:
+  - name: code
+    type: string
+    required: true
+    default: null
+    desc: Unique coupon code
+  - name: discount_type
+    type: string
+    required: true
+    default: null
+    desc: 'Type: percentage, fixed_amount, free_shipping'
+  - name: discount_value
+    type: number
+    required: true
+    default: null
+    desc: Discount value (% or EUR amount)
+  - name: min_order
+    type: number
+    required: false
+    default: 0
+    desc: Minimum order amount
+  - name: max_uses
+    type: integer
+    required: false
+    default: null
+    desc: Maximum total uses (null = unlimited)
+  - name: expires_at
+    type: string
+    required: false
+    default: null
+    desc: Expiration date (ISO 8601)
+  responses:
+    '201': Coupon created
+    '400': Validation error
+    '409': Coupon code already exists
+- method: GET
+  path: /api/v2/inventory
+  desc: Get inventory levels
+  params:
+  - name: product_ids
+    type: array
+    required: false
+    default: null
+    desc: Filter by product IDs (comma-separated)
+  - name: low_stock
+    type: boolean
+    required: false
+    default: false
+    desc: Only show items with stock < threshold
+  - name: threshold
+    type: integer
+    required: false
+    default: 10
+    desc: Low stock threshold
+  responses:
+    '200': Inventory levels per product with warehouse breakdown
+    '403': Admin access required
+- method: POST
+  path: /api/v2/exports
+  desc: Request data export
+  params:
+  - name: type
+    type: string
+    required: true
+    default: null
+    desc: 'Export type: orders, customers, products, reviews'
+  - name: format
+    type: string
+    required: false
+    default: csv
+    desc: 'Format: csv, json, xlsx'
+  - name: date_from
+    type: string
+    required: false
+    default: null
+    desc: Start date filter (ISO 8601)
+  - name: date_to
+    type: string
+    required: false
+    default: null
+    desc: End date filter (ISO 8601)
+  responses:
+    '202': Export queued, download URL sent via email
+    '400': Invalid parameters
+    '403': Admin access required
+- method: GET
+  path: /api/v2/search
+  desc: Full-text product search with filters
+  params:
+  - name: q
+    type: string
+    required: true
+    default: null
+    desc: Search query
+  - name: category
+    type: string
+    required: false
+    default: null
+    desc: Category filter
+  - name: price_min
+    type: number
+    required: false
+    default: null
+    desc: Minimum price
+  - name: price_max
+    type: number
+    required: false
+    default: null
+    desc: Maximum price
+  - name: in_stock
+    type: boolean
+    required: false
+    default: null
+    desc: Only in-stock items
+  - name: sort
+    type: string
+    required: false
+    default: relevance
+    desc: 'Sort: relevance, price_asc, price_desc, rating'
+  responses:
+    '200': Search results with facets and total count
+    '400': Query too short (min 2 chars)
+- method: PUT
+  path: /api/v2/products/{id}/inventory
+  desc: Update product inventory
+  params:
+  - name: id
+    type: integer
+    required: true
+    default: null
+    desc: Product ID
+  - name: quantity
+    type: integer
+    required: true
+    default: null
+    desc: New stock quantity
+  - name: warehouse
+    type: string
+    required: false
+    default: default
+    desc: Warehouse identifier
+  - name: reason
+    type: string
+    required: false
+    default: null
+    desc: Reason for adjustment
+  responses:
+    '200': Updated inventory
+    '400': Invalid quantity
+    '404': Product not found
+- method: POST
+  path: /api/v2/notifications/send
+  desc: Send notification to customer
+  params:
+  - name: customer_id
+    type: integer
+    required: true
+    default: null
+    desc: Target customer ID
+  - name: channel
+    type: string
+    required: true
+    default: null
+    desc: 'Channel: email, sms, push'
+  - name: template
+    type: string
+    required: true
+    default: null
+    desc: Template name
+  - name: variables
+    type: object
+    required: false
+    default: null
+    desc: Template variables
+  responses:
+    '200': Notification sent
+    '400': Invalid template or channel
+    '404': Customer not found
+- method: GET
+  path: /api/v2/returns
+  desc: List return requests
+  params:
+  - name: status
+    type: string
+    required: false
+    default: null
+    desc: 'Filter: pending, approved, rejected, completed'
+  - name: page
+    type: integer
+    required: false
+    default: 1
+    desc: Page number
+  responses:
+    '200': List of return requests with items and status
+    '403': Admin access required
+- method: POST
+  path: /api/v2/returns
+  desc: Create a return request
+  params:
+  - name: order_id
+    type: integer
+    required: true
+    default: null
+    desc: Original order ID
+  - name: items
+    type: array
+    required: true
+    default: null
+    desc: 'Items to return: [{product_id, quantity, reason}]'
+  - name: preferred_refund
+    type: string
+    required: false
+    default: original_method
+    desc: 'Refund method: original_method, store_credit'
+  responses:
+    '201': Return request created
+    '400': Return window expired (30 days)
+    '404': Order not found

@@ -1,0 +1,842 @@
+[
+  {
+    "case": "case1-instructions",
+    "size": "l",
+    "format": "json",
+    "tokens": 1063,
+    "chars": 4036
+  },
+  {
+    "case": "case1-instructions",
+    "size": "l",
+    "format": "md",
+    "tokens": 818,
+    "chars": 3411
+  },
+  {
+    "case": "case1-instructions",
+    "size": "l",
+    "format": "toon",
+    "tokens": 854,
+    "chars": 3370
+  },
+  {
+    "case": "case1-instructions",
+    "size": "l",
+    "format": "txt",
+    "tokens": 878,
+    "chars": 3470
+  },
+  {
+    "case": "case1-instructions",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 912,
+    "chars": 3494
+  },
+  {
+    "case": "case1-instructions",
+    "size": "m",
+    "format": "json",
+    "tokens": 563,
+    "chars": 2097
+  },
+  {
+    "case": "case1-instructions",
+    "size": "m",
+    "format": "md",
+    "tokens": 425,
+    "chars": 1762
+  },
+  {
+    "case": "case1-instructions",
+    "size": "m",
+    "format": "toon",
+    "tokens": 451,
+    "chars": 1741
+  },
+  {
+    "case": "case1-instructions",
+    "size": "m",
+    "format": "txt",
+    "tokens": 455,
+    "chars": 1785
+  },
+  {
+    "case": "case1-instructions",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 472,
+    "chars": 1795
+  },
+  {
+    "case": "case1-instructions",
+    "size": "s",
+    "format": "json",
+    "tokens": 197,
+    "chars": 712
+  },
+  {
+    "case": "case1-instructions",
+    "size": "s",
+    "format": "md",
+    "tokens": 139,
+    "chars": 587
+  },
+  {
+    "case": "case1-instructions",
+    "size": "s",
+    "format": "toon",
+    "tokens": 150,
+    "chars": 571
+  },
+  {
+    "case": "case1-instructions",
+    "size": "s",
+    "format": "txt",
+    "tokens": 149,
+    "chars": 591
+  },
+  {
+    "case": "case1-instructions",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 153,
+    "chars": 590
+  },
+  {
+    "case": "case2-products",
+    "size": "l",
+    "format": "json",
+    "tokens": 15879,
+    "chars": 46055
+  },
+  {
+    "case": "case2-products",
+    "size": "l",
+    "format": "md",
+    "tokens": 7814,
+    "chars": 21328
+  },
+  {
+    "case": "case2-products",
+    "size": "l",
+    "format": "toon",
+    "tokens": 6088,
+    "chars": 18300
+  },
+  {
+    "case": "case2-products",
+    "size": "l",
+    "format": "txt",
+    "tokens": 7408,
+    "chars": 22950
+  },
+  {
+    "case": "case2-products",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 11269,
+    "chars": 32643
+  },
+  {
+    "case": "case2-products",
+    "size": "m",
+    "format": "json",
+    "tokens": 7943,
+    "chars": 22964
+  },
+  {
+    "case": "case2-products",
+    "size": "m",
+    "format": "md",
+    "tokens": 3922,
+    "chars": 10667
+  },
+  {
+    "case": "case2-products",
+    "size": "m",
+    "format": "toon",
+    "tokens": 3052,
+    "chars": 9109
+  },
+  {
+    "case": "case2-products",
+    "size": "m",
+    "format": "txt",
+    "tokens": 3705,
+    "chars": 11414
+  },
+  {
+    "case": "case2-products",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 5633,
+    "chars": 16252
+  },
+  {
+    "case": "case2-products",
+    "size": "s",
+    "format": "json",
+    "tokens": 1576,
+    "chars": 4536
+  },
+  {
+    "case": "case2-products",
+    "size": "s",
+    "format": "md",
+    "tokens": 781,
+    "chars": 2183
+  },
+  {
+    "case": "case2-products",
+    "size": "s",
+    "format": "toon",
+    "tokens": 605,
+    "chars": 1800
+  },
+  {
+    "case": "case2-products",
+    "size": "s",
+    "format": "txt",
+    "tokens": 714,
+    "chars": 2229
+  },
+  {
+    "case": "case2-products",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 1106,
+    "chars": 3184
+  },
+  {
+    "case": "case3-tasks",
+    "size": "l",
+    "format": "json",
+    "tokens": 8500,
+    "chars": 25214
+  },
+  {
+    "case": "case3-tasks",
+    "size": "l",
+    "format": "md",
+    "tokens": 2943,
+    "chars": 9255
+  },
+  {
+    "case": "case3-tasks",
+    "size": "l",
+    "format": "toon",
+    "tokens": 2267,
+    "chars": 7151
+  },
+  {
+    "case": "case3-tasks",
+    "size": "l",
+    "format": "txt",
+    "tokens": 2637,
+    "chars": 9790
+  },
+  {
+    "case": "case3-tasks",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 5547,
+    "chars": 16013
+  },
+  {
+    "case": "case3-tasks",
+    "size": "m",
+    "format": "json",
+    "tokens": 3567,
+    "chars": 10481
+  },
+  {
+    "case": "case3-tasks",
+    "size": "m",
+    "format": "md",
+    "tokens": 1260,
+    "chars": 3867
+  },
+  {
+    "case": "case3-tasks",
+    "size": "m",
+    "format": "toon",
+    "tokens": 965,
+    "chars": 2937
+  },
+  {
+    "case": "case3-tasks",
+    "size": "m",
+    "format": "txt",
+    "tokens": 1119,
+    "chars": 4033
+  },
+  {
+    "case": "case3-tasks",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 2332,
+    "chars": 6612
+  },
+  {
+    "case": "case3-tasks",
+    "size": "s",
+    "format": "json",
+    "tokens": 1050,
+    "chars": 3074
+  },
+  {
+    "case": "case3-tasks",
+    "size": "s",
+    "format": "md",
+    "tokens": 392,
+    "chars": 1257
+  },
+  {
+    "case": "case3-tasks",
+    "size": "s",
+    "format": "toon",
+    "tokens": 298,
+    "chars": 916
+  },
+  {
+    "case": "case3-tasks",
+    "size": "s",
+    "format": "txt",
+    "tokens": 311,
+    "chars": 1167
+  },
+  {
+    "case": "case3-tasks",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 677,
+    "chars": 1964
+  },
+  {
+    "case": "case4-rules",
+    "size": "l",
+    "format": "json",
+    "tokens": 5210,
+    "chars": 14741
+  },
+  {
+    "case": "case4-rules",
+    "size": "l",
+    "format": "md",
+    "tokens": 2482,
+    "chars": 6137
+  },
+  {
+    "case": "case4-rules",
+    "size": "l",
+    "format": "toon",
+    "tokens": 1935,
+    "chars": 5042
+  },
+  {
+    "case": "case4-rules",
+    "size": "l",
+    "format": "txt",
+    "tokens": 2708,
+    "chars": 7318
+  },
+  {
+    "case": "case4-rules",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 3733,
+    "chars": 10291
+  },
+  {
+    "case": "case4-rules",
+    "size": "m",
+    "format": "json",
+    "tokens": 2622,
+    "chars": 7323
+  },
+  {
+    "case": "case4-rules",
+    "size": "m",
+    "format": "md",
+    "tokens": 1289,
+    "chars": 3162
+  },
+  {
+    "case": "case4-rules",
+    "size": "m",
+    "format": "toon",
+    "tokens": 1001,
+    "chars": 2545
+  },
+  {
+    "case": "case4-rules",
+    "size": "m",
+    "format": "txt",
+    "tokens": 1375,
+    "chars": 3636
+  },
+  {
+    "case": "case4-rules",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 1881,
+    "chars": 5089
+  },
+  {
+    "case": "case4-rules",
+    "size": "s",
+    "format": "json",
+    "tokens": 1060,
+    "chars": 2887
+  },
+  {
+    "case": "case4-rules",
+    "size": "s",
+    "format": "md",
+    "tokens": 534,
+    "chars": 1289
+  },
+  {
+    "case": "case4-rules",
+    "size": "s",
+    "format": "toon",
+    "tokens": 403,
+    "chars": 949
+  },
+  {
+    "case": "case4-rules",
+    "size": "s",
+    "format": "txt",
+    "tokens": 516,
+    "chars": 1296
+  },
+  {
+    "case": "case4-rules",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 758,
+    "chars": 1971
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "l",
+    "format": "json",
+    "tokens": 2131,
+    "chars": 7599
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "l",
+    "format": "md",
+    "tokens": 1166,
+    "chars": 4774
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "l",
+    "format": "toon",
+    "tokens": 996,
+    "chars": 4395
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "l",
+    "format": "txt",
+    "tokens": 1332,
+    "chars": 5367
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 1468,
+    "chars": 5829
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "m",
+    "format": "json",
+    "tokens": 909,
+    "chars": 3198
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "m",
+    "format": "md",
+    "tokens": 506,
+    "chars": 2039
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "m",
+    "format": "toon",
+    "tokens": 431,
+    "chars": 1850
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "m",
+    "format": "txt",
+    "tokens": 562,
+    "chars": 2237
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 627,
+    "chars": 2456
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "s",
+    "format": "json",
+    "tokens": 377,
+    "chars": 1276
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "s",
+    "format": "md",
+    "tokens": 216,
+    "chars": 844
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "s",
+    "format": "toon",
+    "tokens": 181,
+    "chars": 729
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "s",
+    "format": "txt",
+    "tokens": 227,
+    "chars": 882
+  },
+  {
+    "case": "case5-fewshot",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 253,
+    "chars": 964
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "l",
+    "format": "json",
+    "tokens": 10046,
+    "chars": 42480
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "l",
+    "format": "md",
+    "tokens": 3876,
+    "chars": 12393
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "l",
+    "format": "toon",
+    "tokens": 3212,
+    "chars": 9591
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "l",
+    "format": "txt",
+    "tokens": 3336,
+    "chars": 11532
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 6279,
+    "chars": 20761
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "m",
+    "format": "json",
+    "tokens": 4116,
+    "chars": 17147
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "m",
+    "format": "md",
+    "tokens": 1619,
+    "chars": 5028
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "m",
+    "format": "toon",
+    "tokens": 1330,
+    "chars": 3772
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "m",
+    "format": "txt",
+    "tokens": 1349,
+    "chars": 4492
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 2550,
+    "chars": 8254
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "s",
+    "format": "json",
+    "tokens": 834,
+    "chars": 3405
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "s",
+    "format": "md",
+    "tokens": 328,
+    "chars": 1050
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "s",
+    "format": "toon",
+    "tokens": 260,
+    "chars": 744
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "s",
+    "format": "txt",
+    "tokens": 256,
+    "chars": 877
+  },
+  {
+    "case": "case6-hierarchy",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 493,
+    "chars": 1606
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "l",
+    "format": "json",
+    "tokens": 6263,
+    "chars": 21686
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "l",
+    "format": "md",
+    "tokens": 3435,
+    "chars": 12221
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "l",
+    "format": "toon",
+    "tokens": 2915,
+    "chars": 9383
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "l",
+    "format": "txt",
+    "tokens": 2564,
+    "chars": 9422
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 4097,
+    "chars": 13685
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "m",
+    "format": "json",
+    "tokens": 2858,
+    "chars": 9735
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "m",
+    "format": "md",
+    "tokens": 1599,
+    "chars": 5631
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "m",
+    "format": "toon",
+    "tokens": 1351,
+    "chars": 4247
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "m",
+    "format": "txt",
+    "tokens": 1165,
+    "chars": 4189
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 1844,
+    "chars": 6078
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "s",
+    "format": "json",
+    "tokens": 1146,
+    "chars": 3872
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "s",
+    "format": "md",
+    "tokens": 637,
+    "chars": 2199
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "s",
+    "format": "toon",
+    "tokens": 534,
+    "chars": 1646
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "s",
+    "format": "txt",
+    "tokens": 472,
+    "chars": 1660
+  },
+  {
+    "case": "case7-api-docs",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 747,
+    "chars": 2417
+  },
+  {
+    "case": "case8-output",
+    "size": "l",
+    "format": "json",
+    "tokens": 49,
+    "chars": 181
+  },
+  {
+    "case": "case8-output",
+    "size": "l",
+    "format": "md",
+    "tokens": 49,
+    "chars": 179
+  },
+  {
+    "case": "case8-output",
+    "size": "l",
+    "format": "toon",
+    "tokens": 51,
+    "chars": 181
+  },
+  {
+    "case": "case8-output",
+    "size": "l",
+    "format": "txt",
+    "tokens": 50,
+    "chars": 180
+  },
+  {
+    "case": "case8-output",
+    "size": "l",
+    "format": "yaml",
+    "tokens": 50,
+    "chars": 181
+  },
+  {
+    "case": "case8-output",
+    "size": "m",
+    "format": "json",
+    "tokens": 49,
+    "chars": 180
+  },
+  {
+    "case": "case8-output",
+    "size": "m",
+    "format": "md",
+    "tokens": 49,
+    "chars": 178
+  },
+  {
+    "case": "case8-output",
+    "size": "m",
+    "format": "toon",
+    "tokens": 51,
+    "chars": 180
+  },
+  {
+    "case": "case8-output",
+    "size": "m",
+    "format": "txt",
+    "tokens": 50,
+    "chars": 179
+  },
+  {
+    "case": "case8-output",
+    "size": "m",
+    "format": "yaml",
+    "tokens": 50,
+    "chars": 180
+  },
+  {
+    "case": "case8-output",
+    "size": "s",
+    "format": "json",
+    "tokens": 49,
+    "chars": 180
+  },
+  {
+    "case": "case8-output",
+    "size": "s",
+    "format": "md",
+    "tokens": 49,
+    "chars": 178
+  },
+  {
+    "case": "case8-output",
+    "size": "s",
+    "format": "toon",
+    "tokens": 51,
+    "chars": 180
+  },
+  {
+    "case": "case8-output",
+    "size": "s",
+    "format": "txt",
+    "tokens": 50,
+    "chars": 179
+  },
+  {
+    "case": "case8-output",
+    "size": "s",
+    "format": "yaml",
+    "tokens": 50,
+    "chars": 180
+  }
+]

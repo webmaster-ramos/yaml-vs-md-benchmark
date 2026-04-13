@@ -1,0 +1,246 @@
+{
+  "examples": [
+    {
+      "text": "I was charged twice for my last order #8291. Please refund the duplicate payment.",
+      "category": "billing"
+    },
+    {
+      "text": "I get a 500 error when trying to checkout. This has been happening for 3 days.",
+      "category": "technical"
+    },
+    {
+      "text": "Please add support for Apple Pay at checkout.",
+      "category": "feature_request"
+    },
+    {
+      "text": "Product reviews appear under the wrong product after using the search filter.",
+      "category": "bug_report"
+    },
+    {
+      "text": "Can I visit your showroom? Where is it located?",
+      "category": "general"
+    },
+    {
+      "text": "My subscription was renewed but I cancelled it 12 days ago.",
+      "category": "billing"
+    },
+    {
+      "text": "Two-factor authentication code is not being sent to my phone.",
+      "category": "technical"
+    },
+    {
+      "text": "Can you add integration with ShipStation for shipping rate comparison?",
+      "category": "feature_request"
+    },
+    {
+      "text": "The stock counter shows negative numbers (-2) for some products.",
+      "category": "bug_report"
+    },
+    {
+      "text": "Do you have a physical catalog I can request?",
+      "category": "general"
+    },
+    {
+      "text": "I was promised free shipping but got charged $450 for delivery.",
+      "category": "billing"
+    },
+    {
+      "text": "The real-time inventory shows items as available but checkout says out of stock.",
+      "category": "technical"
+    },
+    {
+      "text": "It would be nice to have order status webhooks in real-time.",
+      "category": "feature_request"
+    },
+    {
+      "text": "User profile update saves the name but silently drops the phone number.",
+      "category": "bug_report"
+    },
+    {
+      "text": "What's the difference between Standard and Premium membership?",
+      "category": "general"
+    },
+    {
+      "text": "I received a collections notice but I already paid invoice #2083.",
+      "category": "billing"
+    },
+    {
+      "text": "SSL certificate warning appears intermittently on the admin panel.",
+      "category": "technical"
+    },
+    {
+      "text": "Please add support for recurring/subscription orders.",
+      "category": "feature_request"
+    },
+    {
+      "text": "The 'Track Order' link in email leads to a 404 page for orders older than 30 days.",
+      "category": "bug_report"
+    },
+    {
+      "text": "How do I contact your data protection officer regarding GDPR?",
+      "category": "general"
+    },
+    {
+      "text": "I was charged twice for my last order #8457. Please refund the duplicate payment.",
+      "category": "billing"
+    },
+    {
+      "text": "I get a 500 error when trying to checkout. This has been happening for 8 days.",
+      "category": "technical"
+    },
+    {
+      "text": "Please add support for Apple Pay at checkout.",
+      "category": "feature_request"
+    },
+    {
+      "text": "Product reviews appear under the wrong product after using the search filter.",
+      "category": "bug_report"
+    },
+    {
+      "text": "Can I visit your showroom? Where is it located?",
+      "category": "general"
+    },
+    {
+      "text": "My subscription was renewed but I cancelled it 28 days ago.",
+      "category": "billing"
+    },
+    {
+      "text": "Two-factor authentication code is not being sent to my phone.",
+      "category": "technical"
+    },
+    {
+      "text": "Can you add integration with ShipStation for shipping rate comparison?",
+      "category": "feature_request"
+    },
+    {
+      "text": "The stock counter shows negative numbers (-1) for some products.",
+      "category": "bug_report"
+    },
+    {
+      "text": "Do you have a physical catalog I can request?",
+      "category": "general"
+    },
+    {
+      "text": "I was promised free shipping but got charged $224 for delivery.",
+      "category": "billing"
+    },
+    {
+      "text": "The real-time inventory shows items as available but checkout says out of stock.",
+      "category": "technical"
+    },
+    {
+      "text": "It would be nice to have order status webhooks in real-time.",
+      "category": "feature_request"
+    },
+    {
+      "text": "User profile update saves the name but silently drops the phone number.",
+      "category": "bug_report"
+    },
+    {
+      "text": "What's the difference between Standard and Premium membership?",
+      "category": "general"
+    },
+    {
+      "text": "I received a collections notice but I already paid invoice #3546.",
+      "category": "billing"
+    },
+    {
+      "text": "SSL certificate warning appears intermittently on the admin panel.",
+      "category": "technical"
+    },
+    {
+      "text": "Please add support for recurring/subscription orders.",
+      "category": "feature_request"
+    },
+    {
+      "text": "The 'Track Order' link in email leads to a 404 page for orders older than 30 days.",
+      "category": "bug_report"
+    },
+    {
+      "text": "How do I contact your data protection officer regarding GDPR?",
+      "category": "general"
+    }
+  ],
+  "test": [
+    {
+      "text": "I was charged twice for my last order #2551. Please refund the duplicate payment.",
+      "category": "billing"
+    },
+    {
+      "text": "I get a 500 error when trying to checkout. This has been happening for 22 days.",
+      "category": "technical"
+    },
+    {
+      "text": "Please add support for Apple Pay at checkout.",
+      "category": "feature_request"
+    },
+    {
+      "text": "Product reviews appear under the wrong product after using the search filter.",
+      "category": "bug_report"
+    },
+    {
+      "text": "Can I visit your showroom? Where is it located?",
+      "category": "general"
+    },
+    {
+      "text": "My subscription was renewed but I cancelled it 9 days ago.",
+      "category": "billing"
+    },
+    {
+      "text": "Two-factor authentication code is not being sent to my phone.",
+      "category": "technical"
+    },
+    {
+      "text": "Can you add integration with Zapier for shipping rate comparison?",
+      "category": "feature_request"
+    },
+    {
+      "text": "The stock counter shows negative numbers (-6) for some products.",
+      "category": "bug_report"
+    },
+    {
+      "text": "Do you have a physical catalog I can request?",
+      "category": "general"
+    },
+    {
+      "text": "I was promised free shipping but got charged $468 for delivery.",
+      "category": "billing"
+    },
+    {
+      "text": "The real-time inventory shows items as available but checkout says out of stock.",
+      "category": "technical"
+    },
+    {
+      "text": "It would be nice to have order status webhooks in real-time.",
+      "category": "feature_request"
+    },
+    {
+      "text": "User profile update saves the name but silently drops the phone number.",
+      "category": "bug_report"
+    },
+    {
+      "text": "What's the difference between Standard and Premium membership?",
+      "category": "general"
+    },
+    {
+      "text": "I received a collections notice but I already paid invoice #9035.",
+      "category": "billing"
+    },
+    {
+      "text": "SSL certificate warning appears intermittently on the admin panel.",
+      "category": "technical"
+    },
+    {
+      "text": "Please add support for recurring/subscription orders.",
+      "category": "feature_request"
+    },
+    {
+      "text": "The 'Track Order' link in email leads to a 404 page for orders older than 30 days.",
+      "category": "bug_report"
+    },
+    {
+      "text": "How do I contact your data protection officer regarding GDPR?",
+      "category": "general"
+    }
+  ]
+}

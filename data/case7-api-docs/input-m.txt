@@ -1,0 +1,144 @@
+API Documentation
+
+GET /api/v2/products
+  List all products with pagination
+  Parameters:
+    - page (integer, optional, default: 1): Page number
+    - per_page (integer, optional, default: 20): Items per page (max 100)
+    - category (string, optional): Filter by category slug
+    - sort (string, optional, default: created_at): Sort field: price, rating, created_at
+  Responses:
+    200: List of products
+    400: Invalid parameters
+    401: Unauthorized
+
+GET /api/v2/products/{id}
+  Get single product by ID
+  Parameters:
+    - id (integer, required): Product ID
+  Responses:
+    200: Product object
+    404: Product not found
+
+POST /api/v2/orders
+  Create a new order
+  Parameters:
+    - items (array, required): Array of {product_id, quantity}
+    - shipping_address (object, required): Address with street, city, country, postal_code
+    - payment_method (string, required): Payment method: credit_card, paypal, bank_transfer
+    - coupon_code (string, optional): Optional coupon code
+    - notes (string, optional): Order notes
+  Responses:
+    201: Order created
+    400: Validation error
+    422: Unprocessable: out of stock or invalid coupon
+
+GET /api/v2/orders/{id}
+  Get order details
+  Parameters:
+    - id (integer, required): Order ID
+  Responses:
+    200: Order with items and status
+    403: Not your order
+    404: Order not found
+
+PATCH /api/v2/orders/{id}
+  Update order (before shipping)
+  Parameters:
+    - id (integer, required): Order ID
+    - shipping_address (object, optional): Updated address
+    - notes (string, optional): Updated notes
+  Responses:
+    200: Updated order
+    400: Order already shipped
+    404: Order not found
+
+DELETE /api/v2/orders/{id}
+  Cancel order (before shipping)
+  Parameters:
+    - id (integer, required): Order ID
+    - reason (string, required): Cancellation reason
+  Responses:
+    200: Order cancelled
+    400: Cannot cancel shipped order
+    404: Order not found
+
+GET /api/v2/customers/me
+  Get current customer profile
+  Responses:
+    200: Customer profile
+    401: Unauthorized
+
+PATCH /api/v2/customers/me
+  Update customer profile
+  Parameters:
+    - name (string, optional): Full name
+    - email (string, optional): Email address
+    - phone (string, optional): Phone number
+    - language (string, optional): Preferred language (en, es, de)
+  Responses:
+    200: Updated profile
+    400: Validation error
+    409: Email already exists
+
+POST /api/v2/auth/login
+  Authenticate and get access token
+  Parameters:
+    - email (string, required): Account email
+    - password (string, required): Account password
+  Responses:
+    200: Access token + refresh token
+    401: Invalid credentials
+    429: Too many attempts
+
+POST /api/v2/auth/refresh
+  Refresh access token
+  Parameters:
+    - refresh_token (string, required): Valid refresh token
+  Responses:
+    200: New access token
+    401: Invalid or expired refresh token
+
+GET /api/v2/categories
+  List all product categories
+  Parameters:
+    - include_empty (boolean, optional, default: False): Include categories with 0 products
+  Responses:
+    200: List of categories with product counts
+
+POST /api/v2/reviews
+  Submit a product review
+  Parameters:
+    - product_id (integer, required): Product to review
+    - rating (integer, required): Rating 1-5
+    - title (string, required): Review title
+    - body (string, required): Review text
+  Responses:
+    201: Review created (pending moderation)
+    400: Validation error
+    409: Already reviewed this product
+
+GET /api/v2/reviews
+  List reviews for a product
+  Parameters:
+    - product_id (integer, required): Product ID
+    - sort (string, optional, default: newest): Sort: newest, highest, lowest, helpful
+    - page (integer, optional, default: 1): Page number
+  Responses:
+    200: List of approved reviews
+    404: Product not found
+
+POST /api/v2/cart/items
+  Add item to cart
+  Parameters:
+    - product_id (integer, required): Product ID
+    - quantity (integer, optional, default: 1): Quantity to add
+  Responses:
+    200: Updated cart
+    400: Out of stock
+    404: Product not found
+
+GET /api/v2/cart
+  Get current cart contents
+  Responses:
+    200: Cart with items, totals, and applicable discounts

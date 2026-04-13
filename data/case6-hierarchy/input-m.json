@@ -1,0 +1,735 @@
+{
+  "organization": [
+    {
+      "name": "Engineering",
+      "teams": [
+        {
+          "name": "Core Team",
+          "members": [
+            {
+              "id": 1,
+              "name": "Alex",
+              "role": "Team Lead",
+              "skills": [
+                "Vue",
+                "Python"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Sam",
+              "role": "Team Lead",
+              "skills": [
+                "React",
+                "Go",
+                "TypeScript",
+                "Docker"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Jordan",
+              "role": "Specialist",
+              "skills": [
+                "Java",
+                "TypeScript",
+                "UI/UX Design",
+                "Technical Writing",
+                "Docker"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Taylor",
+              "role": "Architect",
+              "skills": [
+                "GCP",
+                "Java"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Growth Team",
+          "members": [
+            {
+              "id": 5,
+              "name": "Casey",
+              "role": "Team Lead",
+              "skills": [
+                "JavaScript",
+                "Go",
+                "Docker"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Morgan",
+              "role": "Coordinator",
+              "skills": [
+                "PHP",
+                "GCP",
+                "UI/UX Design"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Jamie",
+              "role": "Engineer",
+              "skills": [
+                "Vue",
+                "Project Management",
+                "SQL",
+                "Go"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Quinn",
+              "role": "Designer",
+              "skills": [
+                "Technical Writing",
+                "UI/UX Design",
+                "Data Analysis",
+                "Rust",
+                "JavaScript"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Platform Team",
+          "members": [
+            {
+              "id": 9,
+              "name": "Avery",
+              "role": "Team Lead",
+              "skills": [
+                "GCP",
+                "TypeScript"
+              ]
+            },
+            {
+              "id": 10,
+              "name": "Riley",
+              "role": "Engineer",
+              "skills": [
+                "Project Management",
+                "Data Analysis",
+                "PHP",
+                "Go"
+              ]
+            },
+            {
+              "id": 11,
+              "name": "Skyler",
+              "role": "Specialist",
+              "skills": [
+                "Java",
+                "Vue",
+                "TypeScript"
+              ]
+            },
+            {
+              "id": 12,
+              "name": "Dakota",
+              "role": "Specialist",
+              "skills": [
+                "Vue",
+                "AWS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marketing",
+      "teams": [
+        {
+          "name": "Mobile Team",
+          "members": [
+            {
+              "id": 13,
+              "name": "Reese",
+              "role": "Team Lead",
+              "skills": [
+                "React",
+                "TypeScript",
+                "UI/UX Design",
+                "AWS",
+                "Java"
+              ]
+            },
+            {
+              "id": 14,
+              "name": "Hayden",
+              "role": "Engineer",
+              "skills": [
+                "AWS",
+                "Kubernetes",
+                "Java",
+                "Machine Learning"
+              ]
+            },
+            {
+              "id": 15,
+              "name": "Cameron",
+              "role": "Analyst",
+              "skills": [
+                "Machine Learning",
+                "Project Management",
+                "React",
+                "SQL"
+              ]
+            },
+            {
+              "id": 16,
+              "name": "Drew",
+              "role": "Senior Engineer",
+              "skills": [
+                "Rust",
+                "Go"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "API Team",
+          "members": [
+            {
+              "id": 17,
+              "name": "Finley",
+              "role": "Team Lead",
+              "skills": [
+                "UI/UX Design",
+                "GCP",
+                "SQL",
+                "JavaScript"
+              ]
+            },
+            {
+              "id": 18,
+              "name": "Rowan",
+              "role": "Specialist",
+              "skills": [
+                "Product Management",
+                "GCP",
+                "UI/UX Design",
+                "Data Analysis",
+                "SQL"
+              ]
+            },
+            {
+              "id": 19,
+              "name": "Sage",
+              "role": "Coordinator",
+              "skills": [
+                "TypeScript",
+                "AWS",
+                "JavaScript",
+                "Product Management"
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Emerson",
+              "role": "Team Lead",
+              "skills": [
+                "Go",
+                "Machine Learning",
+                "Java"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Frontend Team",
+          "members": [
+            {
+              "id": 21,
+              "name": "Blake",
+              "role": "Team Lead",
+              "skills": [
+                "PHP",
+                "Rust",
+                "JavaScript"
+              ]
+            },
+            {
+              "id": 22,
+              "name": "Charlie",
+              "role": "Designer",
+              "skills": [
+                "TypeScript",
+                "GCP",
+                "PHP",
+                "Rust",
+                "React"
+              ]
+            },
+            {
+              "id": 23,
+              "name": "Frankie",
+              "role": "Coordinator",
+              "skills": [
+                "TypeScript",
+                "AWS"
+              ]
+            },
+            {
+              "id": 24,
+              "name": "Harley",
+              "role": "Engineer",
+              "skills": [
+                "UI/UX Design",
+                "Docker",
+                "React",
+                "Product Management",
+                "Machine Learning"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sales",
+      "teams": [
+        {
+          "name": "Backend Team",
+          "members": [
+            {
+              "id": 25,
+              "name": "Jules",
+              "role": "Team Lead",
+              "skills": [
+                "Go",
+                "GCP",
+                "Rust",
+                "UI/UX Design",
+                "Project Management"
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Kai",
+              "role": "Analyst",
+              "skills": [
+                "Technical Writing",
+                "Go"
+              ]
+            },
+            {
+              "id": 27,
+              "name": "Lane",
+              "role": "Specialist",
+              "skills": [
+                "GCP",
+                "React",
+                "AWS",
+                "Data Analysis"
+              ]
+            },
+            {
+              "id": 28,
+              "name": "Noel",
+              "role": "Architect",
+              "skills": [
+                "Java",
+                "React"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Infrastructure Team",
+          "members": [
+            {
+              "id": 29,
+              "name": "Parker",
+              "role": "Team Lead",
+              "skills": [
+                "Project Management",
+                "AWS",
+                "JavaScript"
+              ]
+            },
+            {
+              "id": 30,
+              "name": "Robin",
+              "role": "Designer",
+              "skills": [
+                "Docker",
+                "SQL",
+                "JavaScript",
+                "Data Analysis",
+                "React"
+              ]
+            },
+            {
+              "id": 31,
+              "name": "Shay",
+              "role": "Analyst",
+              "skills": [
+                "Docker",
+                "Vue"
+              ]
+            },
+            {
+              "id": 32,
+              "name": "Terry",
+              "role": "Analyst",
+              "skills": [
+                "Data Analysis",
+                "Go",
+                "SQL",
+                "Rust"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Analytics Team",
+          "members": [
+            {
+              "id": 33,
+              "name": "Val",
+              "role": "Team Lead",
+              "skills": [
+                "Docker",
+                "React",
+                "GCP",
+                "TypeScript",
+                "PHP"
+              ]
+            },
+            {
+              "id": 34,
+              "name": "Alex",
+              "role": "Engineer",
+              "skills": [
+                "PHP",
+                "GCP",
+                "Data Analysis",
+                "Product Management",
+                "Kubernetes"
+              ]
+            },
+            {
+              "id": 35,
+              "name": "Sam",
+              "role": "Architect",
+              "skills": [
+                "TypeScript",
+                "Vue",
+                "Product Management"
+              ]
+            },
+            {
+              "id": 36,
+              "name": "Jordan",
+              "role": "Team Lead",
+              "skills": [
+                "Product Management",
+                "Technical Writing",
+                "Python"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Operations",
+      "teams": [
+        {
+          "name": "ML Team",
+          "members": [
+            {
+              "id": 37,
+              "name": "Taylor",
+              "role": "Team Lead",
+              "skills": [
+                "PHP",
+                "JavaScript",
+                "SQL"
+              ]
+            },
+            {
+              "id": 38,
+              "name": "Casey",
+              "role": "Designer",
+              "skills": [
+                "Machine Learning",
+                "JavaScript"
+              ]
+            },
+            {
+              "id": 39,
+              "name": "Morgan",
+              "role": "Coordinator",
+              "skills": [
+                "React",
+                "Kubernetes",
+                "Machine Learning"
+              ]
+            },
+            {
+              "id": 40,
+              "name": "Jamie",
+              "role": "Specialist",
+              "skills": [
+                "Go",
+                "Python",
+                "SQL",
+                "Kubernetes",
+                "Data Analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "QA Team",
+          "members": [
+            {
+              "id": 41,
+              "name": "Quinn",
+              "role": "Team Lead",
+              "skills": [
+                "Data Analysis",
+                "Technical Writing",
+                "UI/UX Design"
+              ]
+            },
+            {
+              "id": 42,
+              "name": "Avery",
+              "role": "Analyst",
+              "skills": [
+                "Kubernetes",
+                "Java",
+                "React",
+                "TypeScript"
+              ]
+            },
+            {
+              "id": 43,
+              "name": "Riley",
+              "role": "Team Lead",
+              "skills": [
+                "AWS",
+                "JavaScript"
+              ]
+            },
+            {
+              "id": 44,
+              "name": "Skyler",
+              "role": "Analyst",
+              "skills": [
+                "SQL",
+                "Project Management",
+                "PHP"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DevOps Team",
+          "members": [
+            {
+              "id": 45,
+              "name": "Dakota",
+              "role": "Team Lead",
+              "skills": [
+                "Product Management",
+                "Python",
+                "Technical Writing",
+                "Data Analysis",
+                "Rust"
+              ]
+            },
+            {
+              "id": 46,
+              "name": "Reese",
+              "role": "Analyst",
+              "skills": [
+                "Project Management",
+                "Python",
+                "SQL"
+              ]
+            },
+            {
+              "id": 47,
+              "name": "Hayden",
+              "role": "Specialist",
+              "skills": [
+                "React",
+                "GCP",
+                "AWS",
+                "Kubernetes"
+              ]
+            },
+            {
+              "id": 48,
+              "name": "Cameron",
+              "role": "Architect",
+              "skills": [
+                "PHP",
+                "Machine Learning",
+                "Vue",
+                "Product Management"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "teams": [
+        {
+          "name": "Content Team",
+          "members": [
+            {
+              "id": 49,
+              "name": "Drew",
+              "role": "Team Lead",
+              "skills": [
+                "Python",
+                "Product Management"
+              ]
+            },
+            {
+              "id": 50,
+              "name": "Finley",
+              "role": "Specialist",
+              "skills": [
+                "UI/UX Design",
+                "Vue",
+                "Technical Writing",
+                "Go"
+              ]
+            },
+            {
+              "id": 51,
+              "name": "Rowan",
+              "role": "Designer",
+              "skills": [
+                "Docker",
+                "React"
+              ]
+            },
+            {
+              "id": 52,
+              "name": "Sage",
+              "role": "Coordinator",
+              "skills": [
+                "React",
+                "Vue",
+                "PHP",
+                "Rust"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SEO Team",
+          "members": [
+            {
+              "id": 53,
+              "name": "Emerson",
+              "role": "Team Lead",
+              "skills": [
+                "JavaScript",
+                "AWS",
+                "Docker"
+              ]
+            },
+            {
+              "id": 54,
+              "name": "Blake",
+              "role": "Analyst",
+              "skills": [
+                "Python",
+                "Data Analysis",
+                "Vue"
+              ]
+            },
+            {
+              "id": 55,
+              "name": "Charlie",
+              "role": "Manager",
+              "skills": [
+                "AWS",
+                "Project Management",
+                "JavaScript",
+                "PHP",
+                "Docker"
+              ]
+            },
+            {
+              "id": 56,
+              "name": "Frankie",
+              "role": "Analyst",
+              "skills": [
+                "Kubernetes",
+                "Product Management",
+                "Vue",
+                "Java",
+                "Technical Writing"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Partnerships Team",
+          "members": [
+            {
+              "id": 57,
+              "name": "Harley",
+              "role": "Team Lead",
+              "skills": [
+                "Data Analysis",
+                "Rust"
+              ]
+            },
+            {
+              "id": 58,
+              "name": "Jules",
+              "role": "Manager",
+              "skills": [
+                "UI/UX Design",
+                "Java",
+                "Docker",
+                "TypeScript"
+              ]
+            },
+            {
+              "id": 59,
+              "name": "Kai",
+              "role": "Designer",
+              "skills": [
+                "SQL",
+                "Vue",
+                "GCP",
+                "Docker"
+              ]
+            },
+            {
+              "id": 60,
+              "name": "Lane",
+              "role": "Specialist",
+              "skills": [
+                "Technical Writing",
+                "Vue",
+                "Machine Learning",
+                "Go"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

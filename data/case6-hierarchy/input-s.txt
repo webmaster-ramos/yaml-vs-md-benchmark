@@ -1,0 +1,21 @@
+Organization Structure:
+
+Engineering:
+  Core Team:
+    1. Alex (Team Lead) - skills: UI/UX Design, Kubernetes, SQL
+    2. Sam (Team Lead) - skills: AWS, Vue, Technical Writing
+    3. Jordan (Engineer) - skills: Python, Technical Writing, AWS
+  Growth Team:
+    4. Taylor (Team Lead) - skills: Project Management, Docker, SQL
+    5. Casey (Designer) - skills: Data Analysis, Rust
+    6. Morgan (Designer) - skills: SQL, Kubernetes
+
+Marketing:
+  Platform Team:
+    7. Jamie (Team Lead) - skills: TypeScript, Docker, Machine Learning
+    8. Quinn (Manager) - skills: React, PHP
+    9. Avery (Senior Engineer) - skills: Kubernetes, React
+  Mobile Team:
+    10. Riley (Team Lead) - skills: JavaScript, AWS
+    11. Skyler (Designer) - skills: GCP, Java, Project Management, Data Analysis, AWS
+    12. Dakota (Senior Engineer) - skills: Go, Data Analysis, SQL, Java, Machine Learning

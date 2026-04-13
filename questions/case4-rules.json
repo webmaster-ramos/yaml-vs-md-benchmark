@@ -1,0 +1,48 @@
+{
+  "case": "case4-rules",
+  "description": "Test rule application and calculation accuracy",
+  "questions": [
+    {
+      "id": "c4q1",
+      "question": "For the first order in the list: which rules apply? List rule IDs.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c4q2",
+      "question": "Which orders qualify for free shipping? List order IDs.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c4q3",
+      "question": "Which orders have a coupon code applied? What coupon?",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c4q4",
+      "question": "How many orders are from VIP customers?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c4q5",
+      "question": "Which rules are triggered most frequently across all orders? List top 3 rule IDs with counts.",
+      "scoring": "rubric",
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c4q6",
+      "question": "Are there any orders where conflicting rules apply (e.g., both a discount and a surcharge)? List order IDs.",
+      "scoring": "rubric",
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c4q7",
+      "question": "For the order with the highest total: list all applicable rules and the final adjustments.",
+      "scoring": "rubric",
+      "sizes": ["s", "m", "l"]
+    }
+  ]
+}

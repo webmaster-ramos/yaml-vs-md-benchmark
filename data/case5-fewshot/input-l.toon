@@ -1,0 +1,63 @@
+examples[40]{text,category}:
+I was charged twice for my last order #8291. Please refund the duplicate payment.,billing
+I get a 500 error when trying to checkout. This has been happening for 3 days.,technical
+Please add support for Apple Pay at checkout.,feature_request
+Product reviews appear under the wrong product after using the search filter.,bug_report
+Can I visit your showroom? Where is it located?,general
+My subscription was renewed but I cancelled it 12 days ago.,billing
+Two-factor authentication code is not being sent to my phone.,technical
+Can you add integration with ShipStation for shipping rate comparison?,feature_request
+The stock counter shows negative numbers (-2) for some products.,bug_report
+Do you have a physical catalog I can request?,general
+I was promised free shipping but got charged $450 for delivery.,billing
+The real-time inventory shows items as available but checkout says out of stock.,technical
+It would be nice to have order status webhooks in real-time.,feature_request
+User profile update saves the name but silently drops the phone number.,bug_report
+What's the difference between Standard and Premium membership?,general
+I received a collections notice but I already paid invoice #2083.,billing
+SSL certificate warning appears intermittently on the admin panel.,technical
+Please add support for recurring/subscription orders.,feature_request
+The 'Track Order' link in email leads to a 404 page for orders older than 30 days.,bug_report
+How do I contact your data protection officer regarding GDPR?,general
+I was charged twice for my last order #8457. Please refund the duplicate payment.,billing
+I get a 500 error when trying to checkout. This has been happening for 8 days.,technical
+Please add support for Apple Pay at checkout.,feature_request
+Product reviews appear under the wrong product after using the search filter.,bug_report
+Can I visit your showroom? Where is it located?,general
+My subscription was renewed but I cancelled it 28 days ago.,billing
+Two-factor authentication code is not being sent to my phone.,technical
+Can you add integration with ShipStation for shipping rate comparison?,feature_request
+The stock counter shows negative numbers (-1) for some products.,bug_report
+Do you have a physical catalog I can request?,general
+I was promised free shipping but got charged $224 for delivery.,billing
+The real-time inventory shows items as available but checkout says out of stock.,technical
+It would be nice to have order status webhooks in real-time.,feature_request
+User profile update saves the name but silently drops the phone number.,bug_report
+What's the difference between Standard and Premium membership?,general
+I received a collections notice but I already paid invoice #3546.,billing
+SSL certificate warning appears intermittently on the admin panel.,technical
+Please add support for recurring/subscription orders.,feature_request
+The 'Track Order' link in email leads to a 404 page for orders older than 30 days.,bug_report
+How do I contact your data protection officer regarding GDPR?,general
+
+test[20]{text}:
+I was charged twice for my last order #2551. Please refund the duplicate payment.
+I get a 500 error when trying to checkout. This has been happening for 22 days.
+Please add support for Apple Pay at checkout.
+Product reviews appear under the wrong product after using the search filter.
+Can I visit your showroom? Where is it located?
+My subscription was renewed but I cancelled it 9 days ago.
+Two-factor authentication code is not being sent to my phone.
+Can you add integration with Zapier for shipping rate comparison?
+The stock counter shows negative numbers (-6) for some products.
+Do you have a physical catalog I can request?
+I was promised free shipping but got charged $468 for delivery.
+The real-time inventory shows items as available but checkout says out of stock.
+It would be nice to have order status webhooks in real-time.
+User profile update saves the name but silently drops the phone number.
+What's the difference between Standard and Premium membership?
+I received a collections notice but I already paid invoice #9035.
+SSL certificate warning appears intermittently on the admin panel.
+Please add support for recurring/subscription orders.
+The 'Track Order' link in email leads to a 404 page for orders older than 30 days.
+How do I contact your data protection officer regarding GDPR?

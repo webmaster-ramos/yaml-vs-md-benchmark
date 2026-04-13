@@ -1,0 +1,901 @@
+tasks:
+- id: 1
+  name: Set up CI/CD pipeline
+  track: Site
+  status: done
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 2
+  name: Write unit tests for auth module
+  track: Brand
+  status: pending
+  priority: medium
+  assignee: Ruslan
+  depends_on: []
+- id: 3
+  name: Design database schema
+  track: Admin
+  status: pending
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 4
+  name: Implement user registration
+  track: Site
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 5
+  name: Add email verification
+  track: Outreach
+  status: done
+  priority: high
+  assignee: Ruslan
+  depends_on:
+  - 3
+- id: 6
+  name: Create admin dashboard
+  track: EN
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 7
+  name: Optimize SQL queries
+  track: Outreach
+  status: done
+  priority: high
+  assignee: Ruslan
+  depends_on: []
+- id: 8
+  name: Set up monitoring alerts
+  track: Admin
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 9
+  name: Write API documentation
+  track: ML
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on:
+  - 3
+- id: 10
+  name: Implement rate limiting
+  track: Admin
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on:
+  - 3
+  - 9
+- id: 11
+  name: Add search functionality
+  track: Site
+  status: pending
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 12
+  name: Create landing page
+  track: Brand
+  status: in_progress
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 13
+  name: Set up staging environment
+  track: Outreach
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 14
+  name: Implement OAuth login
+  track: Outreach
+  status: done
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 15
+  name: Add payment integration
+  track: Admin
+  status: done
+  priority: low
+  assignee: Ruslan
+  depends_on:
+  - 9
+- id: 16
+  name: Create user settings page
+  track: Outreach
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 17
+  name: Implement file upload
+  track: Site
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on:
+  - 1
+- id: 18
+  name: Add export to CSV
+  track: Brand
+  status: pending
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 19
+  name: Set up error tracking
+  track: Admin
+  status: pending
+  priority: medium
+  assignee: Ruslan
+  depends_on:
+  - 18
+  - 10
+- id: 20
+  name: Create onboarding flow
+  track: Site
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on:
+  - 10
+  - 15
+- id: 21
+  name: Implement caching layer
+  track: EN
+  status: done
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 22
+  name: Add WebSocket support
+  track: Admin
+  status: in_progress
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 23
+  name: Create mobile responsive layout
+  track: ML
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 24
+  name: Implement dark mode
+  track: Site
+  status: done
+  priority: high
+  assignee: Ruslan
+  depends_on: []
+- id: 25
+  name: Add multi-language support
+  track: ML
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 26
+  name: Create blog engine
+  track: Brand
+  status: pending
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 27
+  name: Implement comment system
+  track: Brand
+  status: in_progress
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 28
+  name: Add notification system
+  track: ML
+  status: in_progress
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 29
+  name: Create audit log
+  track: Brand
+  status: done
+  priority: medium
+  assignee: Ruslan
+  depends_on: []
+- id: 30
+  name: Set up backup automation
+  track: EN
+  status: pending
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 31
+  name: Implement 2FA
+  track: Outreach
+  status: done
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 32
+  name: Add API versioning
+  track: ML
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 33
+  name: Create extension marketplace
+  track: Site
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 34
+  name: Implement coupon system
+  track: Site
+  status: in_progress
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 35
+  name: Add analytics dashboard
+  track: Outreach
+  status: pending
+  priority: high
+  assignee: Ruslan
+  depends_on: []
+- id: 36
+  name: Create email templates
+  track: Outreach
+  status: pending
+  priority: high
+  assignee: Ruslan
+  depends_on:
+  - 24
+  - 22
+- id: 37
+  name: Implement content moderation
+  track: Site
+  status: done
+  priority: low
+  assignee: AI Assistant
+  depends_on:
+  - 33
+  - 3
+- id: 38
+  name: Add social sharing
+  track: Brand
+  status: in_progress
+  priority: low
+  assignee: AI Assistant
+  depends_on:
+  - 10
+  - 33
+- id: 39
+  name: Create sitemap generator
+  track: Outreach
+  status: pending
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 40
+  name: Implement SEO meta tags
+  track: Outreach
+  status: pending
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 41
+  name: Add performance monitoring
+  track: Site
+  status: in_progress
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 42
+  name: Create health check endpoint
+  track: Outreach
+  status: in_progress
+  priority: low
+  assignee: Contractor
+  depends_on:
+  - 41
+  - 2
+- id: 43
+  name: Implement graceful shutdown
+  track: Admin
+  status: done
+  priority: medium
+  assignee: Ruslan
+  depends_on: []
+- id: 44
+  name: Add request validation
+  track: Admin
+  status: pending
+  priority: medium
+  assignee: Ruslan
+  depends_on: []
+- id: 45
+  name: Create seed data scripts
+  track: Outreach
+  status: pending
+  priority: high
+  assignee: Ruslan
+  depends_on:
+  - 3
+- id: 46
+  name: Implement soft delete
+  track: ML
+  status: in_progress
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 47
+  name: Add pagination
+  track: Outreach
+  status: pending
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 48
+  name: Create user roles system
+  track: Brand
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on:
+  - 34
+- id: 49
+  name: Implement inventory tracking
+  track: ML
+  status: pending
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 50
+  name: Add order management
+  track: ML
+  status: pending
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 51
+  name: Create shipping calculator
+  track: Brand
+  status: pending
+  priority: medium
+  assignee: Contractor
+  depends_on:
+  - 40
+  - 31
+- id: 52
+  name: Implement tax calculation
+  track: ML
+  status: pending
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 53
+  name: Add customer reviews
+  track: ML
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on:
+  - 21
+  - 31
+- id: 54
+  name: Create product recommendations
+  track: Outreach
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 55
+  name: Implement wishlist feature
+  track: Site
+  status: done
+  priority: low
+  assignee: Ruslan
+  depends_on:
+  - 19
+- id: 56
+  name: Add cart functionality
+  track: EN
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 57
+  name: Create checkout flow
+  track: Outreach
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 58
+  name: Implement refund system
+  track: Site
+  status: pending
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 59
+  name: Add subscription billing
+  track: Admin
+  status: pending
+  priority: high
+  assignee: Contractor
+  depends_on: []
+- id: 60
+  name: Create loyalty program
+  track: Site
+  status: in_progress
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 61
+  name: Implement A/B testing
+  track: Brand
+  status: done
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 62
+  name: Add feature flags
+  track: EN
+  status: in_progress
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 63
+  name: Create data migration scripts
+  track: Admin
+  status: done
+  priority: high
+  assignee: Contractor
+  depends_on: []
+- id: 64
+  name: Implement event sourcing
+  track: Outreach
+  status: pending
+  priority: high
+  assignee: Ruslan
+  depends_on: []
+- id: 65
+  name: Add message queue
+  track: Brand
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 66
+  name: Create background job processor
+  track: Site
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on:
+  - 38
+- id: 67
+  name: Implement retry logic
+  track: ML
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 68
+  name: Add circuit breaker
+  track: Brand
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 69
+  name: Create API gateway
+  track: Site
+  status: in_progress
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 70
+  name: Implement service mesh
+  track: Admin
+  status: in_progress
+  priority: medium
+  assignee: Contractor
+  depends_on:
+  - 2
+- id: 71
+  name: Add distributed tracing
+  track: Outreach
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on:
+  - 23
+- id: 72
+  name: Create chaos testing framework
+  track: Site
+  status: in_progress
+  priority: high
+  assignee: Ruslan
+  depends_on: []
+- id: 73
+  name: Implement blue-green deployment
+  track: Site
+  status: done
+  priority: high
+  assignee: AI Assistant
+  depends_on:
+  - 42
+  - 32
+- id: 74
+  name: Add canary releases
+  track: ML
+  status: pending
+  priority: low
+  assignee: Ruslan
+  depends_on:
+  - 39
+  - 2
+- id: 75
+  name: Create rollback automation
+  track: Site
+  status: in_progress
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 76
+  name: Implement config management
+  track: ML
+  status: pending
+  priority: high
+  assignee: Ruslan
+  depends_on:
+  - 16
+  - 38
+- id: 77
+  name: Add secret rotation
+  track: EN
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 78
+  name: Create compliance reports
+  track: Outreach
+  status: pending
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 79
+  name: Implement data archival
+  track: Site
+  status: pending
+  priority: low
+  assignee: Contractor
+  depends_on:
+  - 77
+- id: 80
+  name: Add GDPR tools
+  track: Outreach
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 81
+  name: Create SLA monitoring
+  track: Outreach
+  status: done
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 82
+  name: Implement cost optimization
+  track: Admin
+  status: done
+  priority: low
+  assignee: AI Assistant
+  depends_on: []
+- id: 83
+  name: Add resource scaling
+  track: Outreach
+  status: in_progress
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 84
+  name: Create incident response
+  track: EN
+  status: in_progress
+  priority: high
+  assignee: Contractor
+  depends_on: []
+- id: 85
+  name: Implement post-mortem process
+  track: ML
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 86
+  name: Add on-call rotation
+  track: Site
+  status: done
+  priority: medium
+  assignee: Contractor
+  depends_on:
+  - 75
+- id: 87
+  name: Create runbook library
+  track: Site
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 88
+  name: Implement ChatOps
+  track: EN
+  status: done
+  priority: high
+  assignee: Contractor
+  depends_on: []
+- id: 89
+  name: Add deployment notifications
+  track: EN
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on:
+  - 48
+  - 49
+- id: 90
+  name: Create change management
+  track: Admin
+  status: pending
+  priority: high
+  assignee: Contractor
+  depends_on: []
+- id: 91
+  name: Implement infrastructure as code
+  track: Outreach
+  status: in_progress
+  priority: high
+  assignee: Contractor
+  depends_on:
+  - 23
+- id: 92
+  name: Add policy enforcement
+  track: ML
+  status: in_progress
+  priority: low
+  assignee: Contractor
+  depends_on:
+  - 3
+- id: 93
+  name: Create security scanning
+  track: EN
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on: []
+- id: 94
+  name: Implement vulnerability management
+  track: ML
+  status: done
+  priority: low
+  assignee: Ruslan
+  depends_on: []
+- id: 95
+  name: Add dependency updates
+  track: Admin
+  status: in_progress
+  priority: high
+  assignee: Ruslan
+  depends_on: []
+- id: 96
+  name: Create release notes automation
+  track: Site
+  status: pending
+  priority: medium
+  assignee: Contractor
+  depends_on: []
+- id: 97
+  name: Implement changelog generation
+  track: Admin
+  status: done
+  priority: medium
+  assignee: Ruslan
+  depends_on:
+  - 32
+- id: 98
+  name: Add API deprecation notices
+  track: Site
+  status: done
+  priority: medium
+  assignee: Ruslan
+  depends_on: []
+- id: 99
+  name: Create migration guides
+  track: Admin
+  status: pending
+  priority: high
+  assignee: AI Assistant
+  depends_on:
+  - 74
+  - 77
+- id: 100
+  name: Implement backward compatibility
+  track: ML
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on:
+  - 53
+- id: 101
+  name: Add integration tests
+  track: Admin
+  status: in_progress
+  priority: medium
+  assignee: Ruslan
+  depends_on:
+  - 81
+- id: 102
+  name: Create load testing suite
+  track: ML
+  status: pending
+  priority: medium
+  assignee: Ruslan
+  depends_on:
+  - 101
+  - 68
+- id: 103
+  name: Implement smoke tests
+  track: Brand
+  status: pending
+  priority: medium
+  assignee: Ruslan
+  depends_on: []
+- id: 104
+  name: Add visual regression tests
+  track: EN
+  status: pending
+  priority: low
+  assignee: AI Assistant
+  depends_on:
+  - 91
+  - 19
+- id: 105
+  name: Create accessibility audit
+  track: Brand
+  status: done
+  priority: medium
+  assignee: Contractor
+  depends_on:
+  - 50
+- id: 106
+  name: Implement performance budget
+  track: EN
+  status: pending
+  priority: high
+  assignee: Contractor
+  depends_on: []
+- id: 107
+  name: Add bundle size monitoring
+  track: ML
+  status: in_progress
+  priority: low
+  assignee: Contractor
+  depends_on:
+  - 7
+- id: 108
+  name: Create lighthouse CI
+  track: Site
+  status: done
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 109
+  name: Implement code coverage gates
+  track: Brand
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on:
+  - 62
+- id: 110
+  name: Add mutation testing
+  track: Brand
+  status: pending
+  priority: high
+  assignee: Contractor
+  depends_on:
+  - 28
+- id: 111
+  name: Create contract tests
+  track: Outreach
+  status: pending
+  priority: medium
+  assignee: Ruslan
+  depends_on:
+  - 32
+  - 90
+- id: 112
+  name: Implement chaos engineering
+  track: ML
+  status: in_progress
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 113
+  name: Add resilience testing
+  track: ML
+  status: in_progress
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 114
+  name: Create disaster recovery plan
+  track: Admin
+  status: in_progress
+  priority: medium
+  assignee: Ruslan
+  depends_on: []
+- id: 115
+  name: Implement data replication
+  track: EN
+  status: done
+  priority: high
+  assignee: Contractor
+  depends_on: []
+- id: 116
+  name: Add failover automation
+  track: ML
+  status: pending
+  priority: low
+  assignee: Contractor
+  depends_on: []
+- id: 117
+  name: Create capacity planning
+  track: ML
+  status: done
+  priority: low
+  assignee: Ruslan
+  depends_on:
+  - 20
+  - 26
+- id: 118
+  name: Implement auto-scaling
+  track: Admin
+  status: pending
+  priority: medium
+  assignee: AI Assistant
+  depends_on: []
+- id: 119
+  name: Add spot instance management
+  track: Admin
+  status: in_progress
+  priority: high
+  assignee: Contractor
+  depends_on:
+  - 93
+  - 83
+- id: 120
+  name: Create cost allocation tags
+  track: Admin
+  status: pending
+  priority: high
+  assignee: Contractor
+  depends_on:
+  - 18

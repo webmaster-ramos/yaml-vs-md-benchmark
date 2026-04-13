@@ -1,0 +1,96 @@
+organization:
+- name: Engineering
+  teams:
+  - name: Core Team
+    members:
+    - id: 1
+      name: Alex
+      role: Team Lead
+      skills:
+      - UI/UX Design
+      - Kubernetes
+      - SQL
+    - id: 2
+      name: Sam
+      role: Team Lead
+      skills:
+      - AWS
+      - Vue
+      - Technical Writing
+    - id: 3
+      name: Jordan
+      role: Engineer
+      skills:
+      - Python
+      - Technical Writing
+      - AWS
+  - name: Growth Team
+    members:
+    - id: 4
+      name: Taylor
+      role: Team Lead
+      skills:
+      - Project Management
+      - Docker
+      - SQL
+    - id: 5
+      name: Casey
+      role: Designer
+      skills:
+      - Data Analysis
+      - Rust
+    - id: 6
+      name: Morgan
+      role: Designer
+      skills:
+      - SQL
+      - Kubernetes
+- name: Marketing
+  teams:
+  - name: Platform Team
+    members:
+    - id: 7
+      name: Jamie
+      role: Team Lead
+      skills:
+      - TypeScript
+      - Docker
+      - Machine Learning
+    - id: 8
+      name: Quinn
+      role: Manager
+      skills:
+      - React
+      - PHP
+    - id: 9
+      name: Avery
+      role: Senior Engineer
+      skills:
+      - Kubernetes
+      - React
+  - name: Mobile Team
+    members:
+    - id: 10
+      name: Riley
+      role: Team Lead
+      skills:
+      - JavaScript
+      - AWS
+    - id: 11
+      name: Skyler
+      role: Designer
+      skills:
+      - GCP
+      - Java
+      - Project Management
+      - Data Analysis
+      - AWS
+    - id: 12
+      name: Dakota
+      role: Senior Engineer
+      skills:
+      - Go
+      - Data Analysis
+      - SQL
+      - Java
+      - Machine Learning

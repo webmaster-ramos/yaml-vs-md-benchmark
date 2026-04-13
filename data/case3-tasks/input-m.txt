@@ -1,0 +1,52 @@
+Project Tasks (50 items):
+
+1. [pending] Set up CI/CD pipeline - ML - low priority - Contractor
+2. [done] Write unit tests for auth module - EN - low priority - Ruslan
+3. [pending] Design database schema - ML - low priority - AI Assistant
+4. [in_progress] Implement user registration - Admin - medium priority - Ruslan (depends on: 3)
+5. [pending] Add email verification - Brand - medium priority - AI Assistant
+6. [done] Create admin dashboard - Brand - medium priority - Ruslan
+7. [pending] Optimize SQL queries - Outreach - low priority - Ruslan
+8. [done] Set up monitoring alerts - EN - high priority - Contractor (depends on: 5)
+9. [in_progress] Write API documentation - Site - low priority - Contractor (depends on: 8)
+10. [pending] Implement rate limiting - EN - low priority - AI Assistant
+11. [in_progress] Add search functionality - Brand - medium priority - Ruslan
+12. [pending] Create landing page - Outreach - medium priority - AI Assistant
+13. [done] Set up staging environment - Outreach - medium priority - Ruslan (depends on: 3, 4)
+14. [pending] Implement OAuth login - Admin - high priority - AI Assistant (depends on: 9, 2)
+15. [done] Add payment integration - Brand - low priority - Ruslan
+16. [pending] Create user settings page - Brand - medium priority - Ruslan (depends on: 15)
+17. [pending] Implement file upload - EN - high priority - AI Assistant
+18. [pending] Add export to CSV - ML - low priority - Contractor (depends on: 8, 1)
+19. [done] Set up error tracking - Brand - medium priority - AI Assistant
+20. [pending] Create onboarding flow - EN - high priority - Ruslan (depends on: 16)
+21. [pending] Implement caching layer - Brand - low priority - Contractor
+22. [pending] Add WebSocket support - Site - high priority - AI Assistant
+23. [in_progress] Create mobile responsive layout - Brand - low priority - AI Assistant
+24. [pending] Implement dark mode - EN - high priority - Contractor
+25. [pending] Add multi-language support - Brand - medium priority - AI Assistant
+26. [done] Create blog engine - ML - medium priority - Ruslan
+27. [done] Implement comment system - ML - low priority - Contractor (depends on: 17)
+28. [pending] Add notification system - Outreach - medium priority - AI Assistant
+29. [pending] Create audit log - EN - medium priority - Contractor
+30. [in_progress] Set up backup automation - Site - low priority - Contractor
+31. [pending] Implement 2FA - ML - low priority - Ruslan (depends on: 5, 2)
+32. [done] Add API versioning - Admin - high priority - Ruslan (depends on: 23, 16)
+33. [done] Create extension marketplace - Brand - high priority - Ruslan (depends on: 3, 19)
+34. [pending] Implement coupon system - ML - low priority - AI Assistant
+35. [done] Add analytics dashboard - Admin - medium priority - Ruslan
+36. [in_progress] Create email templates - ML - medium priority - Contractor (depends on: 18, 8)
+37. [in_progress] Implement content moderation - EN - high priority - AI Assistant
+38. [pending] Add social sharing - Site - high priority - AI Assistant (depends on: 34, 18)
+39. [in_progress] Create sitemap generator - ML - high priority - AI Assistant (depends on: 35)
+40. [in_progress] Implement SEO meta tags - Admin - low priority - AI Assistant (depends on: 29, 39)
+41. [pending] Add performance monitoring - Site - medium priority - Contractor
+42. [pending] Create health check endpoint - Site - medium priority - AI Assistant (depends on: 41, 4)
+43. [pending] Implement graceful shutdown - Admin - high priority - Ruslan
+44. [done] Add request validation - Site - low priority - AI Assistant (depends on: 3, 9)
+45. [done] Create seed data scripts - Outreach - high priority - Contractor
+46. [in_progress] Implement soft delete - ML - high priority - Contractor
+47. [in_progress] Add pagination - ML - low priority - AI Assistant
+48. [done] Create user roles system - Site - high priority - AI Assistant
+49. [done] Implement inventory tracking - Outreach - medium priority - Contractor
+50. [done] Add order management - Outreach - medium priority - Ruslan

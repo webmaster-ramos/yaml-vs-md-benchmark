@@ -1,0 +1,1208 @@
+organization:
+- name: Engineering
+  teams:
+  - name: Core Team
+    members:
+    - id: 1
+      name: Alex
+      role: Team Lead
+      skills:
+      - Technical Writing
+      - Project Management
+    - id: 2
+      name: Sam
+      role: Coordinator
+      skills:
+      - Data Analysis
+      - PHP
+    - id: 3
+      name: Jordan
+      role: Analyst
+      skills:
+      - AWS
+      - Product Management
+    - id: 4
+      name: Taylor
+      role: Architect
+      skills:
+      - JavaScript
+      - Rust
+      - Technical Writing
+      - PHP
+      - Docker
+    - id: 5
+      name: Casey
+      role: Designer
+      skills:
+      - Rust
+      - Docker
+      - Java
+      - TypeScript
+      - Data Analysis
+  - name: Growth Team
+    members:
+    - id: 6
+      name: Morgan
+      role: Team Lead
+      skills:
+      - Docker
+      - JavaScript
+      - Python
+    - id: 7
+      name: Jamie
+      role: Senior Engineer
+      skills:
+      - React
+      - PHP
+      - Java
+      - UI/UX Design
+      - Data Analysis
+    - id: 8
+      name: Quinn
+      role: Architect
+      skills:
+      - Project Management
+      - GCP
+      - Technical Writing
+    - id: 9
+      name: Avery
+      role: Designer
+      skills:
+      - Data Analysis
+      - AWS
+      - Python
+      - JavaScript
+      - PHP
+    - id: 10
+      name: Riley
+      role: Manager
+      skills:
+      - Docker
+      - Product Management
+  - name: Platform Team
+    members:
+    - id: 11
+      name: Skyler
+      role: Team Lead
+      skills:
+      - Python
+      - SQL
+    - id: 12
+      name: Dakota
+      role: Senior Engineer
+      skills:
+      - Kubernetes
+      - Vue
+      - Rust
+    - id: 13
+      name: Reese
+      role: Engineer
+      skills:
+      - Product Management
+      - Technical Writing
+      - Vue
+      - Java
+      - TypeScript
+    - id: 14
+      name: Hayden
+      role: Designer
+      skills:
+      - Vue
+      - Machine Learning
+      - Product Management
+      - UI/UX Design
+    - id: 15
+      name: Cameron
+      role: Team Lead
+      skills:
+      - Rust
+      - Docker
+      - Data Analysis
+      - Kubernetes
+      - PHP
+- name: Marketing
+  teams:
+  - name: Mobile Team
+    members:
+    - id: 16
+      name: Drew
+      role: Team Lead
+      skills:
+      - Python
+      - SQL
+      - Technical Writing
+      - Rust
+      - PHP
+    - id: 17
+      name: Finley
+      role: Team Lead
+      skills:
+      - Technical Writing
+      - Product Management
+    - id: 18
+      name: Rowan
+      role: Architect
+      skills:
+      - Kubernetes
+      - JavaScript
+    - id: 19
+      name: Sage
+      role: Engineer
+      skills:
+      - UI/UX Design
+      - JavaScript
+      - Technical Writing
+      - Go
+    - id: 20
+      name: Emerson
+      role: Specialist
+      skills:
+      - Go
+      - GCP
+  - name: API Team
+    members:
+    - id: 21
+      name: Blake
+      role: Team Lead
+      skills:
+      - Go
+      - UI/UX Design
+      - React
+      - Data Analysis
+      - Rust
+    - id: 22
+      name: Charlie
+      role: Senior Engineer
+      skills:
+      - Python
+      - Vue
+      - GCP
+    - id: 23
+      name: Frankie
+      role: Coordinator
+      skills:
+      - Project Management
+      - Rust
+      - GCP
+      - Go
+    - id: 24
+      name: Harley
+      role: Senior Engineer
+      skills:
+      - Vue
+      - Go
+    - id: 25
+      name: Jules
+      role: Designer
+      skills:
+      - PHP
+      - Project Management
+      - React
+      - Product Management
+      - Technical Writing
+  - name: Frontend Team
+    members:
+    - id: 26
+      name: Kai
+      role: Team Lead
+      skills:
+      - Vue
+      - Java
+      - JavaScript
+      - Data Analysis
+      - PHP
+    - id: 27
+      name: Lane
+      role: Senior Engineer
+      skills:
+      - Docker
+      - SQL
+      - Python
+      - UI/UX Design
+      - TypeScript
+    - id: 28
+      name: Noel
+      role: Analyst
+      skills:
+      - Rust
+      - TypeScript
+      - Product Management
+      - Technical Writing
+      - Go
+    - id: 29
+      name: Parker
+      role: Specialist
+      skills:
+      - Machine Learning
+      - Vue
+      - React
+    - id: 30
+      name: Robin
+      role: Engineer
+      skills:
+      - Go
+      - Java
+- name: Sales
+  teams:
+  - name: Backend Team
+    members:
+    - id: 31
+      name: Shay
+      role: Team Lead
+      skills:
+      - Kubernetes
+      - Docker
+      - GCP
+      - Go
+    - id: 32
+      name: Terry
+      role: Team Lead
+      skills:
+      - JavaScript
+      - Python
+    - id: 33
+      name: Val
+      role: Analyst
+      skills:
+      - Docker
+      - Kubernetes
+      - Machine Learning
+    - id: 34
+      name: Alex
+      role: Team Lead
+      skills:
+      - Kubernetes
+      - Docker
+    - id: 35
+      name: Sam
+      role: Specialist
+      skills:
+      - AWS
+      - Project Management
+  - name: Infrastructure Team
+    members:
+    - id: 36
+      name: Jordan
+      role: Team Lead
+      skills:
+      - AWS
+      - Data Analysis
+      - GCP
+      - Java
+    - id: 37
+      name: Taylor
+      role: Team Lead
+      skills:
+      - Rust
+      - JavaScript
+    - id: 38
+      name: Casey
+      role: Specialist
+      skills:
+      - GCP
+      - Technical Writing
+    - id: 39
+      name: Morgan
+      role: Specialist
+      skills:
+      - Java
+      - AWS
+      - Kubernetes
+      - Python
+      - Rust
+    - id: 40
+      name: Jamie
+      role: Analyst
+      skills:
+      - Go
+      - GCP
+      - Machine Learning
+      - JavaScript
+      - TypeScript
+  - name: Analytics Team
+    members:
+    - id: 41
+      name: Quinn
+      role: Team Lead
+      skills:
+      - Python
+      - Product Management
+      - SQL
+      - Docker
+    - id: 42
+      name: Avery
+      role: Specialist
+      skills:
+      - GCP
+      - SQL
+    - id: 43
+      name: Riley
+      role: Engineer
+      skills:
+      - AWS
+      - Rust
+      - UI/UX Design
+      - JavaScript
+    - id: 44
+      name: Skyler
+      role: Team Lead
+      skills:
+      - Product Management
+      - Data Analysis
+      - Technical Writing
+    - id: 45
+      name: Dakota
+      role: Manager
+      skills:
+      - Data Analysis
+      - Docker
+- name: Operations
+  teams:
+  - name: ML Team
+    members:
+    - id: 46
+      name: Reese
+      role: Team Lead
+      skills:
+      - React
+      - JavaScript
+      - Product Management
+      - SQL
+    - id: 47
+      name: Hayden
+      role: Specialist
+      skills:
+      - AWS
+      - SQL
+      - TypeScript
+      - Machine Learning
+      - Product Management
+    - id: 48
+      name: Cameron
+      role: Designer
+      skills:
+      - Data Analysis
+      - Machine Learning
+    - id: 49
+      name: Drew
+      role: Senior Engineer
+      skills:
+      - Data Analysis
+      - Python
+    - id: 50
+      name: Finley
+      role: Analyst
+      skills:
+      - GCP
+      - JavaScript
+      - UI/UX Design
+      - Python
+      - TypeScript
+  - name: QA Team
+    members:
+    - id: 51
+      name: Rowan
+      role: Team Lead
+      skills:
+      - Machine Learning
+      - Docker
+      - Kubernetes
+    - id: 52
+      name: Sage
+      role: Designer
+      skills:
+      - SQL
+      - Machine Learning
+    - id: 53
+      name: Emerson
+      role: Engineer
+      skills:
+      - Kubernetes
+      - Machine Learning
+      - Go
+      - UI/UX Design
+      - SQL
+    - id: 54
+      name: Blake
+      role: Designer
+      skills:
+      - Kubernetes
+      - Vue
+      - UI/UX Design
+      - Product Management
+    - id: 55
+      name: Charlie
+      role: Specialist
+      skills:
+      - JavaScript
+      - Java
+  - name: DevOps Team
+    members:
+    - id: 56
+      name: Frankie
+      role: Team Lead
+      skills:
+      - GCP
+      - Go
+      - React
+    - id: 57
+      name: Harley
+      role: Manager
+      skills:
+      - PHP
+      - Go
+      - AWS
+    - id: 58
+      name: Jules
+      role: Senior Engineer
+      skills:
+      - PHP
+      - Docker
+      - Go
+      - GCP
+      - JavaScript
+    - id: 59
+      name: Kai
+      role: Engineer
+      skills:
+      - Machine Learning
+      - Technical Writing
+      - Product Management
+      - Rust
+      - Data Analysis
+    - id: 60
+      name: Lane
+      role: Specialist
+      skills:
+      - UI/UX Design
+      - GCP
+- name: Finance
+  teams:
+  - name: Content Team
+    members:
+    - id: 61
+      name: Noel
+      role: Team Lead
+      skills:
+      - Technical Writing
+      - Java
+      - Rust
+    - id: 62
+      name: Parker
+      role: Coordinator
+      skills:
+      - AWS
+      - Docker
+    - id: 63
+      name: Robin
+      role: Analyst
+      skills:
+      - GCP
+      - SQL
+      - React
+      - AWS
+      - Docker
+    - id: 64
+      name: Shay
+      role: Coordinator
+      skills:
+      - Rust
+      - Project Management
+      - GCP
+      - Product Management
+      - Vue
+    - id: 65
+      name: Terry
+      role: Analyst
+      skills:
+      - UI/UX Design
+      - PHP
+      - Technical Writing
+      - Project Management
+  - name: SEO Team
+    members:
+    - id: 66
+      name: Val
+      role: Team Lead
+      skills:
+      - Rust
+      - Java
+      - Product Management
+      - Docker
+    - id: 67
+      name: Alex
+      role: Specialist
+      skills:
+      - Kubernetes
+      - UI/UX Design
+    - id: 68
+      name: Sam
+      role: Engineer
+      skills:
+      - UI/UX Design
+      - Vue
+      - GCP
+      - Python
+      - Go
+    - id: 69
+      name: Jordan
+      role: Team Lead
+      skills:
+      - Rust
+      - JavaScript
+      - Technical Writing
+      - PHP
+      - React
+    - id: 70
+      name: Taylor
+      role: Manager
+      skills:
+      - React
+      - Rust
+      - JavaScript
+      - Vue
+  - name: Partnerships Team
+    members:
+    - id: 71
+      name: Casey
+      role: Team Lead
+      skills:
+      - Kubernetes
+      - Machine Learning
+    - id: 72
+      name: Morgan
+      role: Manager
+      skills:
+      - Project Management
+      - UI/UX Design
+    - id: 73
+      name: Jamie
+      role: Architect
+      skills:
+      - SQL
+      - Product Management
+      - Vue
+      - JavaScript
+      - AWS
+    - id: 74
+      name: Quinn
+      role: Manager
+      skills:
+      - Docker
+      - UI/UX Design
+      - JavaScript
+      - Python
+      - React
+    - id: 75
+      name: Avery
+      role: Analyst
+      skills:
+      - SQL
+      - Kubernetes
+      - UI/UX Design
+      - PHP
+      - Product Management
+- name: Product
+  teams:
+  - name: Enterprise Team
+    members:
+    - id: 76
+      name: Riley
+      role: Team Lead
+      skills:
+      - Java
+      - TypeScript
+      - Project Management
+      - UI/UX Design
+      - Go
+    - id: 77
+      name: Skyler
+      role: Team Lead
+      skills:
+      - JavaScript
+      - GCP
+      - React
+      - UI/UX Design
+      - Rust
+    - id: 78
+      name: Dakota
+      role: Engineer
+      skills:
+      - Python
+      - Docker
+      - Machine Learning
+      - Rust
+    - id: 79
+      name: Reese
+      role: Specialist
+      skills:
+      - Docker
+      - JavaScript
+      - Vue
+    - id: 80
+      name: Hayden
+      role: Team Lead
+      skills:
+      - TypeScript
+      - Docker
+      - Product Management
+      - SQL
+  - name: SMB Team
+    members:
+    - id: 81
+      name: Cameron
+      role: Team Lead
+      skills:
+      - Product Management
+      - Java
+    - id: 82
+      name: Drew
+      role: Manager
+      skills:
+      - UI/UX Design
+      - Project Management
+      - AWS
+      - TypeScript
+      - Kubernetes
+    - id: 83
+      name: Finley
+      role: Analyst
+      skills:
+      - Docker
+      - Project Management
+      - Kubernetes
+    - id: 84
+      name: Rowan
+      role: Coordinator
+      skills:
+      - Project Management
+      - Product Management
+      - Data Analysis
+    - id: 85
+      name: Sage
+      role: Specialist
+      skills:
+      - Go
+      - Kubernetes
+  - name: Support Team
+    members:
+    - id: 86
+      name: Emerson
+      role: Team Lead
+      skills:
+      - Project Management
+      - SQL
+      - JavaScript
+    - id: 87
+      name: Blake
+      role: Coordinator
+      skills:
+      - AWS
+      - Go
+      - Project Management
+      - React
+    - id: 88
+      name: Charlie
+      role: Coordinator
+      skills:
+      - Python
+      - Product Management
+      - Kubernetes
+      - Technical Writing
+    - id: 89
+      name: Frankie
+      role: Coordinator
+      skills:
+      - Data Analysis
+      - JavaScript
+      - Vue
+      - PHP
+      - Docker
+    - id: 90
+      name: Harley
+      role: Coordinator
+      skills:
+      - Go
+      - Java
+- name: Design
+  teams:
+  - name: Enablement Team
+    members:
+    - id: 91
+      name: Jules
+      role: Team Lead
+      skills:
+      - TypeScript
+      - PHP
+    - id: 92
+      name: Kai
+      role: Coordinator
+      skills:
+      - GCP
+      - Go
+      - PHP
+    - id: 93
+      name: Lane
+      role: Engineer
+      skills:
+      - TypeScript
+      - Rust
+      - Python
+      - Machine Learning
+      - Docker
+    - id: 94
+      name: Noel
+      role: Team Lead
+      skills:
+      - TypeScript
+      - JavaScript
+    - id: 95
+      name: Parker
+      role: Architect
+      skills:
+      - UI/UX Design
+      - TypeScript
+      - SQL
+      - React
+  - name: Strategy Team
+    members:
+    - id: 96
+      name: Robin
+      role: Team Lead
+      skills:
+      - Machine Learning
+      - AWS
+      - GCP
+      - Docker
+      - Python
+    - id: 97
+      name: Shay
+      role: Senior Engineer
+      skills:
+      - Go
+      - UI/UX Design
+      - Python
+      - TypeScript
+      - JavaScript
+    - id: 98
+      name: Terry
+      role: Senior Engineer
+      skills:
+      - Product Management
+      - Go
+      - Vue
+      - UI/UX Design
+    - id: 99
+      name: Val
+      role: Specialist
+      skills:
+      - Machine Learning
+      - AWS
+      - Technical Writing
+      - Python
+    - id: 100
+      name: Alex
+      role: Architect
+      skills:
+      - UI/UX Design
+      - SQL
+      - Rust
+  - name: Core Team
+    members:
+    - id: 101
+      name: Sam
+      role: Team Lead
+      skills:
+      - Rust
+      - Vue
+      - Kubernetes
+      - Python
+    - id: 102
+      name: Jordan
+      role: Architect
+      skills:
+      - Go
+      - JavaScript
+      - Python
+    - id: 103
+      name: Taylor
+      role: Designer
+      skills:
+      - Vue
+      - PHP
+    - id: 104
+      name: Casey
+      role: Team Lead
+      skills:
+      - GCP
+      - Product Management
+      - Rust
+    - id: 105
+      name: Morgan
+      role: Senior Engineer
+      skills:
+      - SQL
+      - React
+      - PHP
+- name: Data Science
+  teams:
+  - name: Growth Team
+    members:
+    - id: 106
+      name: Jamie
+      role: Team Lead
+      skills:
+      - Technical Writing
+      - JavaScript
+      - UI/UX Design
+    - id: 107
+      name: Quinn
+      role: Senior Engineer
+      skills:
+      - UI/UX Design
+      - TypeScript
+      - Vue
+      - Technical Writing
+      - React
+    - id: 108
+      name: Avery
+      role: Designer
+      skills:
+      - Technical Writing
+      - Data Analysis
+      - Docker
+    - id: 109
+      name: Riley
+      role: Senior Engineer
+      skills:
+      - SQL
+      - Go
+      - Vue
+    - id: 110
+      name: Skyler
+      role: Designer
+      skills:
+      - Docker
+      - Data Analysis
+      - Machine Learning
+  - name: Platform Team
+    members:
+    - id: 111
+      name: Dakota
+      role: Team Lead
+      skills:
+      - Technical Writing
+      - Rust
+      - Kubernetes
+      - Docker
+    - id: 112
+      name: Reese
+      role: Architect
+      skills:
+      - Java
+      - Python
+      - Docker
+      - SQL
+      - Product Management
+    - id: 113
+      name: Hayden
+      role: Specialist
+      skills:
+      - Kubernetes
+      - Rust
+      - Docker
+      - Data Analysis
+    - id: 114
+      name: Cameron
+      role: Senior Engineer
+      skills:
+      - Kubernetes
+      - Vue
+      - Data Analysis
+      - Go
+      - Java
+    - id: 115
+      name: Drew
+      role: Senior Engineer
+      skills:
+      - Rust
+      - UI/UX Design
+      - PHP
+      - React
+  - name: Mobile Team
+    members:
+    - id: 116
+      name: Finley
+      role: Team Lead
+      skills:
+      - Python
+      - Product Management
+    - id: 117
+      name: Rowan
+      role: Architect
+      skills:
+      - Technical Writing
+      - Project Management
+    - id: 118
+      name: Sage
+      role: Coordinator
+      skills:
+      - JavaScript
+      - UI/UX Design
+      - React
+    - id: 119
+      name: Emerson
+      role: Team Lead
+      skills:
+      - Rust
+      - Kubernetes
+      - AWS
+      - SQL
+      - Vue
+    - id: 120
+      name: Blake
+      role: Coordinator
+      skills:
+      - Product Management
+      - Project Management
+      - TypeScript
+      - AWS
+      - Kubernetes
+- name: Security
+  teams:
+  - name: API Team
+    members:
+    - id: 121
+      name: Charlie
+      role: Team Lead
+      skills:
+      - SQL
+      - Java
+    - id: 122
+      name: Frankie
+      role: Team Lead
+      skills:
+      - Machine Learning
+      - Java
+      - Technical Writing
+    - id: 123
+      name: Harley
+      role: Senior Engineer
+      skills:
+      - Kubernetes
+      - JavaScript
+      - SQL
+      - Data Analysis
+      - UI/UX Design
+    - id: 124
+      name: Jules
+      role: Coordinator
+      skills:
+      - Kubernetes
+      - SQL
+      - JavaScript
+      - PHP
+    - id: 125
+      name: Kai
+      role: Engineer
+      skills:
+      - AWS
+      - Data Analysis
+      - Machine Learning
+      - JavaScript
+  - name: Frontend Team
+    members:
+    - id: 126
+      name: Lane
+      role: Team Lead
+      skills:
+      - Go
+      - Product Management
+      - React
+      - UI/UX Design
+    - id: 127
+      name: Noel
+      role: Senior Engineer
+      skills:
+      - AWS
+      - Project Management
+      - Kubernetes
+    - id: 128
+      name: Parker
+      role: Designer
+      skills:
+      - AWS
+      - SQL
+      - Product Management
+      - Project Management
+    - id: 129
+      name: Robin
+      role: Team Lead
+      skills:
+      - Data Analysis
+      - Project Management
+      - Python
+      - Product Management
+    - id: 130
+      name: Shay
+      role: Manager
+      skills:
+      - Java
+      - SQL
+      - TypeScript
+      - Product Management
+      - React
+  - name: Backend Team
+    members:
+    - id: 131
+      name: Terry
+      role: Team Lead
+      skills:
+      - Java
+      - Project Management
+      - Kubernetes
+    - id: 132
+      name: Val
+      role: Designer
+      skills:
+      - SQL
+      - GCP
+    - id: 133
+      name: Alex
+      role: Specialist
+      skills:
+      - Data Analysis
+      - Project Management
+    - id: 134
+      name: Sam
+      role: Engineer
+      skills:
+      - Technical Writing
+      - Java
+      - GCP
+    - id: 135
+      name: Jordan
+      role: Team Lead
+      skills:
+      - JavaScript
+      - Rust
+      - Java
+- name: Platform
+  teams:
+  - name: Infrastructure Team
+    members:
+    - id: 136
+      name: Taylor
+      role: Team Lead
+      skills:
+      - Technical Writing
+      - Rust
+    - id: 137
+      name: Casey
+      role: Team Lead
+      skills:
+      - Java
+      - React
+    - id: 138
+      name: Morgan
+      role: Manager
+      skills:
+      - Project Management
+      - Technical Writing
+      - Python
+      - Vue
+      - TypeScript
+    - id: 139
+      name: Jamie
+      role: Architect
+      skills:
+      - Project Management
+      - Data Analysis
+      - Technical Writing
+      - Java
+      - SQL
+    - id: 140
+      name: Quinn
+      role: Analyst
+      skills:
+      - Technical Writing
+      - Java
+      - Product Management
+  - name: Analytics Team
+    members:
+    - id: 141
+      name: Avery
+      role: Team Lead
+      skills:
+      - Docker
+      - Machine Learning
+      - TypeScript
+    - id: 142
+      name: Riley
+      role: Senior Engineer
+      skills:
+      - AWS
+      - Project Management
+      - Rust
+    - id: 143
+      name: Skyler
+      role: Coordinator
+      skills:
+      - PHP
+      - Product Management
+    - id: 144
+      name: Dakota
+      role: Coordinator
+      skills:
+      - Rust
+      - Go
+      - Java
+      - Data Analysis
+      - JavaScript
+    - id: 145
+      name: Reese
+      role: Team Lead
+      skills:
+      - TypeScript
+      - Data Analysis
+  - name: ML Team
+    members:
+    - id: 146
+      name: Hayden
+      role: Team Lead
+      skills:
+      - GCP
+      - Product Management
+    - id: 147
+      name: Cameron
+      role: Specialist
+      skills:
+      - Kubernetes
+      - JavaScript
+      - Product Management
+      - GCP
+      - SQL
+    - id: 148
+      name: Drew
+      role: Analyst
+      skills:
+      - Kubernetes
+      - Technical Writing
+      - Go
+      - GCP
+      - Rust
+    - id: 149
+      name: Finley
+      role: Manager
+      skills:
+      - SQL
+      - TypeScript
+      - Vue
+      - GCP
+      - React
+    - id: 150
+      name: Rowan
+      role: Coordinator
+      skills:
+      - Python
+      - Technical Writing

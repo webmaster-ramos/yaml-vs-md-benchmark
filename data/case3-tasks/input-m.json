@@ -1,0 +1,501 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "name": "Set up CI/CD pipeline",
+      "track": "ML",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 2,
+      "name": "Write unit tests for auth module",
+      "track": "EN",
+      "status": "done",
+      "priority": "low",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 3,
+      "name": "Design database schema",
+      "track": "ML",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 4,
+      "name": "Implement user registration",
+      "track": "Admin",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Add email verification",
+      "track": "Brand",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 6,
+      "name": "Create admin dashboard",
+      "track": "Brand",
+      "status": "done",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 7,
+      "name": "Optimize SQL queries",
+      "track": "Outreach",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 8,
+      "name": "Set up monitoring alerts",
+      "track": "EN",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Contractor",
+      "depends_on": [
+        5
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Write API documentation",
+      "track": "Site",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": [
+        8
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Implement rate limiting",
+      "track": "EN",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 11,
+      "name": "Add search functionality",
+      "track": "Brand",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 12,
+      "name": "Create landing page",
+      "track": "Outreach",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 13,
+      "name": "Set up staging environment",
+      "track": "Outreach",
+      "status": "done",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Implement OAuth login",
+      "track": "Admin",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Add payment integration",
+      "track": "Brand",
+      "status": "done",
+      "priority": "low",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 16,
+      "name": "Create user settings page",
+      "track": "Brand",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": [
+        15
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Implement file upload",
+      "track": "EN",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 18,
+      "name": "Add export to CSV",
+      "track": "ML",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": [
+        8,
+        1
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Set up error tracking",
+      "track": "Brand",
+      "status": "done",
+      "priority": "medium",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 20,
+      "name": "Create onboarding flow",
+      "track": "EN",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "Ruslan",
+      "depends_on": [
+        16
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Implement caching layer",
+      "track": "Brand",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 22,
+      "name": "Add WebSocket support",
+      "track": "Site",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 23,
+      "name": "Create mobile responsive layout",
+      "track": "Brand",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 24,
+      "name": "Implement dark mode",
+      "track": "EN",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 25,
+      "name": "Add multi-language support",
+      "track": "Brand",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 26,
+      "name": "Create blog engine",
+      "track": "ML",
+      "status": "done",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 27,
+      "name": "Implement comment system",
+      "track": "ML",
+      "status": "done",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": [
+        17
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Add notification system",
+      "track": "Outreach",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 29,
+      "name": "Create audit log",
+      "track": "EN",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 30,
+      "name": "Set up backup automation",
+      "track": "Site",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 31,
+      "name": "Implement 2FA",
+      "track": "ML",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Ruslan",
+      "depends_on": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Add API versioning",
+      "track": "Admin",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Ruslan",
+      "depends_on": [
+        23,
+        16
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Create extension marketplace",
+      "track": "Brand",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Ruslan",
+      "depends_on": [
+        3,
+        19
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Implement coupon system",
+      "track": "ML",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 35,
+      "name": "Add analytics dashboard",
+      "track": "Admin",
+      "status": "done",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 36,
+      "name": "Create email templates",
+      "track": "ML",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": [
+        18,
+        8
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Implement content moderation",
+      "track": "EN",
+      "status": "in_progress",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 38,
+      "name": "Add social sharing",
+      "track": "Site",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        34,
+        18
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Create sitemap generator",
+      "track": "ML",
+      "status": "in_progress",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        35
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Implement SEO meta tags",
+      "track": "Admin",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        29,
+        39
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Add performance monitoring",
+      "track": "Site",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 42,
+      "name": "Create health check endpoint",
+      "track": "Site",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        41,
+        4
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Implement graceful shutdown",
+      "track": "Admin",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 44,
+      "name": "Add request validation",
+      "track": "Site",
+      "status": "done",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Create seed data scripts",
+      "track": "Outreach",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 46,
+      "name": "Implement soft delete",
+      "track": "ML",
+      "status": "in_progress",
+      "priority": "high",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 47,
+      "name": "Add pagination",
+      "track": "ML",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 48,
+      "name": "Create user roles system",
+      "track": "Site",
+      "status": "done",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 49,
+      "name": "Implement inventory tracking",
+      "track": "Outreach",
+      "status": "done",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 50,
+      "name": "Add order management",
+      "track": "Outreach",
+      "status": "done",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "case": "case2-products",
+  "description": "Test data extraction, filtering, aggregation on product catalog",
+  "questions": [
+    {
+      "id": "c2q1",
+      "question": "How many products are out of stock?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q2",
+      "question": "What is the most expensive product? Give name and price.",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q3",
+      "question": "What is the average price of products in the 'peripherals' category? Round to 2 decimal places.",
+      "scoring": "numeric_tolerance",
+      "tolerance_pct": 1,
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q4",
+      "question": "List all products with rating 4.5 or higher that are in stock. Give only names.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q5",
+      "question": "How many distinct categories are there? List them.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q6",
+      "question": "Which category has the most products? How many?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q7",
+      "question": "What is the total value of all in-stock products (sum of prices)? Round to 2 decimal places.",
+      "scoring": "numeric_tolerance",
+      "tolerance_pct": 1,
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c2q8",
+      "question": "I have a budget of $100. Which in-stock products can I buy? List names and prices, sorted by rating (highest first).",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q9",
+      "question": "What is the cheapest product? Give name and price.",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c2q10",
+      "question": "What is the average rating across ALL products? Round to 1 decimal place.",
+      "scoring": "numeric_tolerance",
+      "tolerance_pct": 2,
+      "sizes": ["s", "m", "l"]
+    }
+  ]
+}

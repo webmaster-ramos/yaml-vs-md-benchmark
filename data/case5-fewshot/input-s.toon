@@ -1,0 +1,13 @@
+examples[5]{text,category}:
+I was charged twice for my last order #6620. Please refund the duplicate payment.,billing
+I get a 500 error when trying to checkout. This has been happening for 11 days.,technical
+Please add support for Apple Pay at checkout.,feature_request
+Product reviews appear under the wrong product after using the search filter.,bug_report
+Can I visit your showroom? Where is it located?,general
+
+test[5]{text}:
+My subscription was renewed but I cancelled it 1 days ago.
+Two-factor authentication code is not being sent to my phone.
+Can you add integration with Zapier for shipping rate comparison?
+The stock counter shows negative numbers (-5) for some products.
+Do you have a physical catalog I can request?

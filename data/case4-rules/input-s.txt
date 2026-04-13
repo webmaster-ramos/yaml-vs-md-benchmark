@@ -1,0 +1,18 @@
+Business Rules:
+
+  R1: IF order.total > 100 THEN apply 10% discount (priority: 1)
+  R2: IF order.category == 'electronics' AND order.total > 500 THEN free shipping (priority: 2)
+  R3: IF customer.is_vip == true THEN apply additional 5% discount (priority: 3)
+  R4: IF order.shipping_country NOT IN ['ES', 'PT', 'FR', 'DE', 'IT'] THEN add 15 EUR surcharge (priority: 1)
+  R5: IF coupon_code == 'LAUNCH2026' THEN free shipping AND 20% discount (max 50 EUR) (priority: 0)
+  R6: IF order.items_count > 5 THEN apply 5% bulk discount (priority: 4)
+  R7: IF order.payment_method == 'bank_transfer' THEN apply 2% payment discount (priority: 5)
+  R8: IF order.total < 25 THEN add 4.99 EUR handling fee (priority: 1)
+
+Orders to Process:
+
+  ORD-1001: 1 items, $672.86, electronics, ship to NO, pay via credit_card (customer: VIP=True, 1 orders, 269d old)
+  ORD-1002: 2 items, $568.66, electronics, ship to DE, pay via klarna (customer: VIP=False, 20 orders, 119d old)
+  ORD-1003: 15 items, $497.05, furniture, ship to NO, pay via klarna (customer: VIP=False, 20 orders, 342d old)
+  ORD-1004: 1 items, $23.21, accessories, ship to IT, pay via paypal (customer: VIP=False, 17 orders, 211d old)
+  ORD-1005: 2 items, $735.26, storage, ship to FR, pay via bank_transfer (customer: VIP=False, 13 orders, 92d old)

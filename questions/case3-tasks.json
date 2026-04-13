@@ -1,0 +1,55 @@
+{
+  "case": "case3-tasks",
+  "description": "Test extraction and filtering on task/roadmap data",
+  "questions": [
+    {
+      "id": "c3q1",
+      "question": "How many tasks have status 'pending'?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c3q2",
+      "question": "List all tasks assigned to 'Ruslan' that are still pending. Give task names only.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c3q3",
+      "question": "Which tasks are currently in_progress? Give names and assignees.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c3q4",
+      "question": "How many tasks are in the 'Site' track?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c3q5",
+      "question": "Which high-priority tasks are still pending? List names.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c3q6",
+      "question": "Task ID 3 depends on which other tasks? List their IDs and names.",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c3q7",
+      "question": "What percentage of all tasks is done? Round to nearest integer.",
+      "scoring": "numeric_tolerance",
+      "tolerance_pct": 3,
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c3q8",
+      "question": "Which track has the most pending tasks?",
+      "scoring": "exact_from_data",
+      "sizes": ["m", "l"]
+    }
+  ]
+}

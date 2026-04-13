@@ -1,0 +1,14 @@
+{
+  "case": "case8-output",
+  "description": "Test output format compliance and token efficiency",
+  "questions": [
+    {
+      "id": "c8q1",
+      "question": "This is embedded in the input file itself - the prompt asks Claude to return data in a specific format.",
+      "scoring": "output_format",
+      "metrics": ["output_tokens", "parsability", "data_completeness", "format_compliance"],
+      "sizes": ["s", "m", "l"]
+    }
+  ],
+  "notes": "Scoring for case 8 is different - we measure output tokens, whether the output is machine-parsable in the requested format, whether all N items are present, and whether the format is correctly followed."
+}

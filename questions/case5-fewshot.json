@@ -1,0 +1,13 @@
+{
+  "case": "case5-fewshot",
+  "description": "Test few-shot classification accuracy",
+  "questions": [
+    {
+      "id": "c5q1",
+      "question": "Classify all test tickets. Return a list of: ticket number and category. Use only these categories: billing, technical, feature_request, bug_report, general.",
+      "scoring": "classification_accuracy",
+      "sizes": ["s", "m", "l"]
+    }
+  ],
+  "notes": "Ground truth is in the test data itself (category field). Score = % of test tickets classified correctly."
+}

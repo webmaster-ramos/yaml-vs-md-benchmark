@@ -1,0 +1,59 @@
+{
+  "case": "case7-api-docs",
+  "description": "Test comprehension of API documentation",
+  "questions": [
+    {
+      "id": "c7q1",
+      "question": "Which endpoint should I use to create a new order? Give the method and path.",
+      "expected": "POST /api/v2/orders",
+      "scoring": "exact_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c7q2",
+      "question": "What are the required parameters for creating an order? List parameter names.",
+      "expected": ["items", "shipping_address", "payment_method"],
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c7q3",
+      "question": "What HTTP status code indicates that an item is out of stock when creating an order?",
+      "expected": "422",
+      "scoring": "exact_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c7q4",
+      "question": "How many endpoints use the GET method?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c7q5",
+      "question": "Which endpoints require admin access? List method and path.",
+      "scoring": "set_match",
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c7q6",
+      "question": "What is the default value for the 'per_page' parameter in the product listing endpoint?",
+      "expected": "20",
+      "scoring": "exact_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c7q7",
+      "question": "List all endpoints that accept a 'coupon_code' parameter.",
+      "scoring": "set_match",
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c7q8",
+      "question": "Which endpoint returns a 429 status code? What does it mean?",
+      "expected": "POST /api/v2/auth/login - Too many attempts",
+      "scoring": "rubric",
+      "sizes": ["s", "m", "l"]
+    }
+  ]
+}

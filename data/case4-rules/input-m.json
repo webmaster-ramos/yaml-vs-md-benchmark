@@ -1,0 +1,296 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "condition": "order.total > 100",
+      "action": "apply 10% discount",
+      "priority": 1
+    },
+    {
+      "id": "R2",
+      "condition": "order.category == 'electronics' AND order.total > 500",
+      "action": "free shipping",
+      "priority": 2
+    },
+    {
+      "id": "R3",
+      "condition": "customer.is_vip == true",
+      "action": "apply additional 5% discount",
+      "priority": 3
+    },
+    {
+      "id": "R4",
+      "condition": "order.shipping_country NOT IN ['ES', 'PT', 'FR', 'DE', 'IT']",
+      "action": "add 15 EUR surcharge",
+      "priority": 1
+    },
+    {
+      "id": "R5",
+      "condition": "coupon_code == 'LAUNCH2026'",
+      "action": "free shipping AND 20% discount (max 50 EUR)",
+      "priority": 0
+    },
+    {
+      "id": "R6",
+      "condition": "order.items_count > 5",
+      "action": "apply 5% bulk discount",
+      "priority": 4
+    },
+    {
+      "id": "R7",
+      "condition": "order.payment_method == 'bank_transfer'",
+      "action": "apply 2% payment discount",
+      "priority": 5
+    },
+    {
+      "id": "R8",
+      "condition": "order.total < 25",
+      "action": "add 4.99 EUR handling fee",
+      "priority": 1
+    },
+    {
+      "id": "R9",
+      "condition": "customer.orders_count > 10",
+      "action": "loyalty bonus: free gift wrap",
+      "priority": 6
+    },
+    {
+      "id": "R10",
+      "condition": "order.contains_hazardous == true",
+      "action": "add 25 EUR hazmat shipping",
+      "priority": 0
+    },
+    {
+      "id": "R11",
+      "condition": "order.weight_kg > 30",
+      "action": "add 12 EUR heavy item surcharge",
+      "priority": 2
+    },
+    {
+      "id": "R12",
+      "condition": "order.is_gift == true",
+      "action": "add gift wrapping 3.99 EUR",
+      "priority": 7
+    },
+    {
+      "id": "R13",
+      "condition": "order.delivery_speed == 'express'",
+      "action": "add 9.99 EUR express fee",
+      "priority": 1
+    },
+    {
+      "id": "R14",
+      "condition": "customer.account_age_days < 30",
+      "action": "require payment verification",
+      "priority": 0
+    },
+    {
+      "id": "R15",
+      "condition": "order.total > 1000",
+      "action": "apply 15% discount, assign account manager",
+      "priority": 1
+    },
+    {
+      "id": "R16",
+      "condition": "order.currency != 'EUR'",
+      "action": "add 2.5% currency conversion fee",
+      "priority": 2
+    },
+    {
+      "id": "R17",
+      "condition": "order.shipping_country == 'ES' AND order.total > 50",
+      "action": "free shipping within Spain",
+      "priority": 3
+    },
+    {
+      "id": "R18",
+      "condition": "order.has_subscription == true",
+      "action": "apply 10% subscription discount",
+      "priority": 2
+    },
+    {
+      "id": "R19",
+      "condition": "order.time_of_day BETWEEN '22:00' AND '06:00'",
+      "action": "apply 5% night owl discount",
+      "priority": 8
+    },
+    {
+      "id": "R20",
+      "condition": "customer.referred_by IS NOT NULL",
+      "action": "apply 10 EUR referral credit",
+      "priority": 4
+    },
+    {
+      "id": "R21",
+      "condition": "order.items_count == 1 AND order.total < 15",
+      "action": "suggest bundle: add related item for 20% off",
+      "priority": 9
+    },
+    {
+      "id": "R22",
+      "condition": "order.shipping_method == 'pickup'",
+      "action": "waive shipping, apply 3% pickup discount",
+      "priority": 3
+    },
+    {
+      "id": "R23",
+      "condition": "customer.birthday_month == current_month",
+      "action": "apply 15% birthday discount (max 30 EUR)",
+      "priority": 5
+    },
+    {
+      "id": "R24",
+      "condition": "order.category == 'furniture' AND order.shipping_country != 'ES'",
+      "action": "add 45 EUR international furniture shipping",
+      "priority": 1
+    },
+    {
+      "id": "R25",
+      "condition": "order.total > 200 AND customer.is_vip == false",
+      "action": "offer VIP upgrade",
+      "priority": 10
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD-1001",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 8,
+        "account_age_days": 182
+      },
+      "items_count": 5,
+      "total": 638.0,
+      "category": "electronics",
+      "shipping_country": "UK",
+      "payment_method": "klarna",
+      "coupon_code": "LAUNCH2026"
+    },
+    {
+      "order_id": "ORD-1002",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 7,
+        "account_age_days": 154
+      },
+      "items_count": 11,
+      "total": 664.17,
+      "category": "electronics",
+      "shipping_country": "NO",
+      "payment_method": "credit_card",
+      "coupon_code": null
+    },
+    {
+      "order_id": "ORD-1003",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 12,
+        "account_age_days": 283
+      },
+      "items_count": 8,
+      "total": 54.33,
+      "category": "electronics",
+      "shipping_country": "FR",
+      "payment_method": "credit_card",
+      "coupon_code": "LAUNCH2026"
+    },
+    {
+      "order_id": "ORD-1004",
+      "customer": {
+        "is_vip": true,
+        "orders_count": 20,
+        "account_age_days": 170
+      },
+      "items_count": 10,
+      "total": 782.09,
+      "category": "electronics",
+      "shipping_country": "NL",
+      "payment_method": "credit_card",
+      "coupon_code": null
+    },
+    {
+      "order_id": "ORD-1005",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 18,
+        "account_age_days": 244
+      },
+      "items_count": 5,
+      "total": 46.78,
+      "category": "electronics",
+      "shipping_country": "NO",
+      "payment_method": "paypal",
+      "coupon_code": "SAVE10"
+    },
+    {
+      "order_id": "ORD-1006",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 1,
+        "account_age_days": 92
+      },
+      "items_count": 15,
+      "total": 681.84,
+      "category": "electronics",
+      "shipping_country": "DE",
+      "payment_method": "bank_transfer",
+      "coupon_code": "LAUNCH2026"
+    },
+    {
+      "order_id": "ORD-1007",
+      "customer": {
+        "is_vip": true,
+        "orders_count": 9,
+        "account_age_days": 84
+      },
+      "items_count": 10,
+      "total": 199.97,
+      "category": "furniture",
+      "shipping_country": "NO",
+      "payment_method": "paypal",
+      "coupon_code": "LAUNCH2026"
+    },
+    {
+      "order_id": "ORD-1008",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 4,
+        "account_age_days": 353
+      },
+      "items_count": 12,
+      "total": 71.96,
+      "category": "accessories",
+      "shipping_country": "UK",
+      "payment_method": "credit_card",
+      "coupon_code": null
+    },
+    {
+      "order_id": "ORD-1009",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 2,
+        "account_age_days": 175
+      },
+      "items_count": 10,
+      "total": 617.51,
+      "category": "storage",
+      "shipping_country": "US",
+      "payment_method": "paypal",
+      "coupon_code": null
+    },
+    {
+      "order_id": "ORD-1010",
+      "customer": {
+        "is_vip": false,
+        "orders_count": 14,
+        "account_age_days": 252
+      },
+      "items_count": 4,
+      "total": 291.09,
+      "category": "furniture",
+      "shipping_country": "US",
+      "payment_method": "bank_transfer",
+      "coupon_code": "SAVE10"
+    }
+  ]
+}

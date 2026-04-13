@@ -1,0 +1,184 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mouse Pro",
+      "price": 309.74,
+      "category": "peripherals",
+      "rating": 4.0,
+      "in_stock": true,
+      "description": "Ergonomic mouse with adjustable DPI and programmable buttons"
+    },
+    {
+      "id": 2,
+      "name": "Keyboard Ultra",
+      "price": 71.67,
+      "category": "peripherals",
+      "rating": 3.5,
+      "in_stock": true,
+      "description": "Mechanical keyboard with customizable backlighting"
+    },
+    {
+      "id": 3,
+      "name": "USB-C Hub Slim",
+      "price": 290.67,
+      "category": "accessories",
+      "rating": 5.0,
+      "in_stock": true,
+      "description": "Multi-port hub with HDMI and PD charging"
+    },
+    {
+      "id": 4,
+      "name": "Monitor Stand Max",
+      "price": 207.99,
+      "category": "accessories",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Height adjustable stand for monitors"
+    },
+    {
+      "id": 5,
+      "name": "Webcam Mini",
+      "price": 338.24,
+      "category": "peripherals",
+      "rating": 4.3,
+      "in_stock": true,
+      "description": "HD webcam with auto-focus for video calls"
+    },
+    {
+      "id": 6,
+      "name": "Laptop Sleeve Lite",
+      "price": 155.82,
+      "category": "accessories",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Protective sleeve with water-resistant coating"
+    },
+    {
+      "id": 7,
+      "name": "Headphones Plus",
+      "price": 369.74,
+      "category": "audio",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "Over-ear headphones with noise cancellation"
+    },
+    {
+      "id": 8,
+      "name": "Microphone Elite",
+      "price": 200.55,
+      "category": "audio",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Condenser microphone with cardioid pattern"
+    },
+    {
+      "id": 9,
+      "name": "Cable Kit Advanced",
+      "price": 394.27,
+      "category": "accessories",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Cable management set with velcro straps"
+    },
+    {
+      "id": 10,
+      "name": "SSD External Basic",
+      "price": 103.93,
+      "category": "storage",
+      "rating": 4.4,
+      "in_stock": false,
+      "description": "Portable SSD with USB-C interface"
+    },
+    {
+      "id": 11,
+      "name": "Charger Pad Premium",
+      "price": 295.43,
+      "category": "accessories",
+      "rating": 4.7,
+      "in_stock": true,
+      "description": "Fast wireless charging pad"
+    },
+    {
+      "id": 12,
+      "name": "Office Chair Essential",
+      "price": 217.75,
+      "category": "furniture",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "Ergonomic chair with lumbar support"
+    },
+    {
+      "id": 13,
+      "name": "Desk Lamp Compact",
+      "price": 379.26,
+      "category": "accessories",
+      "rating": 3.7,
+      "in_stock": true,
+      "description": "LED lamp with adjustable color temperature"
+    },
+    {
+      "id": 14,
+      "name": "Speaker Portable",
+      "price": 246.56,
+      "category": "audio",
+      "rating": 4.9,
+      "in_stock": true,
+      "description": "Portable bluetooth speaker waterproof"
+    },
+    {
+      "id": 15,
+      "name": "Graphics Tablet Wireless",
+      "price": 304.54,
+      "category": "peripherals",
+      "rating": 4.5,
+      "in_stock": true,
+      "description": "Drawing tablet with pressure sensitivity"
+    },
+    {
+      "id": 16,
+      "name": "NVMe SSD Smart",
+      "price": 165.6,
+      "category": "storage",
+      "rating": 4.5,
+      "in_stock": true,
+      "description": "Internal NVMe drive PCIe Gen4"
+    },
+    {
+      "id": 17,
+      "name": "Docking Station Digital",
+      "price": 360.84,
+      "category": "accessories",
+      "rating": 4.2,
+      "in_stock": true,
+      "description": "USB-C dock with multiple display outputs"
+    },
+    {
+      "id": 18,
+      "name": "Mousepad Quick",
+      "price": 34.96,
+      "category": "peripherals",
+      "rating": 3.5,
+      "in_stock": true,
+      "description": "Extended desk pad with stitched edges"
+    },
+    {
+      "id": 19,
+      "name": "Ring Light Silent",
+      "price": 239.48,
+      "category": "accessories",
+      "rating": 3.5,
+      "in_stock": true,
+      "description": "Clip-on light with brightness control"
+    },
+    {
+      "id": 20,
+      "name": "Cable Dual",
+      "price": 32.95,
+      "category": "accessories",
+      "rating": 3.6,
+      "in_stock": false,
+      "description": "High-speed data and charging cable"
+    }
+  ]
+}

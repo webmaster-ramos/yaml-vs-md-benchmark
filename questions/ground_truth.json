@@ -1,0 +1,1175 @@
+{
+  "case2-products": {
+    "s": {
+      "c2q1": 2,
+      "c2q2": {
+        "name": "Cable Kit Advanced",
+        "price": 394.27
+      },
+      "c2q3": 211.83,
+      "c2q4": [
+        "USB-C Hub Slim",
+        "Headphones Plus",
+        "Cable Kit Advanced",
+        "Charger Pad Premium",
+        "Speaker Portable",
+        "Graphics Tablet Wireless",
+        "NVMe SSD Smart"
+      ],
+      "c2q5": [
+        "accessories",
+        "audio",
+        "furniture",
+        "peripherals",
+        "storage"
+      ],
+      "c2q6": {
+        "category": "accessories",
+        "count": 9
+      },
+      "c2q7": 4583.11,
+      "c2q8": [
+        {
+          "name": "Keyboard Ultra",
+          "price": 71.67
+        },
+        {
+          "name": "Mousepad Quick",
+          "price": 34.96
+        }
+      ],
+      "c2q9": {
+        "name": "Cable Dual",
+        "price": 32.95
+      },
+      "c2q10": 4.1
+    },
+    "m": {
+      "c2q1": 14,
+      "c2q2": {
+        "name": "Mouse Premium Gen2",
+        "price": 398.47
+      },
+      "c2q3": 194.74,
+      "c2q4": [
+        "Desk Lamp Compact",
+        "NVMe SSD Smart",
+        "Docking Station Digital",
+        "Mousepad Quick",
+        "Power Strip Lite",
+        "Monitor Stand Portable 2026",
+        "Webcam Wireless Gen2",
+        "Laptop Sleeve Smart 2026",
+        "Desk Lamp Slim V2",
+        "Speaker Max V3",
+        "Mousepad Elite Gen2",
+        "Ring Light Advanced V3",
+        "Cable Basic V2",
+        "Keyboard Wrist Rest Premium SE",
+        "Laptop Stand Essential X",
+        "Screen Protector Portable SE",
+        "Monitor Light Bar Digital SE",
+        "Trackball Mouse Quick V2",
+        "Laptop Sleeve Lite SE",
+        "Headphones Plus V3",
+        "Charger Pad Premium V3",
+        "Graphics Tablet Wireless V2",
+        "NVMe SSD Smart V2",
+        "Mousepad Quick 2026",
+        "Keyboard Wrist Rest Pro V2",
+        "Laptop Stand Ultra Gen2",
+        "Webcam Cover Slim Gen2",
+        "USB-C Hub Compact SE",
+        "Monitor Stand Portable 2026",
+        "Laptop Sleeve Smart X",
+        "Headphones Digital SE"
+      ],
+      "c2q5": [
+        "accessories",
+        "audio",
+        "furniture",
+        "peripherals",
+        "storage"
+      ],
+      "c2q6": {
+        "category": "accessories",
+        "count": 49
+      },
+      "c2q7": 18340.77,
+      "c2q8": [
+        {
+          "name": "Trackball Mouse Quick V2",
+          "price": 54.97
+        },
+        {
+          "name": "Graphics Tablet Wireless V2",
+          "price": 28.01
+        },
+        {
+          "name": "Desk Lamp Slim V2",
+          "price": 53.62
+        },
+        {
+          "name": "Cable Basic V2",
+          "price": 79.94
+        },
+        {
+          "name": "Laptop Sleeve Smart 2026",
+          "price": 50.39
+        },
+        {
+          "name": "Webcam Wireless Gen2",
+          "price": 13.04
+        },
+        {
+          "name": "Desk Lamp Compact",
+          "price": 46.36
+        },
+        {
+          "name": "Laptop Stand Essential X",
+          "price": 72.08
+        },
+        {
+          "name": "Power Strip Lite",
+          "price": 41.96
+        },
+        {
+          "name": "Audio Interface Silent X",
+          "price": 24.91
+        },
+        {
+          "name": "Keyboard Wrist Rest Pro",
+          "price": 29.55
+        },
+        {
+          "name": "SSD External Dual V2",
+          "price": 45.99
+        },
+        {
+          "name": "USB Flash Drive Wireless V3",
+          "price": 19.22
+        },
+        {
+          "name": "Trackball Mouse Elite Gen2",
+          "price": 41.42
+        },
+        {
+          "name": "Mouse Pro Gen2",
+          "price": 84.12
+        },
+        {
+          "name": "Office Chair Essential 2026",
+          "price": 76.17
+        }
+      ],
+      "c2q9": {
+        "name": "Webcam Wireless Gen2",
+        "price": 13.04
+      },
+      "c2q10": 4.2
+    },
+    "l": {
+      "c2q1": 29,
+      "c2q2": {
+        "name": "Webcam Mini V2",
+        "price": 399.82
+      },
+      "c2q3": 194.78,
+      "c2q4": [
+        "Keyboard Ultra",
+        "Cable Kit Advanced",
+        "Charger Pad Premium",
+        "Speaker Portable",
+        "Graphics Tablet Wireless",
+        "Keyboard Wrist Rest Pro",
+        "Laptop Stand Ultra",
+        "Screen Protector Max",
+        "USB Flash Drive Mini",
+        "Mouse Premium Gen2",
+        "Webcam Wireless Gen2",
+        "Laptop Sleeve Smart X",
+        "Headphones Digital 2026",
+        "Cable Kit Silent Gen2",
+        "Cable Basic X",
+        "USB Flash Drive Wireless X",
+        "Monitor Light Bar Digital Gen2",
+        "Desk Organizer Dual 2026",
+        "Mouse Pro SE",
+        "Monitor Stand Max V3",
+        "Webcam Mini V2",
+        "Microphone Elite 2026",
+        "Cable Kit Advanced SE",
+        "Graphics Tablet Wireless SE",
+        "Docking Station Digital SE",
+        "Ring Light Silent SE",
+        "Cable Dual SE",
+        "Keyboard Wrist Rest Pro 2026",
+        "USB Flash Drive Mini SE",
+        "Trackball Mouse Elite X",
+        "Audio Interface Advanced X",
+        "Mouse Premium 2026",
+        "Keyboard Essential 2026",
+        "USB-C Hub Compact V2",
+        "Laptop Sleeve Smart V3",
+        "Headphones Digital Gen2",
+        "Graphics Tablet Mini SE",
+        "Mousepad Elite X",
+        "Ring Light Advanced SE",
+        "Cable Basic SE",
+        "Webcam Cover Compact X",
+        "USB Flash Drive Wireless 2026",
+        "Audio Interface Silent V2",
+        "Laptop Sleeve Lite V3",
+        "Cable Kit Advanced X",
+        "Office Chair Essential 2026",
+        "Graphics Tablet Wireless SE",
+        "NVMe SSD Smart Gen2",
+        "Docking Station Digital SE",
+        "Screen Protector Max Gen2",
+        "USB Flash Drive Mini Gen2",
+        "Monitor Stand Portable V2",
+        "Charger Pad Pro V3",
+        "Desk Lamp Slim X",
+        "NVMe SSD Lite Gen2",
+        "Keyboard Wrist Rest Premium X",
+        "Screen Protector Portable 2026",
+        "Webcam Mini X",
+        "Desk Lamp Compact X",
+        "Docking Station Digital X",
+        "Cable Dual 2026"
+      ],
+      "c2q5": [
+        "accessories",
+        "audio",
+        "furniture",
+        "peripherals",
+        "storage"
+      ],
+      "c2q6": {
+        "category": "accessories",
+        "count": 99
+      },
+      "c2q7": 37816.32,
+      "c2q8": [
+        {
+          "name": "Docking Station Digital SE",
+          "price": 57.35
+        },
+        {
+          "name": "Ring Light Silent SE",
+          "price": 46.34
+        },
+        {
+          "name": "USB-C Hub Compact V2",
+          "price": 59.23
+        },
+        {
+          "name": "USB Flash Drive Mini Gen2",
+          "price": 94.21
+        },
+        {
+          "name": "Desk Lamp Compact X",
+          "price": 44.36
+        },
+        {
+          "name": "Laptop Sleeve Smart V3",
+          "price": 39.17
+        },
+        {
+          "name": "Screen Protector Max Gen2",
+          "price": 90.02
+        },
+        {
+          "name": "Laptop Sleeve Smart X",
+          "price": 99.9
+        },
+        {
+          "name": "Desk Lamp Compact",
+          "price": 87.34
+        },
+        {
+          "name": "Webcam Cover Slim SE",
+          "price": 84.33
+        },
+        {
+          "name": "SSD External Dual Gen2",
+          "price": 36.67
+        },
+        {
+          "name": "Headphones Plus V3",
+          "price": 60.37
+        },
+        {
+          "name": "Mousepad Quick",
+          "price": 14.92
+        },
+        {
+          "name": "Microphone Elite Gen2",
+          "price": 58.19
+        },
+        {
+          "name": "Mousepad Quick X",
+          "price": 22.75
+        },
+        {
+          "name": "Office Chair Ultra 2026",
+          "price": 47.07
+        },
+        {
+          "name": "Monitor Light Bar Digital Gen2",
+          "price": 93.89
+        },
+        {
+          "name": "Keyboard Ultra Gen2",
+          "price": 54.38
+        },
+        {
+          "name": "Webcam Cover Slim V2",
+          "price": 29.72
+        },
+        {
+          "name": "Desk Organizer Basic",
+          "price": 84.5
+        },
+        {
+          "name": "NVMe SSD Smart Gen2",
+          "price": 61.09
+        },
+        {
+          "name": "Speaker Portable SE",
+          "price": 55.28
+        },
+        {
+          "name": "Laptop Stand Ultra SE",
+          "price": 45.74
+        },
+        {
+          "name": "Trackball Mouse Quick Gen2",
+          "price": 97.67
+        },
+        {
+          "name": "Audio Interface Silent V3",
+          "price": 37.84
+        },
+        {
+          "name": "Webcam Wireless SE",
+          "price": 15.98
+        },
+        {
+          "name": "Keyboard Wrist Rest Pro X",
+          "price": 84.02
+        },
+        {
+          "name": "Monitor Stand Max",
+          "price": 97.44
+        },
+        {
+          "name": "Graphics Tablet Mini SE",
+          "price": 54.48
+        },
+        {
+          "name": "Audio Interface Silent Gen2",
+          "price": 43.12
+        },
+        {
+          "name": "Desk Organizer Dual Gen2",
+          "price": 29.4
+        },
+        {
+          "name": "Webcam Mini",
+          "price": 25.69
+        },
+        {
+          "name": "Desk Lamp Slim SE",
+          "price": 50.0
+        },
+        {
+          "name": "Cable Kit Advanced 2026",
+          "price": 26.49
+        }
+      ],
+      "c2q9": {
+        "name": "Mousepad Quick",
+        "price": 14.92
+      },
+      "c2q10": 4.2
+    }
+  },
+  "case3-tasks": {
+    "s": {
+      "c3q1": 6,
+      "c3q2": [
+        "Implement user registration",
+        "Add search functionality"
+      ],
+      "c3q3": [
+        {
+          "name": "Add email verification",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Optimize SQL queries",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Write API documentation",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Create landing page",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Implement OAuth login",
+          "assignee": "Contractor"
+        }
+      ],
+      "c3q4": 3,
+      "c3q5": [
+        "Set up staging environment",
+        "Add payment integration"
+      ],
+      "c3q6": [],
+      "c3q7": 27,
+      "c3q8": "EN"
+    },
+    "m": {
+      "c3q1": 23,
+      "c3q2": [
+        "Optimize SQL queries",
+        "Create user settings page",
+        "Create onboarding flow",
+        "Implement 2FA",
+        "Implement graceful shutdown"
+      ],
+      "c3q3": [
+        {
+          "name": "Implement user registration",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Write API documentation",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Add search functionality",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Create mobile responsive layout",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Set up backup automation",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Create email templates",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Implement content moderation",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Create sitemap generator",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Implement SEO meta tags",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Implement soft delete",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Add pagination",
+          "assignee": "AI Assistant"
+        }
+      ],
+      "c3q4": 8,
+      "c3q5": [
+        "Implement OAuth login",
+        "Implement file upload",
+        "Create onboarding flow",
+        "Add WebSocket support",
+        "Implement dark mode",
+        "Add social sharing",
+        "Implement graceful shutdown"
+      ],
+      "c3q6": [],
+      "c3q7": 32,
+      "c3q8": "ML"
+    },
+    "l": {
+      "c3q1": 61,
+      "c3q2": [
+        "Write unit tests for auth module",
+        "Add search functionality",
+        "Set up error tracking",
+        "Add analytics dashboard",
+        "Create email templates",
+        "Add request validation",
+        "Create seed data scripts",
+        "Implement tax calculation",
+        "Implement refund system",
+        "Implement event sourcing",
+        "Add canary releases",
+        "Implement config management",
+        "Create load testing suite",
+        "Implement smoke tests",
+        "Create contract tests"
+      ],
+      "c3q3": [
+        {
+          "name": "Create landing page",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Add WebSocket support",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Implement comment system",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Add notification system",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Implement coupon system",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Add social sharing",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Add performance monitoring",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Create health check endpoint",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Implement soft delete",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Create loyalty program",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Add feature flags",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Create API gateway",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Implement service mesh",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Create chaos testing framework",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Create rollback automation",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Add resource scaling",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Create incident response",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Implement infrastructure as code",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Add policy enforcement",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Add dependency updates",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Add integration tests",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Add bundle size monitoring",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Implement chaos engineering",
+          "assignee": "Contractor"
+        },
+        {
+          "name": "Add resilience testing",
+          "assignee": "AI Assistant"
+        },
+        {
+          "name": "Create disaster recovery plan",
+          "assignee": "Ruslan"
+        },
+        {
+          "name": "Add spot instance management",
+          "assignee": "Contractor"
+        }
+      ],
+      "c3q4": 24,
+      "c3q5": [
+        "Implement rate limiting",
+        "Set up staging environment",
+        "Create onboarding flow",
+        "Create mobile responsive layout",
+        "Create extension marketplace",
+        "Add analytics dashboard",
+        "Create email templates",
+        "Create seed data scripts",
+        "Add subscription billing",
+        "Implement event sourcing",
+        "Add message queue",
+        "Implement config management",
+        "Create runbook library",
+        "Create change management",
+        "Create security scanning",
+        "Create migration guides",
+        "Implement performance budget",
+        "Add mutation testing",
+        "Create cost allocation tags"
+      ],
+      "c3q6": [],
+      "c3q7": 28,
+      "c3q8": "ML"
+    }
+  },
+  "case6-hierarchy": {
+    "s": {
+      "c6q1": 12,
+      "c6q2": [
+        {
+          "name": "Alex",
+          "department": "Engineering"
+        },
+        {
+          "name": "Sam",
+          "department": "Engineering"
+        },
+        {
+          "name": "Taylor",
+          "department": "Engineering"
+        },
+        {
+          "name": "Jamie",
+          "department": "Marketing"
+        },
+        {
+          "name": "Riley",
+          "department": "Marketing"
+        }
+      ],
+      "c6q3": 1,
+      "c6q4": "Engineering",
+      "c6q5": [
+        {
+          "name": "Alex",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Sam",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Jordan",
+          "role": "Engineer"
+        },
+        {
+          "name": "Taylor",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Casey",
+          "role": "Designer"
+        },
+        {
+          "name": "Morgan",
+          "role": "Designer"
+        }
+      ],
+      "c6q6": "SQL",
+      "c6q7": 4,
+      "c6q8": []
+    },
+    "m": {
+      "c6q1": 60,
+      "c6q2": [
+        {
+          "name": "Alex",
+          "department": "Engineering"
+        },
+        {
+          "name": "Sam",
+          "department": "Engineering"
+        },
+        {
+          "name": "Casey",
+          "department": "Engineering"
+        },
+        {
+          "name": "Avery",
+          "department": "Engineering"
+        },
+        {
+          "name": "Reese",
+          "department": "Marketing"
+        },
+        {
+          "name": "Finley",
+          "department": "Marketing"
+        },
+        {
+          "name": "Emerson",
+          "department": "Marketing"
+        },
+        {
+          "name": "Blake",
+          "department": "Marketing"
+        },
+        {
+          "name": "Jules",
+          "department": "Sales"
+        },
+        {
+          "name": "Parker",
+          "department": "Sales"
+        },
+        {
+          "name": "Val",
+          "department": "Sales"
+        },
+        {
+          "name": "Jordan",
+          "department": "Sales"
+        },
+        {
+          "name": "Taylor",
+          "department": "Operations"
+        },
+        {
+          "name": "Quinn",
+          "department": "Operations"
+        },
+        {
+          "name": "Riley",
+          "department": "Operations"
+        },
+        {
+          "name": "Dakota",
+          "department": "Operations"
+        },
+        {
+          "name": "Drew",
+          "department": "Finance"
+        },
+        {
+          "name": "Emerson",
+          "department": "Finance"
+        },
+        {
+          "name": "Harley",
+          "department": "Finance"
+        }
+      ],
+      "c6q3": 7,
+      "c6q4": "Engineering",
+      "c6q5": [
+        {
+          "name": "Alex",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Sam",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Jordan",
+          "role": "Specialist"
+        },
+        {
+          "name": "Taylor",
+          "role": "Architect"
+        },
+        {
+          "name": "Casey",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Morgan",
+          "role": "Coordinator"
+        },
+        {
+          "name": "Jamie",
+          "role": "Engineer"
+        },
+        {
+          "name": "Quinn",
+          "role": "Designer"
+        },
+        {
+          "name": "Avery",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Riley",
+          "role": "Engineer"
+        },
+        {
+          "name": "Skyler",
+          "role": "Specialist"
+        },
+        {
+          "name": "Dakota",
+          "role": "Specialist"
+        }
+      ],
+      "c6q6": "React",
+      "c6q7": 15,
+      "c6q8": []
+    },
+    "l": {
+      "c6q1": 150,
+      "c6q2": [
+        {
+          "name": "Alex",
+          "department": "Engineering"
+        },
+        {
+          "name": "Morgan",
+          "department": "Engineering"
+        },
+        {
+          "name": "Skyler",
+          "department": "Engineering"
+        },
+        {
+          "name": "Cameron",
+          "department": "Engineering"
+        },
+        {
+          "name": "Drew",
+          "department": "Marketing"
+        },
+        {
+          "name": "Finley",
+          "department": "Marketing"
+        },
+        {
+          "name": "Blake",
+          "department": "Marketing"
+        },
+        {
+          "name": "Kai",
+          "department": "Marketing"
+        },
+        {
+          "name": "Shay",
+          "department": "Sales"
+        },
+        {
+          "name": "Terry",
+          "department": "Sales"
+        },
+        {
+          "name": "Alex",
+          "department": "Sales"
+        },
+        {
+          "name": "Jordan",
+          "department": "Sales"
+        },
+        {
+          "name": "Taylor",
+          "department": "Sales"
+        },
+        {
+          "name": "Quinn",
+          "department": "Sales"
+        },
+        {
+          "name": "Skyler",
+          "department": "Sales"
+        },
+        {
+          "name": "Reese",
+          "department": "Operations"
+        },
+        {
+          "name": "Rowan",
+          "department": "Operations"
+        },
+        {
+          "name": "Frankie",
+          "department": "Operations"
+        },
+        {
+          "name": "Noel",
+          "department": "Finance"
+        },
+        {
+          "name": "Val",
+          "department": "Finance"
+        },
+        {
+          "name": "Jordan",
+          "department": "Finance"
+        },
+        {
+          "name": "Casey",
+          "department": "Finance"
+        },
+        {
+          "name": "Riley",
+          "department": "Product"
+        },
+        {
+          "name": "Skyler",
+          "department": "Product"
+        },
+        {
+          "name": "Hayden",
+          "department": "Product"
+        },
+        {
+          "name": "Cameron",
+          "department": "Product"
+        },
+        {
+          "name": "Emerson",
+          "department": "Product"
+        },
+        {
+          "name": "Jules",
+          "department": "Design"
+        },
+        {
+          "name": "Noel",
+          "department": "Design"
+        },
+        {
+          "name": "Robin",
+          "department": "Design"
+        },
+        {
+          "name": "Sam",
+          "department": "Design"
+        },
+        {
+          "name": "Casey",
+          "department": "Design"
+        },
+        {
+          "name": "Jamie",
+          "department": "Data Science"
+        },
+        {
+          "name": "Dakota",
+          "department": "Data Science"
+        },
+        {
+          "name": "Finley",
+          "department": "Data Science"
+        },
+        {
+          "name": "Emerson",
+          "department": "Data Science"
+        },
+        {
+          "name": "Charlie",
+          "department": "Security"
+        },
+        {
+          "name": "Frankie",
+          "department": "Security"
+        },
+        {
+          "name": "Lane",
+          "department": "Security"
+        },
+        {
+          "name": "Robin",
+          "department": "Security"
+        },
+        {
+          "name": "Terry",
+          "department": "Security"
+        },
+        {
+          "name": "Jordan",
+          "department": "Security"
+        },
+        {
+          "name": "Taylor",
+          "department": "Platform"
+        },
+        {
+          "name": "Casey",
+          "department": "Platform"
+        },
+        {
+          "name": "Avery",
+          "department": "Platform"
+        },
+        {
+          "name": "Reese",
+          "department": "Platform"
+        },
+        {
+          "name": "Hayden",
+          "department": "Platform"
+        }
+      ],
+      "c6q3": 26,
+      "c6q4": "Engineering",
+      "c6q5": [
+        {
+          "name": "Alex",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Sam",
+          "role": "Coordinator"
+        },
+        {
+          "name": "Jordan",
+          "role": "Analyst"
+        },
+        {
+          "name": "Taylor",
+          "role": "Architect"
+        },
+        {
+          "name": "Casey",
+          "role": "Designer"
+        },
+        {
+          "name": "Morgan",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Jamie",
+          "role": "Senior Engineer"
+        },
+        {
+          "name": "Quinn",
+          "role": "Architect"
+        },
+        {
+          "name": "Avery",
+          "role": "Designer"
+        },
+        {
+          "name": "Riley",
+          "role": "Manager"
+        },
+        {
+          "name": "Skyler",
+          "role": "Team Lead"
+        },
+        {
+          "name": "Dakota",
+          "role": "Senior Engineer"
+        },
+        {
+          "name": "Reese",
+          "role": "Engineer"
+        },
+        {
+          "name": "Hayden",
+          "role": "Designer"
+        },
+        {
+          "name": "Cameron",
+          "role": "Team Lead"
+        }
+      ],
+      "c6q6": "Product Management",
+      "c6q7": 30,
+      "c6q8": [
+        "Cameron",
+        "Shay",
+        "Val",
+        "Alex",
+        "Rowan",
+        "Finley",
+        "Dakota",
+        "Hayden"
+      ]
+    }
+  },
+  "case7-api-docs": {
+    "s": {
+      "c7q1": "POST /api/v2/orders",
+      "c7q2": [
+        "items",
+        "shipping_address",
+        "payment_method"
+      ],
+      "c7q3": "422",
+      "c7q4": 3,
+      "c7q5": [],
+      "c7q6": "20",
+      "c7q7": [
+        "POST /api/v2/orders"
+      ],
+      "c7q8": false
+    },
+    "m": {
+      "c7q1": "POST /api/v2/orders",
+      "c7q2": [
+        "items",
+        "shipping_address",
+        "payment_method"
+      ],
+      "c7q3": "422",
+      "c7q4": 7,
+      "c7q5": [],
+      "c7q6": "20",
+      "c7q7": [
+        "POST /api/v2/orders"
+      ],
+      "c7q8": true
+    },
+    "l": {
+      "c7q1": "POST /api/v2/orders",
+      "c7q2": [
+        "items",
+        "shipping_address",
+        "payment_method"
+      ],
+      "c7q3": "422",
+      "c7q4": 12,
+      "c7q5": [
+        "GET /api/v2/analytics/sales",
+        "GET /api/v2/inventory",
+        "POST /api/v2/exports",
+        "GET /api/v2/returns"
+      ],
+      "c7q6": "20",
+      "c7q7": [
+        "POST /api/v2/orders"
+      ],
+      "c7q8": true
+    }
+  }
+}

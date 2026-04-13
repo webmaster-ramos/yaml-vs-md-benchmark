@@ -1,0 +1,17 @@
+Project Tasks (15 items):
+
+1. [pending] Set up CI/CD pipeline - EN - low priority - Contractor
+2. [pending] Write unit tests for auth module - Admin - medium priority - Contractor
+3. [done] Design database schema - ML - high priority - AI Assistant
+4. [pending] Implement user registration - ML - low priority - Ruslan
+5. [in_progress] Add email verification - Site - medium priority - Ruslan
+6. [done] Create admin dashboard - ML - high priority - Contractor
+7. [in_progress] Optimize SQL queries - EN - low priority - Contractor
+8. [done] Set up monitoring alerts - Admin - low priority - AI Assistant (depends on: 7, 5)
+9. [in_progress] Write API documentation - Site - medium priority - Contractor
+10. [done] Implement rate limiting - Admin - high priority - Contractor
+11. [pending] Add search functionality - EN - low priority - Ruslan
+12. [in_progress] Create landing page - ML - medium priority - Contractor
+13. [pending] Set up staging environment - Admin - high priority - AI Assistant
+14. [in_progress] Implement OAuth login - Admin - medium priority - Contractor
+15. [pending] Add payment integration - Site - high priority - AI Assistant (depends on: 6)

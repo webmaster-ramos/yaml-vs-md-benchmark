@@ -1,0 +1,161 @@
+{
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v2/products",
+      "desc": "List all products with pagination",
+      "params": [
+        {
+          "name": "page",
+          "type": "integer",
+          "required": false,
+          "default": 1,
+          "desc": "Page number"
+        },
+        {
+          "name": "per_page",
+          "type": "integer",
+          "required": false,
+          "default": 20,
+          "desc": "Items per page (max 100)"
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "desc": "Filter by category slug"
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "default": "created_at",
+          "desc": "Sort field: price, rating, created_at"
+        }
+      ],
+      "responses": {
+        "200": "List of products",
+        "400": "Invalid parameters",
+        "401": "Unauthorized"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v2/products/{id}",
+      "desc": "Get single product by ID",
+      "params": [
+        {
+          "name": "id",
+          "type": "integer",
+          "required": true,
+          "default": null,
+          "desc": "Product ID"
+        }
+      ],
+      "responses": {
+        "200": "Product object",
+        "404": "Product not found"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v2/orders",
+      "desc": "Create a new order",
+      "params": [
+        {
+          "name": "items",
+          "type": "array",
+          "required": true,
+          "default": null,
+          "desc": "Array of {product_id, quantity}"
+        },
+        {
+          "name": "shipping_address",
+          "type": "object",
+          "required": true,
+          "default": null,
+          "desc": "Address with street, city, country, postal_code"
+        },
+        {
+          "name": "payment_method",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "desc": "Payment method: credit_card, paypal, bank_transfer"
+        },
+        {
+          "name": "coupon_code",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "desc": "Optional coupon code"
+        },
+        {
+          "name": "notes",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "desc": "Order notes"
+        }
+      ],
+      "responses": {
+        "201": "Order created",
+        "400": "Validation error",
+        "422": "Unprocessable: out of stock or invalid coupon"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v2/orders/{id}",
+      "desc": "Get order details",
+      "params": [
+        {
+          "name": "id",
+          "type": "integer",
+          "required": true,
+          "default": null,
+          "desc": "Order ID"
+        }
+      ],
+      "responses": {
+        "200": "Order with items and status",
+        "403": "Not your order",
+        "404": "Order not found"
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v2/orders/{id}",
+      "desc": "Update order (before shipping)",
+      "params": [
+        {
+          "name": "id",
+          "type": "integer",
+          "required": true,
+          "default": null,
+          "desc": "Order ID"
+        },
+        {
+          "name": "shipping_address",
+          "type": "object",
+          "required": false,
+          "default": null,
+          "desc": "Updated address"
+        },
+        {
+          "name": "notes",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "desc": "Updated notes"
+        }
+      ],
+      "responses": {
+        "200": "Updated order",
+        "400": "Order already shipped",
+        "404": "Order not found"
+      }
+    }
+  ]
+}

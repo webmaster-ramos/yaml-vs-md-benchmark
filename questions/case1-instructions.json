@@ -1,0 +1,60 @@
+{
+  "case": "case1-instructions",
+  "description": "Test if model follows structured instructions correctly",
+  "questions": [
+    {
+      "id": "c1q1",
+      "question": "A developer wrote a commit message: 'fixed stuff'. Does this violate any rule? If yes, which one and what should the message look like?",
+      "expected": "Yes, violates the conventional commit messages rule. Should use format like 'fix: description of what was fixed'",
+      "scoring": "rubric",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c1q2",
+      "question": "A function `def calculate_total(items, tax_rate):` has no docstring and no type hints. Which rules does this violate?",
+      "expected": ["docstrings for public functions", "type hints for parameters and return values"],
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c1q3",
+      "question": "A developer wants to use SELECT * FROM orders WHERE status = 'pending' in production. Is this allowed?",
+      "expected": "No, SELECT * is not allowed in production queries",
+      "scoring": "rubric",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c1q4",
+      "question": "What is the maximum line length allowed according to the rules?",
+      "expected_type": "integer",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c1q5",
+      "question": "A developer stores an API key directly in the source code as a string constant. Which rules does this violate?",
+      "expected_keywords": ["secrets", "environment variables", "never in code"],
+      "scoring": "rubric",
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c1q6",
+      "question": "List all rules related to database operations.",
+      "scoring": "completeness",
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c1q7",
+      "question": "A deployment was made from a feature branch without PR approval. Which rules were broken?",
+      "expected_keywords": ["main branch", "PR approval"],
+      "scoring": "rubric",
+      "sizes": ["l"]
+    },
+    {
+      "id": "c1q8",
+      "question": "How many distinct sections/categories of rules are there? List them.",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    }
+  ]
+}

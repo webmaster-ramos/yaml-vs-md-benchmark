@@ -1,0 +1,54 @@
+{
+  "case": "case6-hierarchy",
+  "description": "Test navigation and extraction from nested hierarchical data",
+  "questions": [
+    {
+      "id": "c6q1",
+      "question": "How many people are in the organization in total?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c6q2",
+      "question": "List all Team Leads. Give their names and department.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c6q3",
+      "question": "How many people have 'Python' in their skills?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c6q4",
+      "question": "Which department has the most people?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c6q5",
+      "question": "List all members of the Engineering department. Give names and roles.",
+      "scoring": "set_match",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c6q6",
+      "question": "What is the most common skill across all members?",
+      "scoring": "exact_from_data",
+      "sizes": ["m", "l"]
+    },
+    {
+      "id": "c6q7",
+      "question": "How many teams are there in total?",
+      "scoring": "exact_from_data",
+      "sizes": ["s", "m", "l"]
+    },
+    {
+      "id": "c6q8",
+      "question": "Find all people who have both 'Docker' and 'Kubernetes' in their skills. List names.",
+      "scoring": "set_match",
+      "sizes": ["m", "l"]
+    }
+  ]
+}

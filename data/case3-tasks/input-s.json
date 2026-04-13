@@ -1,0 +1,144 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "name": "Set up CI/CD pipeline",
+      "track": "EN",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 2,
+      "name": "Write unit tests for auth module",
+      "track": "Admin",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 3,
+      "name": "Design database schema",
+      "track": "ML",
+      "status": "done",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 4,
+      "name": "Implement user registration",
+      "track": "ML",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 5,
+      "name": "Add email verification",
+      "track": "Site",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 6,
+      "name": "Create admin dashboard",
+      "track": "ML",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 7,
+      "name": "Optimize SQL queries",
+      "track": "EN",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 8,
+      "name": "Set up monitoring alerts",
+      "track": "Admin",
+      "status": "done",
+      "priority": "low",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        7,
+        5
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Write API documentation",
+      "track": "Site",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 10,
+      "name": "Implement rate limiting",
+      "track": "Admin",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 11,
+      "name": "Add search functionality",
+      "track": "EN",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Ruslan",
+      "depends_on": []
+    },
+    {
+      "id": 12,
+      "name": "Create landing page",
+      "track": "ML",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 13,
+      "name": "Set up staging environment",
+      "track": "Admin",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": []
+    },
+    {
+      "id": 14,
+      "name": "Implement OAuth login",
+      "track": "Admin",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Contractor",
+      "depends_on": []
+    },
+    {
+      "id": 15,
+      "name": "Add payment integration",
+      "track": "Site",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "AI Assistant",
+      "depends_on": [
+        6
+      ]
+    }
+  ]
+}

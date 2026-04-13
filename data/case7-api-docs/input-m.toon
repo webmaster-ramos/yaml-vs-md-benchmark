@@ -1,0 +1,128 @@
+GET /api/v2/products: List all products with pagination
+  params[4]{name,type,required,default,desc}:
+  page,integer,False,1,Page number
+  per_page,integer,False,20,Items per page (max 100)
+  category,string,False,,Filter by category slug
+  sort,string,False,created_at,Sort field: price, rating, created_at
+  responses[3]{code,desc}:
+  200,List of products
+  400,Invalid parameters
+  401,Unauthorized
+
+GET /api/v2/products/{id}: Get single product by ID
+  params[1]{name,type,required,default,desc}:
+  id,integer,True,,Product ID
+  responses[2]{code,desc}:
+  200,Product object
+  404,Product not found
+
+POST /api/v2/orders: Create a new order
+  params[5]{name,type,required,default,desc}:
+  items,array,True,,Array of {product_id, quantity}
+  shipping_address,object,True,,Address with street, city, country, postal_code
+  payment_method,string,True,,Payment method: credit_card, paypal, bank_transfer
+  coupon_code,string,False,,Optional coupon code
+  notes,string,False,,Order notes
+  responses[3]{code,desc}:
+  201,Order created
+  400,Validation error
+  422,Unprocessable: out of stock or invalid coupon
+
+GET /api/v2/orders/{id}: Get order details
+  params[1]{name,type,required,default,desc}:
+  id,integer,True,,Order ID
+  responses[3]{code,desc}:
+  200,Order with items and status
+  403,Not your order
+  404,Order not found
+
+PATCH /api/v2/orders/{id}: Update order (before shipping)
+  params[3]{name,type,required,default,desc}:
+  id,integer,True,,Order ID
+  shipping_address,object,False,,Updated address
+  notes,string,False,,Updated notes
+  responses[3]{code,desc}:
+  200,Updated order
+  400,Order already shipped
+  404,Order not found
+
+DELETE /api/v2/orders/{id}: Cancel order (before shipping)
+  params[2]{name,type,required,default,desc}:
+  id,integer,True,,Order ID
+  reason,string,True,,Cancellation reason
+  responses[3]{code,desc}:
+  200,Order cancelled
+  400,Cannot cancel shipped order
+  404,Order not found
+
+GET /api/v2/customers/me: Get current customer profile
+  responses[2]{code,desc}:
+  200,Customer profile
+  401,Unauthorized
+
+PATCH /api/v2/customers/me: Update customer profile
+  params[4]{name,type,required,default,desc}:
+  name,string,False,,Full name
+  email,string,False,,Email address
+  phone,string,False,,Phone number
+  language,string,False,,Preferred language (en, es, de)
+  responses[3]{code,desc}:
+  200,Updated profile
+  400,Validation error
+  409,Email already exists
+
+POST /api/v2/auth/login: Authenticate and get access token
+  params[2]{name,type,required,default,desc}:
+  email,string,True,,Account email
+  password,string,True,,Account password
+  responses[3]{code,desc}:
+  200,Access token + refresh token
+  401,Invalid credentials
+  429,Too many attempts
+
+POST /api/v2/auth/refresh: Refresh access token
+  params[1]{name,type,required,default,desc}:
+  refresh_token,string,True,,Valid refresh token
+  responses[2]{code,desc}:
+  200,New access token
+  401,Invalid or expired refresh token
+
+GET /api/v2/categories: List all product categories
+  params[1]{name,type,required,default,desc}:
+  include_empty,boolean,False,False,Include categories with 0 products
+  responses[1]{code,desc}:
+  200,List of categories with product counts
+
+POST /api/v2/reviews: Submit a product review
+  params[4]{name,type,required,default,desc}:
+  product_id,integer,True,,Product to review
+  rating,integer,True,,Rating 1-5
+  title,string,True,,Review title
+  body,string,True,,Review text
+  responses[3]{code,desc}:
+  201,Review created (pending moderation)
+  400,Validation error
+  409,Already reviewed this product
+
+GET /api/v2/reviews: List reviews for a product
+  params[3]{name,type,required,default,desc}:
+  product_id,integer,True,,Product ID
+  sort,string,False,newest,Sort: newest, highest, lowest, helpful
+  page,integer,False,1,Page number
+  responses[2]{code,desc}:
+  200,List of approved reviews
+  404,Product not found
+
+POST /api/v2/cart/items: Add item to cart
+  params[2]{name,type,required,default,desc}:
+  product_id,integer,True,,Product ID
+  quantity,integer,False,1,Quantity to add
+  responses[3]{code,desc}:
+  200,Updated cart
+  400,Out of stock
+  404,Product not found
+
+GET /api/v2/cart: Get current cart contents
+  responses[1]{code,desc}:
+  200,Cart with items, totals, and applicable discounts
+

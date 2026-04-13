@@ -1,0 +1,15 @@
+Code Style[2]{rule}:
+Never commit .env files or secrets to git
+Use conventional commit messages (feat:, fix:, docs:, refactor:)
+Security[2]{rule}:
+All public functions must have docstrings
+Maximum line length is 119 characters
+Database[2]{rule}:
+Use type hints for all function parameters and return values
+Database migrations must be reversible
+API Design[2]{rule}:
+API responses must follow the JSON:API specification
+Log all errors to stderr, never to stdout
+Infrastructure[2]{rule}:
+Use UTC for all timestamps in the database
+Never use SELECT * in production queries

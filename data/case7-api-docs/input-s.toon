@@ -1,0 +1,48 @@
+GET /api/v2/products: List all products with pagination
+  params[4]{name,type,required,default,desc}:
+  page,integer,False,1,Page number
+  per_page,integer,False,20,Items per page (max 100)
+  category,string,False,,Filter by category slug
+  sort,string,False,created_at,Sort field: price, rating, created_at
+  responses[3]{code,desc}:
+  200,List of products
+  400,Invalid parameters
+  401,Unauthorized
+
+GET /api/v2/products/{id}: Get single product by ID
+  params[1]{name,type,required,default,desc}:
+  id,integer,True,,Product ID
+  responses[2]{code,desc}:
+  200,Product object
+  404,Product not found
+
+POST /api/v2/orders: Create a new order
+  params[5]{name,type,required,default,desc}:
+  items,array,True,,Array of {product_id, quantity}
+  shipping_address,object,True,,Address with street, city, country, postal_code
+  payment_method,string,True,,Payment method: credit_card, paypal, bank_transfer
+  coupon_code,string,False,,Optional coupon code
+  notes,string,False,,Order notes
+  responses[3]{code,desc}:
+  201,Order created
+  400,Validation error
+  422,Unprocessable: out of stock or invalid coupon
+
+GET /api/v2/orders/{id}: Get order details
+  params[1]{name,type,required,default,desc}:
+  id,integer,True,,Order ID
+  responses[3]{code,desc}:
+  200,Order with items and status
+  403,Not your order
+  404,Order not found
+
+PATCH /api/v2/orders/{id}: Update order (before shipping)
+  params[3]{name,type,required,default,desc}:
+  id,integer,True,,Order ID
+  shipping_address,object,False,,Updated address
+  notes,string,False,,Updated notes
+  responses[3]{code,desc}:
+  200,Updated order
+  400,Order already shipped
+  404,Order not found
+
